@@ -104,11 +104,42 @@ function pickField(data: EbrData, keys: string[]): string {
   return "";
 }
 
+/* বোর্ডের অফিসিয়াল subject নাম (স্ক্রিনশটের বানান হুবহু) — API নাম না দিলে
+   code থেকে এই নাম বসবে, যাতে বানান সবসময় বোর্ডের মতোই থাকে। */
+const SUBJECT_NAMES: Record<string, string> = {
+  "101": "BANGLA",
+  "107": "ENGLISH",
+  "109": "MATHEMATICS",
+  "111": "ISLAM AND MORAL EDUCATION",
+  "112": "HINDU RELIGION AND MORAL EDUCATION",
+  "113": "BUDDHIST RELIGION AND MORAL EDUCATION",
+  "114": "CHRISTIAN RELIGION AND MORAL EDUCATION",
+  "126": "HIGHER MATHEMATICS",
+  "127": "AGRICULTURE STUDIES",
+  "128": "HOME SCIENCE",
+  "129": "FINANCE AND BANKING",
+  "130": "ACCOUNTING",
+  "131": "BUSINESS ENTREPRENEURSHIP",
+  "132": "GENERAL SCIENCE",
+  "133": "BANGLADESH HISTORY AND WORLD CIVILIZATION",
+  "134": "GEOGRAPHY AND ENVIRONMENT",
+  "135": "CIVICS AND CITIZENSHIP",
+  "136": "PHYSICS",
+  "137": "CHEMISTRY",
+  "138": "BIOLOGY",
+  "140": "ECONOMICS",
+  "147": "PHYSICAL EDUCATION, HEALTH AND SPORTS",
+  "150": "BANGLADESH AND GLOBAL STUDIES",
+  "154": "INFORMATION AND COMMUNICATION TECHNOLOGY",
+  "156": "CAREER EDUCATION",
+};
+
 /* data-র মধ্যে subject-সেরা array খোঁজে (code + name/grade থাকলে)। */
 function extractSubjects(data: EbrData): SubjectRow[] {
   const norm = (o: EbrData) => {
     const code = String(o["code"] ?? o["subjectCode"] ?? o["subject_code"] ?? "");
-    const name = String(o["name"] ?? o["subjectName"] ?? o["subject_name"] ?? o["title"] ?? "");
+    const rawName = String(o["name"] ?? o["subjectName"] ?? o["subject_name"] ?? o["title"] ?? "");
+    const name = rawName && rawName !== code ? rawName : SUBJECT_NAMES[code] ?? rawName;
     const grade = String(o["grade"] ?? o["grade_point"] ?? o["result"] ?? o["marks"] ?? "");
     return code && (name || grade) ? { code, name: name || code, grade, ca: false } : null;
   };
