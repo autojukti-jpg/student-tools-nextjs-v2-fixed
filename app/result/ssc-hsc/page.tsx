@@ -246,10 +246,36 @@ function SscHscResultCard({
   onSearchAgain: () => void;
 }) {
   const get = (keys: string[]) => pickField(data, keys);
-  const gpa = gradeOf(data);
+
+  /* বোর্ডের পাঠানো আসল মানই খুঁজে বের করা — key-এর নাম যাই হোক,
+     মান দেখে চেনা (REGULAR/IRREGULAR, PASSED/FAILED, GPA সংখ্যা)।
+     নিজ থেকে কোনো মান বানানো হয় না। */
+  const scalars: string[] = [];
+  const collectScalars = (o: EbrData, depth: number, inArray: boolean) => {
+    if (depth > 3) return;
+    for (const v of Object.values(o)) {
+      if (Array.isArray(v)) {
+        for (const x of v) if (isObj(x)) collectScalars(x, depth + 1, true);
+      } else if (isObj(v)) {
+        collectScalars(v, depth + 1, inArray);
+      } else if (v !== null && v !== undefined && v !== "" && !inArray) {
+        scalars.push(String(v).trim());
+      }
+    }
+  };
+  collectScalars(data, 0, false);
+  const findValue = (re: RegExp) => scalars.find((v) => re.test(v)) ?? "";
+
+  const gpa =
+    gradeOf(data) ||
+    scalars.find((v) => /^[0-5]\.\d{2}$/.test(v)) ||
+    "";
   const resultText =
     get(["resultstatus", "passstatus", "finalstatus", "status", "passfail", "passed", "result"]) ||
-    (gpa && parseFloat(gpa) > 0 ? "PASSED" : gpa ? "FAILED" : "");
+    findValue(/^(PASSED|FAILED)$/i);
+  const typeText =
+    get(["type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category"]) ||
+    findValue(/^(REGULAR|IRREGULAR)$/i);
   const subjects = extractSubjects(data);
 
   /* বোর্ডের পুরনো Grade Sheet-এর মতো দুই কলামে তথ্য:
@@ -258,7 +284,7 @@ function SscHscResultCard({
     { label: "Roll No", value: get(["rollno", "roll", "rollnumber", "rol"]) },
     { label: "Board", value: get(["board", "boardname"]) },
     { label: "Group", value: get(["group", "groupname", "division", "grp"]) },
-    { label: "Type", value: get(["type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category", "regular"]) },
+    { label: "Type", value: typeText },
     { label: "Result", value: resultText },
     { label: "GPA", value: gpa },
   ];
