@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { Fragment, useCallback, useEffect, useState } from "react";
 import type { CSSProperties } from "react";
 import Link from "next/link";
 import {
@@ -74,12 +74,13 @@ const INFO_FIELDS: { label: string; keys: string[] }[] = [
   { label: "Name of Institute", keys: ["institute", "institutename", "institution", "institute_name"] },
 ];
 
-/* বোর্ডের CA (continuous assessment) সাবজেক্টের code — 147 Physical, 156 Career
-   ইত্যাদি। code 140+ হলে CA ধরা হয়, নাহলে name-তে কীওয়ার্ড। */
+/* বোর্ডের CA (continuous assessment) সাবজেক্ট — শুধু 147 Physical Education
+   আর 156 Career Education। 150 (Bangladesh and Global Studies) আর 154 (ICT)
+   মূল বিষয়, CA নয়। */
 const isCaSubject = (code: string, name: string) => {
   const n = parseInt(code.replace(/\D/g, ""), 10);
-  if (!Number.isNaN(n) && n >= 140) return true;
-  return /physical|career/i.test(name);
+  if (n === 147 || n === 156) return true;
+  return /physical education|career education/i.test(name);
 };
 
 /* object-এ candidate key খুঁজে value আনা (nested-ও এক level পর্যন্ত)। */
@@ -158,7 +159,43 @@ function extractSubjects(data: EbrData): SubjectRow[] {
     }
     return [];
   };
-  return scan(data);
+  const fromArray = scan(data);
+  if (fromArray.length) return fromArray;
+
+  /* বোর্ড কখনো subject-গুলো এক লাইনের লেখা হিসেবে পাঠায়, যেমন
+     "101(A+),107(A),109(A+)" বা "101: A+, 107: A" — সেটাও পড়া হয়। */
+  const parseText = (text: string): SubjectRow[] => {
+    const rows: SubjectRow[] = [];
+    const seen = new Set<string>();
+    const re = /\b(1\d{2}|2\d{2})\b\s*[:\-]?\s*\(?\s*(A\+|A-|A|B|C|D|F)\b/g;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(text)) !== null) {
+      const code = m[1];
+      if (seen.has(code)) continue;
+      seen.add(code);
+      const name = SUBJECT_NAMES[code] ?? code;
+      rows.push({ code, name, grade: m[2], ca: isCaSubject(code, name) });
+    }
+    return rows;
+  };
+  for (const v of Object.values(data)) {
+    if (typeof v === "string" && v.length > 10) {
+      const rows = parseText(v);
+      if (rows.length >= 3) return rows;
+    }
+    if (isObj(v)) {
+      /* object map আকারে এলে: { "101": "A+", "107": "A" } */
+      const rows: SubjectRow[] = [];
+      for (const [k, val] of Object.entries(v)) {
+        if (/^\d{3}$/.test(k) && typeof val === "string") {
+          const name = SUBJECT_NAMES[k] ?? k;
+          rows.push({ code: k, name, grade: val, ca: isCaSubject(k, name) });
+        }
+      }
+      if (rows.length >= 3) return rows;
+    }
+  }
+  return [];
 }
 
 const gradeOf = (d: EbrData): string => {
@@ -277,14 +314,22 @@ function SscHscResultCard({
           <table style={{ width: "100%", borderCollapse: "collapse", border: "1px solid #cfe6cf" }}>
             <tbody>
               {info.map((f, i) => (
-                <tr key={f.label} style={zebra(i)}>
-                  <td style={{ ...cellTd, width: "42%", fontWeight: 700, color: "#374a37" }}>{f.label}</td>
-                  <td style={{ ...cellTd, fontWeight: 600 }}>{f.value || "—"}</td>
-                </tr>
+                <Fragment key={f.label}>
+                  <tr style={zebra(i)}>
+                    <td style={{ ...cellTd, width: "42%", fontWeight: 700, color: "#374a37" }}>{f.label}</td>
+                    <td style={{ ...cellTd, fontWeight: 600 }}>{f.value || "—"}</td>
+                  </tr>
+                  {f.label === "Gender" && gpa && (
+                    <tr key="result-gpa" style={{ background: "#fff" }}>
+                      <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN }}>Result</td>
+                      <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN, fontSize: "17px" }}>{gpa}</td>
+                    </tr>
+                  )}
+                </Fragment>
               ))}
-              {gpa && (
+              {!info.some((f) => f.label === "Gender") && gpa && (
                 <tr style={{ background: "#fff" }}>
-                  <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN }}>Result (GPA)</td>
+                  <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN }}>Result</td>
                   <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN, fontSize: "17px" }}>{gpa}</td>
                 </tr>
               )}
