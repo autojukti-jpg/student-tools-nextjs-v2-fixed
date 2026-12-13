@@ -125,8 +125,12 @@ function LocalScholarshipCard({ item }: { item: ScholarshipItem }) {
 }
 
 export default function ScholarshipsPage() {
-  const [local, setLocal] = useState<ScholarshipItem[]>(fallbackLocal);
-  const [foreign, setForeign] = useState<ScholarshipItem[]>(fallbackForeign);
+  const now = useNow();
+  const [localAll, setLocal] = useState<ScholarshipItem[]>(fallbackLocal);
+  const [foreignAll, setForeign] = useState<ScholarshipItem[]>(fallbackForeign);
+  /* ডেডলাইন শেষ হলে ওয়েবসাইটে আর থাকবে না — অটো সরে যাবে। */
+  const local = localAll.filter((s) => !isExpired(s, now));
+  const foreign = foreignAll.filter((s) => !isExpired(s, now));
   const [usingLive, setUsingLive] = useState(false);
 
   useEffect(() => {
