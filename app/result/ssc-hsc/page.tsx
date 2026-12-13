@@ -22,6 +22,7 @@ import {
   PrivacyNote,
 } from "@/lib/result-shared";
 import { bnToEn } from "@/lib/digits";
+import { asset } from "@/lib/asset";
 
 /*
  * SSC / HSC রেজাল্ট — শিক্ষা বোর্ড। রোল + রেজিস্ট্রেশন নম্বর +
@@ -215,149 +216,201 @@ const cellTd: CSSProperties = {
 
 function SscHscResultCard({
   data,
+  exam,
+  year,
   onSearchAgain,
 }: {
   data: EbrData;
+  exam: EbrExam;
+  year: string;
   onSearchAgain: () => void;
 }) {
-  const info: InfoRow[] = INFO_FIELDS.map((f) => ({
-    label: f.label,
-    value: pickField(data, f.keys) || (f.label === "Registration No" ? "[NOT SHOWN]" : ""),
-  })).filter((f) => f.value !== "" || f.label === "Registration No");
+  const get = (keys: string[]) => pickField(data, keys);
   const gpa = gradeOf(data);
+  const resultText =
+    get(["result_status", "status", "pass_fail", "passed"]) ||
+    (gpa && parseFloat(gpa) > 0 ? "PASSED" : gpa ? "FAILED" : "");
   const subjects = extractSubjects(data);
-  const main = subjects.filter((s) => !s.ca);
-  const ca = subjects.filter((s) => s.ca);
 
-  const subjectTable = (title: string, rows: SubjectRow[]) =>
-    rows.length ? (
-      <div className="mt-5">
-        <h4
-          style={{
-            background: SSC_GREEN,
-            color: "#fff",
-            padding: "8px 14px",
-            fontSize: "15px",
-            fontWeight: 700,
-            borderRadius: "8px 8px 0 0",
-            margin: 0,
-          }}
-        >
-          {title}
-        </h4>
-        <table
-          style={{
-            width: "100%",
-            borderCollapse: "collapse",
-            border: "1px solid #cfe6cf",
-          }}
-        >
-          <thead>
-            <tr style={{ background: "#e3f0e3" }}>
-              <th style={{ ...tdHead, width: 90 }}>Subject Code</th>
-              <th style={tdHead}>Subject Name</th>
-              <th style={{ ...tdHead, width: 90, textAlign: "center" }}>Grade</th>
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((r, i) => (
-              <tr key={`${r.code}-${i}`} style={zebra(i)}>
-                <td style={cellTd}>{r.code}</td>
-                <td style={{ ...cellTd, textTransform: "uppercase", fontWeight: 600 }}>
-                  {r.name}
-                </td>
-                <td style={{ ...cellTd, textAlign: "center", fontWeight: 700, color: SSC_GREEN }}>
-                  {r.grade || "—"}
-                </td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    ) : null;
+  /* বোর্ডের পুরনো Grade Sheet-এর মতো দুই কলামে তথ্য:
+     বামে Roll/Board/Group/Type/Result/GPA, ডানে Name/Father/Mother/DOB/Institute। */
+  const left: InfoRow[] = [
+    { label: "Roll No", value: get(["rollno", "roll", "roll_number", "rol"]) },
+    { label: "Board", value: get(["board", "board_name"]) },
+    { label: "Group", value: get(["group", "group_name", "division"]) },
+    { label: "Type", value: get(["type", "candidate_type", "candidateType"]) },
+    { label: "Result", value: resultText },
+    { label: "GPA", value: gpa },
+  ];
+  const right: InfoRow[] = [
+    { label: "Name", value: get(["studentname", "name", "student", "candidate_name", "candidatename"]) },
+    { label: "Father's Name", value: get(["fathername", "fathers_name", "father", "fathersname"]) },
+    { label: "Mother's Name", value: get(["mothername", "mothers_name", "mother", "mothersname"]) },
+    { label: "Date of Birth", value: get(["dob", "date_of_birth", "birthdate", "birth_date"]) },
+    { label: "Institute", value: get(["institute", "institutename", "institution", "institute_name"]) },
+    {
+      label: "Registration No",
+      value: get(["regno", "registrationno", "registration", "reg", "reg_number"]) || "[NOT SHOWN]",
+    },
+  ];
+  const infoRows = left.map((l, i) => ({ l, r: right[i] }));
+
+  const title =
+    exam === "ssc"
+      ? `SSC/Dakhil/Equivalent Result ${year}`
+      : `HSC/Alim/Equivalent Result ${year}`;
 
   return (
     <div>
       <div
         id="result-print-area"
         style={{
-          border: "2px solid " + SSC_GREEN,
-          borderRadius: 12,
+          border: "1px solid #b9c9b9",
+          borderRadius: 10,
           overflow: "hidden",
           background: "#fff",
           fontFamily: "inherit",
         }}
       >
-        {/* header band */}
-        <div
-          style={{
-            background: SSC_GREEN,
-            color: "#fff",
-            textAlign: "center",
-            padding: "14px 16px",
-          }}
-        >
-          <p style={{ margin: 0, fontSize: "20px", fontWeight: 800, letterSpacing: 0.5 }}>
-            WEB BASED RESULT PUBLICATION SYSTEM
-          </p>
-          <p style={{ margin: "4px 0 0", fontSize: "14px", opacity: 0.9 }}>
-            {typeof data["board"] === "string" && data["board"]
-              ? data["board"]
-              : "Board of Secondary and Higher Education"}
-          </p>
+        {/* header: বাংলাদেশের লোগো + সবুজ ব্যান্ড (বোর্ডের Grade Sheet-এর মতো) */}
+        <div style={{ display: "flex", alignItems: "stretch", gap: 0 }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "10px 14px",
+              background: "#fff",
+            }}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={asset("/bangladesh-logo.png")}
+              alt="Bangladesh"
+              style={{ width: 72, height: 72, objectFit: "contain" }}
+            />
+          </div>
+          <div
+            style={{
+              flex: 1,
+              background: "linear-gradient(180deg,#3d9b4f,#2E7D32)",
+              color: "#fff",
+              padding: "14px 18px",
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "center",
+            }}
+          >
+            <p style={{ margin: 0, fontSize: "19px", fontWeight: 800 }}>Ministry of Education</p>
+            <p style={{ margin: "2px 0 0", fontSize: "17px", fontWeight: 700 }}>
+              Intermediate and Secondary Education Boards Bangladesh
+            </p>
+          </div>
         </div>
 
-        <div style={{ padding: "18px 18px 8px" }}>
-          <h4 style={{ background: SSC_GREEN, color: "#fff", margin: 0, padding: "8px 14px", fontSize: "15px", fontWeight: 700, borderRadius: "8px 8px 0 0" }}>
-            Student Information Summary
+        <div style={{ padding: "16px 20px 18px" }}>
+          <h4
+            style={{
+              margin: "0 0 14px",
+              textAlign: "center",
+              fontSize: "19px",
+              fontWeight: 800,
+              color: "#1a2a1a",
+            }}
+          >
+            {title}
           </h4>
-          <table style={{ width: "100%", borderCollapse: "collapse", border: "1px solid #cfe6cf" }}>
+
+          {/* Student information — দুই কলাম */}
+          <table style={{ width: "100%", borderCollapse: "collapse" }}>
             <tbody>
-              {info.map((f, i) => (
-                <Fragment key={f.label}>
-                  <tr style={zebra(i)}>
-                    <td style={{ ...cellTd, width: "42%", fontWeight: 700, color: "#374a37" }}>{f.label}</td>
-                    <td style={{ ...cellTd, fontWeight: 600 }}>{f.value || "—"}</td>
-                  </tr>
-                  {f.label === "Gender" && gpa && (
-                    <tr key="result-gpa" style={{ background: "#fff" }}>
-                      <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN }}>Result</td>
-                      <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN, fontSize: "17px" }}>{gpa}</td>
-                    </tr>
-                  )}
-                </Fragment>
-              ))}
-              {!info.some((f) => f.label === "Gender") && gpa && (
-                <tr style={{ background: "#fff" }}>
-                  <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN }}>Result</td>
-                  <td style={{ ...cellTd, fontWeight: 800, color: SSC_GREEN, fontSize: "17px" }}>{gpa}</td>
+              {infoRows.map(({ l, r }, i) => (
+                <tr key={l.label} style={zebra(i)}>
+                  <td style={{ ...cellTd, width: "16%", fontWeight: 700, color: "#374a37" }}>{l.label}</td>
+                  <td style={{ ...cellTd, width: "34%", fontWeight: 600, textTransform: "uppercase" }}>
+                    {l.value || "—"}
+                  </td>
+                  <td style={{ ...cellTd, width: "18%", fontWeight: 700, color: "#374a37" }}>{r.label}</td>
+                  <td style={{ ...cellTd, width: "32%", fontWeight: 600, textTransform: "uppercase" }}>
+                    {r.value || "—"}
+                  </td>
                 </tr>
-              )}
+              ))}
             </tbody>
           </table>
 
-          {subjectTable("Subject-wise Grade/Marks", main)}
-          {subjectTable("Subject-wise Grade/Marks for Continuous Assessment", ca)}
+          {/* Grade Sheet */}
+          <h4
+            style={{
+              margin: "20px 0 10px",
+              textAlign: "center",
+              fontSize: "18px",
+              fontWeight: 800,
+              color: "#1a2a1a",
+            }}
+          >
+            Grade Sheet
+          </h4>
+          {subjects.length ? (
+            <table
+              style={{
+                width: "100%",
+                borderCollapse: "collapse",
+                border: "1px solid #d5ddd5",
+              }}
+            >
+              <thead>
+                <tr style={{ background: "#9aa5a0", color: "#fff" }}>
+                  <th style={{ ...tdHead, width: 90, color: "#fff" }}>Code</th>
+                  <th style={{ ...tdHead, color: "#fff" }}>Subject</th>
+                  <th style={{ ...tdHead, width: 90, textAlign: "center", color: "#fff" }}>Grade</th>
+                </tr>
+              </thead>
+              <tbody>
+                {subjects.map((s, i) => (
+                  <tr key={`${s.code}-${i}`} style={zebra(i)}>
+                    <td style={cellTd}>{s.code}</td>
+                    <td style={{ ...cellTd, textTransform: "uppercase", fontWeight: 600 }}>{s.name}</td>
+                    <td style={{ ...cellTd, textAlign: "center", fontWeight: 700 }}>{s.grade || "—"}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          ) : (
+            <p style={{ textAlign: "center", color: "#4a5a4a", fontSize: "14.5px" }}>
+              Subject-wise grade এই রেজাল্টে পাওয়া যায়নি।
+            </p>
+          )}
+
+          <div className="no-print" style={{ textAlign: "center", marginTop: 18 }}>
+            <button
+              type="button"
+              onClick={onSearchAgain}
+              style={{
+                background: "none",
+                border: "none",
+                color: "#1a56c4",
+                fontSize: "16px",
+                fontWeight: 700,
+                cursor: "pointer",
+                textDecoration: "underline",
+              }}
+            >
+              Search Again
+            </button>
+          </div>
         </div>
 
         {/* footer */}
         <div style={{ background: "#f1f8f1", padding: "10px 18px", borderTop: "1px solid #cfe6cf" }}>
           <p style={{ margin: 0, fontSize: "12.5px", color: "#4a5a4a" }}>
             This result is a summary of the official board result. Verify against the
-            board's official publication for final confirmation.
+            board&apos;s official publication for final confirmation.
           </p>
         </div>
       </div>
 
       <div className="no-print mt-5 flex flex-wrap gap-3">
-        <button
-          type="button"
-          onClick={onSearchAgain}
-          className="rounded-full border-2 px-6 py-2.5 text-[15px] font-bold"
-          style={{ borderColor: SSC_GREEN, color: SSC_GREEN, background: "#fff" }}
-        >
-          ⟳ Search Again
-        </button>
         <button
           type="button"
           onClick={() => window.print()}
@@ -749,7 +802,7 @@ function EbrForm() {
       {!loading && result && (
         <div className="mt-6">
           {hasStructuredResult(result) ? (
-            <SscHscResultCard data={result} onSearchAgain={searchAgain} />
+            <SscHscResultCard data={result} exam={exam} year={year} onSearchAgain={searchAgain} />
           ) : (
             <>
               <BoardResult data={result} />
