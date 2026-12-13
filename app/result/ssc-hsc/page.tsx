@@ -152,7 +152,17 @@ function extractSubjects(data: EbrData): SubjectRow[] {
     const code = String(o["code"] ?? o["subjectCode"] ?? o["subject_code"] ?? "");
     const rawName = String(o["name"] ?? o["subjectName"] ?? o["subject_name"] ?? o["title"] ?? "");
     const name = rawName && rawName !== code ? rawName : SUBJECT_NAMES[code] ?? rawName;
-    const grade = String(o["grade"] ?? o["grade_point"] ?? o["result"] ?? o["marks"] ?? "");
+    let grade = String(
+      o["grade"] ?? o["lg"] ?? o["letter_grade"] ?? o["lettergrade"] ??
+      o["grade_point"] ?? o["gradepoint"] ?? o["gp"] ?? o["point"] ??
+      o["result"] ?? o["marks"] ?? o["obtained"] ?? "",
+    );
+    if (!grade) {
+      for (const v of Object.values(o)) {
+        const sv = String(v ?? "").trim();
+        if (/^(A\+|A-|A|B|C|D|F)$/.test(sv)) { grade = sv; break; }
+      }
+    }
     return code && (name || grade) ? { code, name: name || code, grade, ca: false } : null;
   };
   const scan = (o: EbrData): SubjectRow[] => {
@@ -210,7 +220,7 @@ function extractSubjects(data: EbrData): SubjectRow[] {
 }
 
 const gradeOf = (d: EbrData): string => {
-  const g = pickField(d, ["gpa", "cgpa", "totalgpa", "finalgpa", "gradepoint", "point", "result"]);
+  const g = pickField(d, ["gpa", "cgpa", "totalgpa", "finalgpa", "overallgpa", "gradepoint", "totalpoint", "point"]);
   return g;
 };
 
@@ -238,7 +248,7 @@ function SscHscResultCard({
   const get = (keys: string[]) => pickField(data, keys);
   const gpa = gradeOf(data);
   const resultText =
-    get(["result_status", "status", "pass_fail", "passed"]) ||
+    get(["resultstatus", "passstatus", "finalstatus", "status", "passfail", "passed", "result"]) ||
     (gpa && parseFloat(gpa) > 0 ? "PASSED" : gpa ? "FAILED" : "");
   const subjects = extractSubjects(data);
 
@@ -248,7 +258,7 @@ function SscHscResultCard({
     { label: "Roll No", value: get(["rollno", "roll", "rollnumber", "rol"]) },
     { label: "Board", value: get(["board", "boardname"]) },
     { label: "Group", value: get(["group", "groupname", "division", "grp"]) },
-    { label: "Type", value: get(["type", "candidatetype", "studenttype"]) },
+    { label: "Type", value: get(["type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category", "regular"]) },
     { label: "Result", value: resultText },
     { label: "GPA", value: gpa },
   ];
@@ -257,13 +267,32 @@ function SscHscResultCard({
     { label: "Father's Name", value: get(["fathername", "fathersname", "fname", "father"]) },
     { label: "Mother's Name", value: get(["mothername", "mothersname", "mname", "mother"]) },
     { label: "Date of Birth", value: get(["dob", "dateofbirth", "birthdate", "birth"]) },
-    { label: "Institute", value: get(["institutename", "institute", "institution", "schoolname", "collegename", "school", "college"]) },
+    { label: "Institute", value: get(["institutename", "instname", "institutionname", "institute", "institution", "schoolname", "collegename", "school", "college"]) },
     {
       label: "Registration No",
       value: get(["regno", "registrationno", "registrationnumber", "registration", "reg"]) || "[NOT SHOWN]",
     },
   ];
   const infoRows = left.map((l, i) => ({ l, r: right[i] }));
+
+  /* উপরের ঘরে বসেনি এমন বাকি তথ্যও নিচে দেখানো হয়, যাতে বোর্ডের
+     পাঠানো কোনো মান (Type/Institute/GPA যাই হোক) হারিয়ে না যায়। */
+  const shownValues = new Set(
+    [...left, ...right].map((f) => f.value.trim().toLowerCase()).filter(Boolean),
+  );
+  const extraFields: InfoRow[] = [];
+  const collectExtra = (o: EbrData) => {
+    for (const [k, v] of Object.entries(o)) {
+      if (v === null || v === undefined || v === "" || Array.isArray(v) || isObj(v)) continue;
+      const sv = String(v).trim();
+      if (!sv || shownValues.has(sv.toLowerCase())) continue;
+      if (/^(session|year)$/i.test(k)) continue;
+      shownValues.add(sv.toLowerCase());
+      extraFields.push({ label: prettyKey(k), value: sv });
+    }
+  };
+  collectExtra(data);
+  for (const v of Object.values(data)) if (isObj(v)) collectExtra(v);
 
   const title =
     exam === "ssc"
@@ -348,6 +377,21 @@ function SscHscResultCard({
               ))}
             </tbody>
           </table>
+
+          {extraFields.length > 0 && (
+            <table style={{ width: "100%", borderCollapse: "collapse", marginTop: 6 }}>
+              <tbody>
+                {extraFields.map((f, i) => (
+                  <tr key={f.label + i} style={zebra(i)}>
+                    <td style={{ ...cellTd, width: "34%", fontWeight: 700, color: "#374a37", textTransform: "capitalize" }}>
+                      {f.label}
+                    </td>
+                    <td style={{ ...cellTd, fontWeight: 600, textTransform: "uppercase" }}>{f.value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          )}
 
           {/* Grade Sheet */}
           <h4
