@@ -86,24 +86,34 @@ const isCaSubject = (code: string, name: string) => {
 
 /* object-এ candidate key খুঁজে value আনা (nested-ও এক level পর্যন্ত)। */
 function pickField(data: EbrData, keys: string[]): string {
-  const find = (o: EbrData): string => {
+  const normKey = (k: string) => k.replace(/[_\s]/g, "").toLowerCase();
+  const wanted = keys.map(normKey);
+  const usable = (v: unknown) =>
+    v !== null && v !== undefined && v !== "" && !Array.isArray(v);
+  const find = (o: EbrData, fuzzy: boolean): string => {
     for (const [k, v] of Object.entries(o)) {
-      if (keys.indexOf(k.replace(/[_\s]/g, "").toLowerCase()) >= 0) {
-        if (v === null || v === undefined || v === "") continue;
-        return isObj(v) ? JSON.stringify(v) : String(v);
+      if (!usable(v)) continue;
+      const nk = normKey(k);
+      const hit = fuzzy
+        ? wanted.some((w) => w.length >= 5 && nk.indexOf(w) >= 0)
+        : wanted.indexOf(nk) >= 0;
+      if (hit) return isObj(v) ? JSON.stringify(v) : String(v);
+    }
+    return "";
+  };
+  const search = (fuzzy: boolean): string => {
+    let val = find(data, fuzzy);
+    if (val) return val;
+    for (const v of Object.values(data)) {
+      if (isObj(v)) {
+        val = find(v, fuzzy);
+        if (val) return val;
       }
     }
     return "";
   };
-  let val = find(data);
-  if (val) return val;
-  for (const v of Object.values(data)) {
-    if (isObj(v)) {
-      val = find(v);
-      if (val) return val;
-    }
-  }
-  return "";
+  /* আগে হুবহু মিল, না পেলে নামের অংশ মিলিয়ে (যেমন father_name, f_name)। */
+  return search(false) || search(true);
 }
 
 /* বোর্ডের অফিসিয়াল subject নাম (স্ক্রিনশটের বানান হুবহু) — API নাম না দিলে
@@ -200,7 +210,7 @@ function extractSubjects(data: EbrData): SubjectRow[] {
 }
 
 const gradeOf = (d: EbrData): string => {
-  const g = pickField(d, ["gpa", "result", "final_gpa", "finalgpa", "grade"]);
+  const g = pickField(d, ["gpa", "cgpa", "totalgpa", "finalgpa", "gradepoint", "point", "result"]);
   return g;
 };
 
@@ -235,22 +245,22 @@ function SscHscResultCard({
   /* বোর্ডের পুরনো Grade Sheet-এর মতো দুই কলামে তথ্য:
      বামে Roll/Board/Group/Type/Result/GPA, ডানে Name/Father/Mother/DOB/Institute। */
   const left: InfoRow[] = [
-    { label: "Roll No", value: get(["rollno", "roll", "roll_number", "rol"]) },
-    { label: "Board", value: get(["board", "board_name"]) },
-    { label: "Group", value: get(["group", "group_name", "division"]) },
-    { label: "Type", value: get(["type", "candidate_type", "candidateType"]) },
+    { label: "Roll No", value: get(["rollno", "roll", "rollnumber", "rol"]) },
+    { label: "Board", value: get(["board", "boardname"]) },
+    { label: "Group", value: get(["group", "groupname", "division", "grp"]) },
+    { label: "Type", value: get(["type", "candidatetype", "studenttype"]) },
     { label: "Result", value: resultText },
     { label: "GPA", value: gpa },
   ];
   const right: InfoRow[] = [
-    { label: "Name", value: get(["studentname", "name", "student", "candidate_name", "candidatename"]) },
-    { label: "Father's Name", value: get(["fathername", "fathers_name", "father", "fathersname"]) },
-    { label: "Mother's Name", value: get(["mothername", "mothers_name", "mother", "mothersname"]) },
-    { label: "Date of Birth", value: get(["dob", "date_of_birth", "birthdate", "birth_date"]) },
-    { label: "Institute", value: get(["institute", "institutename", "institution", "institute_name"]) },
+    { label: "Name", value: get(["studentname", "candidatename", "fullname", "sname", "name", "student"]) },
+    { label: "Father's Name", value: get(["fathername", "fathersname", "fname", "father"]) },
+    { label: "Mother's Name", value: get(["mothername", "mothersname", "mname", "mother"]) },
+    { label: "Date of Birth", value: get(["dob", "dateofbirth", "birthdate", "birth"]) },
+    { label: "Institute", value: get(["institutename", "institute", "institution", "schoolname", "collegename", "school", "college"]) },
     {
       label: "Registration No",
-      value: get(["regno", "registrationno", "registration", "reg", "reg_number"]) || "[NOT SHOWN]",
+      value: get(["regno", "registrationno", "registrationnumber", "registration", "reg"]) || "[NOT SHOWN]",
     },
   ];
   const infoRows = left.map((l, i) => ({ l, r: right[i] }));
