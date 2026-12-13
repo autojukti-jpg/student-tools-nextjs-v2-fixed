@@ -152,35 +152,50 @@ function extractSubjects(data: EbrData): SubjectRow[] {
     const code = String(o["code"] ?? o["subjectCode"] ?? o["subject_code"] ?? "");
     const rawName = String(o["name"] ?? o["subjectName"] ?? o["subject_name"] ?? o["title"] ?? "");
     const name = rawName && rawName !== code ? rawName : SUBJECT_NAMES[code] ?? rawName;
-    let grade = String(
-      o["grade"] ?? o["lg"] ?? o["letter_grade"] ?? o["lettergrade"] ??
-      o["grade_point"] ?? o["gradepoint"] ?? o["gp"] ?? o["point"] ??
-      o["result"] ?? o["marks"] ?? o["obtained"] ?? "",
-    );
-    if (!grade) {
-      for (const v of Object.values(o)) {
-        const sv = String(v ?? "").trim();
-        if (/^(A\+|A-|A|B|C|D|F)$/.test(sv)) { grade = sv; break; }
+    /* বোর্ডের আসল letter grade-ই নেওয়া হয় (A+, A, A- হুবহু)।
+       শুধু point থাকলে বোর্ডের নিয়মে letter বসে: 5.00=A+, 4.00=A,
+       3.50=A-, 3.00=B, 2.00=C, 1.00=D, 0=F। */
+    let grade = "";
+    let point: number | null = null;
+    for (const v of Object.values(o)) {
+      const sv = String(v ?? "").trim();
+      if (/^(A\+|A-|A|B|C|D|F)$/.test(sv) && sv.length > grade.length) grade = sv;
+      if (/^[0-5](\.\d{1,2})?$/.test(sv)) {
+        const n = parseFloat(sv);
+        if ([5, 4, 3.5, 3, 2, 1, 0].includes(n)) point = n;
       }
+    }
+    if (point !== null) {
+      const byPoint: Record<string, string> = {
+        "5": "A+", "4": "A", "3.5": "A-", "3": "B", "2": "C", "1": "D", "0": "F",
+      };
+      grade = byPoint[String(point)] ?? grade;
     }
     return code && (name || grade) ? { code, name: name || code, grade, ca: false } : null;
   };
-  const scan = (o: EbrData): SubjectRow[] => {
+  const scan = (o: EbrData, depth: number): SubjectRow[] => {
+    if (depth > 3) return [];
+    const all: SubjectRow[] = [];
+    const seen = new Set<string>();
     for (const v of Object.values(o)) {
       if (Array.isArray(v) && v.length && v.every((x) => isObj(x))) {
         const rows = (v as EbrData[]).map(norm).filter((r): r is SubjectRow => r !== null);
-        if (rows.length) {
-          return rows.map((r) => ({ ...r, ca: isCaSubject(r.code, r.name) }));
+        for (const r of rows) {
+          if (seen.has(r.code)) continue;
+          seen.add(r.code);
+          all.push({ ...r, ca: isCaSubject(r.code, r.name) });
+        }
+      } else if (isObj(v)) {
+        for (const r of scan(v, depth + 1)) {
+          if (seen.has(r.code)) continue;
+          seen.add(r.code);
+          all.push(r);
         }
       }
-      if (isObj(v)) {
-        const nested = scan(v);
-        if (nested.length) return nested;
-      }
     }
-    return [];
+    return all;
   };
-  const fromArray = scan(data);
+  const fromArray = scan(data, 0);
   if (fromArray.length) return fromArray;
 
   /* বোর্ড কখনো subject-গুলো এক লাইনের লেখা হিসেবে পাঠায়, যেমন
@@ -251,28 +266,35 @@ function SscHscResultCard({
      মান দেখে চেনা (REGULAR/IRREGULAR, PASSED/FAILED, GPA সংখ্যা)।
      নিজ থেকে কোনো মান বানানো হয় না। */
   const scalars: string[] = [];
-  const collectScalars = (o: EbrData, depth: number, inArray: boolean) => {
-    if (depth > 3) return;
+  const collectScalars = (o: EbrData, depth: number) => {
+    if (depth > 4) return;
+    /* subject-এর object (code আছে) বাদ — ওখানকার point GPA নয়। */
+    const isSubjectObj = ["code", "subjectCode", "subject_code"].some((k) => k in o);
     for (const v of Object.values(o)) {
       if (Array.isArray(v)) {
-        for (const x of v) if (isObj(x)) collectScalars(x, depth + 1, true);
+        for (const x of v) if (isObj(x)) collectScalars(x, depth + 1);
       } else if (isObj(v)) {
-        collectScalars(v, depth + 1, inArray);
-      } else if (v !== null && v !== undefined && v !== "" && !inArray) {
+        collectScalars(v, depth + 1);
+      } else if (v !== null && v !== undefined && v !== "" && !isSubjectObj) {
         scalars.push(String(v).trim());
       }
     }
   };
-  collectScalars(data, 0, false);
+  collectScalars(data, 0);
   const findValue = (re: RegExp) => scalars.find((v) => re.test(v)) ?? "";
 
   const gpa =
     gradeOf(data) ||
     scalars.find((v) => /^[0-5]\.\d{2}$/.test(v)) ||
     "";
-  const resultText =
+  const rawResult =
     get(["resultstatus", "passstatus", "finalstatus", "status", "passfail", "passed", "result"]) ||
-    findValue(/^(PASSED|FAILED)$/i);
+    findValue(/^(PASSED|FAILED|PASS|FAIL)$/i);
+  const resultText = /^pass/i.test(rawResult)
+    ? "PASSED"
+    : /^fail/i.test(rawResult)
+      ? "FAILED"
+      : rawResult;
   const typeText =
     get(["type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category"]) ||
     findValue(/^(REGULAR|IRREGULAR)$/i);
@@ -378,7 +400,7 @@ function SscHscResultCard({
                   </td>
                   <td style={{ ...cellTd, width: "18%", fontWeight: 700, color: "#374a37" }}>{r.label}</td>
                   <td style={{ ...cellTd, width: "32%", fontWeight: 600, textTransform: "uppercase" }}>
-                    {r.value || "—"}
+                    {r.label ? r.value || "—" : ""}
                   </td>
                 </tr>
               ))}
