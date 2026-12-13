@@ -110,7 +110,7 @@ const TOOLS: Tool[] = [
 
 // সংখ্যাগুলো আসল তথ্য থেকে গোনা — হাতে লেখা নয়।
 const STATS = [
-  { target: jobs.filter((j) => !j.portalTag).length, suffix: "", label: "চাকরির বিজ্ঞপ্তি" },
+  { target: jobs.filter((j) => !j.portalTag && (!j.deadline || new Date(j.deadline).getTime() > Date.now())).length, suffix: "", label: "চাকরির বিজ্ঞপ্তি" },
   { target: foreignScholarships.length, suffix: "", label: "বিদেশি স্কলারশিপ" },
   { target: 360, suffix: "", label: "MCQ প্রশ্ন" },
   { target: courses.length, suffix: "", label: "ফ্রি কোর্স" },
