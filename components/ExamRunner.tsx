@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { asset } from "@/lib/asset";
+import { track } from "@/lib/track";
 
 // public/exam-data.json-এর কাঠামো: ১২টি লেভেল, প্রতিটিতে ৩০টি প্রশ্ন।
 export type ExamQuestion = {
@@ -170,9 +171,27 @@ export default function ExamRunner({
     [submitted, questions, answers, doSubmit],
   );
 
+  const trackedRef = useRef(false);
   // সাবমিট হলে স্কোর বের করে localStorage-এ সেরা স্কোর সংরক্ষণ করি।
+  // লগইন থাকলে স্কোরটা অ্যাকাউন্টেও সেভ হয় (আমার অ্যাকাউন্টে দেখা যাবে)।
   useEffect(() => {
     if (!submitted || !questions) return;
+    if (!trackedRef.current) {
+      trackedRef.current = true;
+      const sc = questions.reduce(
+        (sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0),
+        0,
+      );
+      track("exam_score", {
+        level,
+        title,
+        score: sc,
+        total: questions.length,
+        percent: questions.length
+          ? Math.round((sc / questions.length) * 100)
+          : 0,
+      });
+    }
     const score = questions.reduce(
       (sum, q, i) => sum + (answers[i] === q.answer ? 1 : 0),
       0,
