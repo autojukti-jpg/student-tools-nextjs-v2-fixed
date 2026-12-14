@@ -87,6 +87,33 @@ export default function RootLayout({
         <meta name="referrer" content="strict-origin-when-cross-origin" />
       </head>
       <body className="font-bangla antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@graph": [
+                {
+                  "@type": "WebSite",
+                  "@id": SITE_URL + "/#website",
+                  url: SITE_URL + "/",
+                  name: "Student Tools",
+                  inLanguage: "bn-BD",
+                  description:
+                    "চাকরির বিজ্ঞপ্তি, স্কলারশিপ, SSC/HSC বোর্ড MCQ, CGPA ক্যালকুলেটর, CV Maker আর রেজাল্ট চেকার — বাংলাদেশি শিক্ষার্থীদের জন্য সব এক জায়গায়, সম্পূর্ণ ফ্রি।",
+                },
+                {
+                  "@type": "Organization",
+                  "@id": SITE_URL + "/#organization",
+                  name: "Student Tools",
+                  url: SITE_URL + "/",
+                  logo: SITE_URL + "/og-image.png",
+                  email: "autojukti@gmail.com",
+                },
+              ],
+            }),
+          }}
+        />
         <a href="#content" className="skip-link">মূল লেখায় যাও</a>
         <div aria-hidden="true" className="blobs">
           <div className="blob blob-a" />
