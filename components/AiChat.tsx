@@ -264,7 +264,7 @@ export default function AiChat() {
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-label={open ? "চ্যাট বন্ধ করো" : "AI সহকারীর সাথে কথা বলো"}
-        className="fixed bottom-[76px] right-4 z-50 md:bottom-5 print:hidden h-14 w-14 overflow-hidden rounded-full shadow-lg ring-2 ring-white transition hover:scale-105 sm:right-6"
+        className="fixed bottom-[74px] right-3 z-50 md:bottom-5 print:hidden h-12 w-12 md:h-14 md:w-14 overflow-hidden rounded-full shadow-lg ring-2 ring-white transition hover:scale-105 sm:right-6"
       >
         <Image
           src={asset("/ai-bot-logo.jpg")}
