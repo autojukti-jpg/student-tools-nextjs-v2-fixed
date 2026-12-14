@@ -6,6 +6,7 @@ import { supabase } from "@/lib/supabase";
 import { itemsOf } from "@/lib/content";
 import { useNow } from "@/lib/useNow";
 import AdSlot from "@/components/AdSlot";
+import SaveButton from "@/components/SaveButton";
 import {
   scholarships as fallbackLocal,
   foreignScholarships as fallbackForeign,
@@ -116,6 +117,13 @@ function LocalScholarshipCard({ item }: { item: ScholarshipItem }) {
             {stripTags(l.text)}
           </a>
         ))}
+        <SaveButton
+          id={item.bookmark?.id ?? `scholarship-${item.title ?? item.name ?? ""}`}
+          title={item.title ?? item.name ?? "স্কলারশিপ"}
+          meta={item.org ?? ""}
+          url={apply?.href ?? item.bookmark?.url ?? "/scholarships"}
+          kind="scholarship"
+        />
       </div>
 
       {item.source && (
@@ -222,16 +230,25 @@ export default function ScholarshipsPage() {
             <p className="mt-3 text-sm leading-relaxed text-muted">
               যোগ্যতা আর ডেডলাইন অফিসিয়াল সাইটে দেখে নাও।
             </p>
-            {f.url && (
-              <a
-                href={f.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-block rounded-full bg-navy px-5 py-2.5 text-[15px] font-bold text-white"
-              >
-                {stripTags(f.go ?? "অফিসিয়াল সাইট →")}
-              </a>
-            )}
+            <div className="mt-4 flex flex-wrap gap-3">
+              {f.url && (
+                <a
+                  href={f.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block rounded-full bg-navy px-5 py-2.5 text-[15px] font-bold text-white"
+                >
+                  {stripTags(f.go ?? "অফিসিয়াল সাইট →")}
+                </a>
+              )}
+              <SaveButton
+                id={f.bookmark?.id ?? `scholarship-${f.name ?? f.title ?? i}`}
+                title={f.name ?? f.title ?? "স্কলারশিপ"}
+                meta={f.place ?? ""}
+                url={f.url ?? f.bookmark?.url ?? "/scholarships"}
+                kind="scholarship"
+              />
+            </div>
           </article>
         ))}
       </div>
