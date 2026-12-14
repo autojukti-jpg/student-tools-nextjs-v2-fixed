@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import LiveMeta from "@/components/LiveMeta";
 import DeadlineBoard from "@/components/DeadlineBoard";
 import AdSlot from "@/components/AdSlot";
+import FaqSection from "@/components/FaqSection";
 import { courses, foreignScholarships, jobs } from "@/lib/site-data";
 import { flatSearchResults, KIND_LABEL } from "@/components/Header";
 
@@ -296,6 +297,27 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <FaqSection
+        items={[
+          {
+            q: "Student Tools কি সম্পূর্ণ ফ্রি?",
+            a: "হ্যাঁ। চাকরির বিজ্ঞপ্তি, স্কলারশিপ, রেজাল্ট চেকার, CGPA ক্যালকুলেটর, CV Maker আর MCQ পরীক্ষা — সব টুলই ফ্রি ব্যবহার করা যায়।",
+          },
+          {
+            q: "এখানে কী কী পাওয়া যায়?",
+            a: "চলমান চাকরির বিজ্ঞপ্তি ও রিমোট জব, দেশি-বিদেশি স্কলারশিপ, SSC/HSC বোর্ড প্রশ্নে MCQ পরীক্ষা, BCS ও ব্যাংকের আগের বছরের প্রশ্ন, ডিপ্লোমা/SSC/HSC/BSc রেজাল্ট, CGPA ক্যালকুলেটর, CV Maker, ভর্তি তথ্য, ফ্রি কোর্স আর NCTB বই।",
+          },
+          {
+            q: "চাকরি আর স্কলারশিপের তথ্য কতদিন পরপর হালনাগাদ হয়?",
+            a: "প্রতি সপ্তাহে সোমবার যাচাই করে হালনাগাদ করা হয়। প্রতিটা কার্ডে শেষ যাচাইয়ের তারিখ থাকে, আর ডেডলাইন পেরিয়ে গেলে কার্ড সরে যায়।",
+          },
+          {
+            q: "অ্যাকাউন্ট খুলতে হবে কি?",
+            a: "বেশিরভাগ টুল অ্যাকাউন্ট ছাড়াই ব্যবহার করা যায়। লগইন করলে জব/স্কলারশিপ সেভ করা, নিজের CV আর পরীক্ষার ফলাফল অ্যাকাউন্টে দেখা যায়।",
+          },
+        ]}
+      />
     </>
   );
 }
