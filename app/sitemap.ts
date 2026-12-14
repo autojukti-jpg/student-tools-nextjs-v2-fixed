@@ -29,6 +29,7 @@ const PAGES: { path: string; priority: number; changefreq: MetadataRoute.Sitemap
   { path: "/cv-analyzer/", priority: 0.7, changefreq: "weekly" },
   { path: "/job-exam/", priority: 0.8, changefreq: "weekly" },
   { path: "/mock-test/", priority: 0.7, changefreq: "weekly" },
+  { path: "/ssc-hsc-mcq/", priority: 0.8, changefreq: "weekly" },
 
   // রেজাল্ট
   { path: "/result/", priority: 0.9, changefreq: "weekly" },
