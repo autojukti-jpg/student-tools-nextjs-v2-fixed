@@ -90,6 +90,12 @@ const TOOLS: Tool[] = [
     href: "/job-exam",
   },
   {
+    icon: "🎯",
+    title: "SSC/HSC MCQ Exam Test",
+    desc: "বোর্ডের আসল MCQ প্রশ্ন — বিষয়, বোর্ড আর সাল বেছে সরাসরি পরীক্ষা দাও।",
+    href: "/ssc-hsc-mcq",
+  },
+  {
     icon: "🗓️",
     title: "Routine Maker",
     desc: "নিজের পড়ার রুটিন বানাও, PDF ডাউনলোড করো — সম্পূর্ণ ফ্রি।",
