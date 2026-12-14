@@ -28,7 +28,7 @@ export default function BottomNav() {
               <Link
                 href={it.href}
                 aria-current={on ? "page" : undefined}
-                className={`flex h-[62px] flex-col items-center justify-center gap-0.5 text-[12.5px] font-semibold ${on ? "text-accent" : "text-muted"}`}
+                className={`flex h-[66px] pb-1 flex-col items-center justify-center gap-0.5 text-[12.5px] font-semibold ${on ? "text-accent" : "text-muted"}`}
               >
                 <span className={`flex h-7 w-12 items-center justify-center rounded-full transition-colors ${on ? "bg-accent/12" : ""}`}>
                   <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
