@@ -12,6 +12,24 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: ["/login/", "/account/", "/reset-password/", "/admin/"],
       },
+      // AI সার্চ/উত্তর ইঞ্জিনগুলোকে স্পষ্ট অনুমতি (AEO/GEO) — একই disallow।
+      {
+        userAgent: [
+          "GPTBot",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "ClaudeBot",
+          "Claude-User",
+          "PerplexityBot",
+          "Perplexity-User",
+          "Google-Extended",
+          "CCBot",
+          "Applebot-Extended",
+          "meta-externalagent",
+        ],
+        allow: "/",
+        disallow: ["/login/", "/account/", "/reset-password/", "/admin/"],
+      },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,
   };
