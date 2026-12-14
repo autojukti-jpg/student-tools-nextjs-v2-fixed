@@ -203,7 +203,7 @@ function extractSubjects(data: EbrData): SubjectRow[] {
   const parseText = (text: string): SubjectRow[] => {
     const rows: SubjectRow[] = [];
     const seen = new Set<string>();
-    const re = /\b(1\d{2}|2\d{2})\b\s*[:\-]?\s*\(?\s*(A\+|A-|A|B|C|D|F)\b/g;
+    const re = /\b(1\d{2}|2\d{2})\b\s*[:\-]?\s*\(?\s*(A\+|A-|A|B|C|D|F)(?![A-Za-z])/g;
     let m: RegExpExecArray | null;
     while ((m = re.exec(text)) !== null) {
       const code = m[1];
@@ -214,11 +214,29 @@ function extractSubjects(data: EbrData): SubjectRow[] {
     }
     return rows;
   };
+  /* বোর্ড মূল subject আর CA আলাদা লাইনে পাঠায়
+     (display_details + display_details_ca) — দুটোই মিলিয়ে নেওয়া হয়। */
+  const textRows: SubjectRow[] = [];
+  const textSeen = new Set<string>();
   for (const v of Object.values(data)) {
     if (typeof v === "string" && v.length > 10) {
-      const rows = parseText(v);
-      if (rows.length >= 3) return rows;
+      for (const r of parseText(v)) {
+        if (textSeen.has(r.code)) continue;
+        textSeen.add(r.code);
+        textRows.push(r);
+      }
     }
+  }
+  if (textRows.length >= 3) {
+    /* বোর্ডের Grade Sheet-এর সাজানো অনুযায়ী ক্রম। */
+    const order = ["101", "107", "109", "150", "111", "136", "137", "126", "154", "138", "147", "156"];
+    const rank = (c: string) => {
+      const i = order.indexOf(c);
+      return i === -1 ? order.length : i;
+    };
+    return textRows.sort((a, b) => rank(a.code) - rank(b.code));
+  }
+  for (const v of Object.values(data)) {
     if (isObj(v)) {
       /* object map আকারে এলে: { "101": "A+", "107": "A" } */
       const rows: SubjectRow[] = [];
@@ -284,7 +302,10 @@ function SscHscResultCard({
   collectScalars(data, 0);
   const findValue = (re: RegExp) => scalars.find((v) => re.test(v)) ?? "";
 
+  const resDetail = scalars.find((v) => /GPA\s*=\s*\[?[\d.]+\]?/i.test(v)) ?? "";
+  const gpaFromDetail = resDetail.match(/GPA\s*=\s*\[?([\d.]+)\]?/i)?.[1] ?? "";
   const gpa =
+    gpaFromDetail ||
     gradeOf(data) ||
     scalars.find((v) => /^[0-5]\.\d{2}$/.test(v)) ||
     "";
@@ -295,9 +316,13 @@ function SscHscResultCard({
     ? "PASSED"
     : /^fail/i.test(rawResult)
       ? "FAILED"
-      : rawResult;
+      : gpa
+        ? parseFloat(gpa) > 0
+          ? "PASSED"
+          : "FAILED"
+        : rawResult;
   const typeText =
-    get(["type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category"]) ||
+    get(["studtype", "type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category"]) ||
     findValue(/^(REGULAR|IRREGULAR)$/i);
   const subjects = extractSubjects(data);
 
@@ -306,7 +331,7 @@ function SscHscResultCard({
   const left: InfoRow[] = [
     { label: "Roll No", value: get(["rollno", "roll", "rollnumber", "rol"]) },
     { label: "Board", value: get(["board", "boardname"]) },
-    { label: "Group", value: get(["group", "groupname", "division", "grp"]) },
+    { label: "Group", value: get(["studgroup", "group", "groupname", "division", "grp"]) },
     { label: "Type", value: typeText },
     { label: "Result", value: resultText },
     { label: "GPA", value: gpa },
