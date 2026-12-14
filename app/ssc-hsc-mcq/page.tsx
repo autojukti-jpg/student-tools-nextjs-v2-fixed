@@ -6,6 +6,8 @@ import { asset } from "@/lib/asset";
 import { track } from "@/lib/track";
 
 const bn = (n: number) => n.toLocaleString("bn-BD");
+const bnYear = (y: number) =>
+  String(y).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[Number(d)]);
 
 interface McqQuestion {
   q: string;
@@ -34,6 +36,7 @@ export default function SscHscMcqPage() {
   const [subject, setSubject] = useState<string | null>(null);
   const [source, setSource] = useState<SourceKind | null>(null);
   const [chosen, setChosen] = useState<McqSet | null>(null);
+  const [board, setBoard] = useState<string | null>(null);
 
   useEffect(() => {
     fetch(asset("/board-mcq.json"))
@@ -57,6 +60,7 @@ export default function SscHscMcqPage() {
 
   const back = () => {
     if (chosen) setChosen(null);
+    else if (board) setBoard(null);
     else if (source) setSource(null);
     else if (subject) setSubject(null);
     else if (exam) setExam(null);
@@ -189,31 +193,65 @@ export default function SscHscMcqPage() {
         </div>
       )}
 
-      {exam && subject && source === "board" && !chosen && (
+      {exam && subject && source === "board" && !board && !chosen && (
         <>
           <h2 className="mt-6 text-2xl font-bold text-navy">
-            {subject} — কোন বোর্ড, কোন সাল?
+            {subject} — কোন বোর্ডের প্রশ্ন?
+          </h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 md:grid-cols-3">
+            {Array.from(new Set(subjectSets.map((s) => s.board))).map(
+              (b) => (
+                <button
+                  key={b}
+                  type="button"
+                  onClick={() => setBoard(b)}
+                  className="glass rounded-[20px] p-5 text-left"
+                >
+                  <span className="block text-[19px] font-bold text-navy">
+                    {b}
+                  </span>
+                  <span className="mt-1 block text-[14px] text-muted">
+                    {subjectSets
+                      .filter((s) => s.board === b)
+                      .map((s) => bnYear(s.year))
+                      .join(", ")}{" "}
+                    সালের প্রশ্ন
+                  </span>
+                </button>
+              )
+            )}
+          </div>
+        </>
+      )}
+
+      {exam && subject && source === "board" && board && !chosen && (
+        <>
+          <h2 className="mt-6 text-2xl font-bold text-navy">
+            {board} — কোন সালের প্রশ্নে পরীক্ষা দেবে?
           </h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            {subjectSets.map((s, i) => (
-              <button
-                key={`${s.board}-${s.year}-${i}`}
-                type="button"
-                onClick={() => setChosen(s)}
-                className="glass rounded-[20px] p-5 text-left"
-              >
-                <span className="block text-[19px] font-bold text-navy">
-                  {s.board} — {bn(s.year)}
-                </span>
-                <span className="mt-1 block text-[14px] text-muted">
-                  {exam === "ssc" ? "SSC" : "HSC"} {subject} ·{" "}
-                  {bn(s.questions.length)}টি প্রশ্ন
-                </span>
-                <span className="mt-3 block text-[15px] font-bold text-accent">
-                  পরীক্ষা শুরু করো →
-                </span>
-              </button>
-            ))}
+            {subjectSets
+              .filter((s) => s.board === board)
+              .sort((a, b) => b.year - a.year)
+              .map((s, i) => (
+                <button
+                  key={`${s.board}-${s.year}-${i}`}
+                  type="button"
+                  onClick={() => setChosen(s)}
+                  className="glass rounded-[20px] p-5 text-left"
+                >
+                  <span className="block text-[19px] font-bold text-navy">
+                    {s.board} {bnYear(s.year)}
+                  </span>
+                  <span className="mt-1 block text-[14px] text-muted">
+                    {exam === "ssc" ? "SSC" : "HSC"} {subject} ·{" "}
+                    {bn(s.questions.length)}টি প্রশ্ন · ৩০ মিনিট
+                  </span>
+                  <span className="mt-3 block text-[15px] font-bold text-accent">
+                    পরীক্ষা শুরু করো →
+                  </span>
+                </button>
+              ))}
           </div>
         </>
       )}
@@ -232,12 +270,24 @@ export default function SscHscMcqPage() {
 function McqRunner({ set, exam }: { set: McqSet; exam: ExamKind }) {
   const [answers, setAnswers] = useState<Record<number, number>>({});
   const [submitted, setSubmitted] = useState(false);
+  const [secondsLeft, setSecondsLeft] = useState(30 * 60);
   const tracked = useRef(false);
   const total = set.questions.length;
   const score = set.questions.reduce(
     (a, q, i) => a + (answers[i] === q.answer ? 1 : 0),
     0
   );
+
+  useEffect(() => {
+    if (submitted) return;
+    if (secondsLeft <= 0) {
+      submit();
+      return;
+    }
+    const t = setTimeout(() => setSecondsLeft((v) => v - 1), 1000);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [secondsLeft, submitted]);
 
   const submit = () => {
     setSubmitted(true);
@@ -260,9 +310,15 @@ function McqRunner({ set, exam }: { set: McqSet; exam: ExamKind }) {
         {bn(set.year)}
       </h2>
       <p className="mt-1 text-[15px] text-muted">
-        {bn(total)}টি প্রশ্ন · উত্তর বেছে জমা দাও, সাথে সাথে স্কোর আর
-        সঠিক উত্তর দেখবে।
+        বোর্ড প্রশ্নের মতোই পরীক্ষা — {bn(total)}টি প্রশ্ন, সময় ৩০
+        মিনিট। সময় শেষ হলে নিজে নিজেই জমা হয়ে যাবে।
       </p>
+      {!submitted && (
+        <div className="glass sticky top-3 z-40 mt-5 rounded-full px-5 py-2.5 text-center text-[17px] font-bold text-navy">
+          ⏱ বাকি সময়: {bn(Math.floor(secondsLeft / 60))}:
+          {String(secondsLeft % 60).padStart(2, "0").replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[Number(d)])} মিনিট
+        </div>
+      )}
       {submitted && (
         <div className="glass mt-5 rounded-[20px] p-6 text-center">
           <p className="text-[28px] font-bold text-navy">
