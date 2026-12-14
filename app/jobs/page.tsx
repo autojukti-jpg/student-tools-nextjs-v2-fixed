@@ -6,6 +6,7 @@ import { supabase } from "@/lib/supabase";
 import { itemsOf } from "@/lib/content";
 import { useNow } from "@/lib/useNow";
 import AdSlot from "@/components/AdSlot";
+import SaveButton from "@/components/SaveButton";
 import {
   jobs as fallbackJobs,
   remoteDeshi as fallbackDeshi,
@@ -37,6 +38,33 @@ function countdown(deadline: string | null | undefined, now: number): string | n
 const isExpired = (j: JobItem, now: number) =>
   !!j.deadline && new Date(j.deadline).getTime() < now;
 
+// সরকারি/বেসরকারি — org লেখা থেকেই বোঝা যায় ("· বেসরকারি চাকরি" ইত্যাদি);
+// নিশ্চিত না হলে null, তখন কার্ড শুধু "সব" ফিল্টারেই দেখাবে (ভুল ভাগ নয়)
+type Sector = "govt" | "private";
+function sectorOf(j: JobItem): Sector | null {
+  const org = j.org ?? "";
+  if (org.includes("বেসরকারি")) return "private";
+  if (
+    /সরকারি|বাংলাদেশ ব্যাংক|Bangladesh Bank|মন্ত্রণালয়|অধিদপ্তর|BPSC|সরকারি কর্ম কমিশন|পুলিশ|সেনাবাহিনী|নৌবাহিনী|বিমান বাহিনী|জেলা প্রশাসন|উপজেলা/.test(
+      org,
+    )
+  )
+    return "govt";
+  return null;
+}
+
+// site_meta-র last_verified (ISO তারিখ হলে Bangla তারিখ, নইলে যেমন আছে)
+function bnDate(v: string): string {
+  const d = new Date(v);
+  if (Number.isNaN(d.getTime()) || !/^\d{4}-\d{2}-\d{2}/.test(v)) return v;
+  return d.toLocaleDateString("bn-BD", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: "Asia/Dhaka",
+  });
+}
+
 // ডেডলাইন কাছে যেটা আগে, সেটা আগে; ডেডলাইন নেই এমন কার্ড সবার শেষে
 const byDeadline = (a: JobItem, b: JobItem) => {
   const ta = a.deadline ? new Date(a.deadline).getTime() : Infinity;
@@ -53,7 +81,7 @@ function asJobArray(v: unknown): JobItem[] {
   );
 }
 
-function JobCard({ job }: { job: JobItem }) {
+function JobCard({ job, verified }: { job: JobItem; verified?: string }) {
   const left = countdown(job.deadline, useNow());
   const apply = job.links?.[0];
   // desc সাধারণত string, তবে পোর্টাল কার্ডে { style, html } অবজেক্ট
@@ -146,10 +174,22 @@ function JobCard({ job }: { job: JobItem }) {
             {stripTags(l.text)}
           </a>
         ))}
+        <SaveButton
+          id={job.bookmark?.id ?? `job-${job.title}`}
+          title={job.title ?? "চাকরি"}
+          meta={job.org ?? ""}
+          url={apply?.href ?? job.bookmark?.url ?? "/jobs"}
+          kind="job"
+        />
       </div>
 
       {job.source && (
         <p className="mt-4 text-[13px] leading-relaxed text-muted">{job.source}</p>
+      )}
+      {verified && (
+        <p className="mt-2 text-[13px] font-semibold text-muted">
+          ✓ শেষ যাচাই: {verified}
+        </p>
       )}
     </article>
   );
@@ -160,11 +200,23 @@ export default function JobsPage() {
   const [deshi, setDeshi] = useState<JobItem[]>(fallbackDeshi);
   const [bideshi, setBideshi] = useState<JobItem[]>(fallbackBideshi);
   const [usingLive, setUsingLive] = useState(false);
+  const [sector, setSector] = useState<"all" | Sector>("all");
+  const [sort, setSort] = useState<"soon" | "late">("soon");
+  const [verified, setVerified] = useState("৮ ডিসেম্বর ২০২৬");
   const now = useNow();
 
   useEffect(() => {
     let cancelled = false;
     (async () => {
+      const meta = await supabase
+        .from("site_meta")
+        .select("value")
+        .eq("key", "last_verified")
+        .maybeSingle();
+      if (!cancelled && !meta.error && meta.data) {
+        const v = String((meta.data as { value?: unknown }).value ?? "");
+        if (v) setVerified(bnDate(v));
+      }
       const { data, error } = await supabase
         .from("content_items")
         .select("category, sort_order, data")
@@ -193,7 +245,18 @@ export default function JobsPage() {
     };
   }, []);
 
-  const active = circulars.filter((j) => !isExpired(j, now)).sort(byDeadline);
+  const activeAll = circulars.filter((j) => !isExpired(j, now));
+  const govtCount = activeAll.filter((j) => sectorOf(j) === "govt").length;
+  const privateCount = activeAll.filter((j) => sectorOf(j) === "private").length;
+  const active = activeAll
+    .filter((j) => sector === "all" || sectorOf(j) === sector)
+    .sort((a, b) => {
+      if (sort === "soon") return byDeadline(a, b);
+      // ডেডলাইন দূরে যেটা আগে; ডেডলাইন নেই এমন কার্ড তবু সবার শেষে
+      const ta = a.deadline ? new Date(a.deadline).getTime() : -Infinity;
+      const tb = b.deadline ? new Date(b.deadline).getTime() : -Infinity;
+      return tb - ta;
+    });
   const activeDeshi = deshi.filter((j) => !isExpired(j, now));
   const activeBideshi = bideshi.filter((j) => !isExpired(j, now));
 
@@ -211,22 +274,55 @@ export default function JobsPage() {
         নিচে আছে দেশি ও বিদেশি রিমোট জব।
       </p>
       <p className="mt-2 text-sm text-muted">
-        {usingLive ? "লাইভ তথ্য" : "সংরক্ষিত তথ্য"} · শেষ যাচাই: ৮
-        ডিসেম্বর ২০২৬
+        {usingLive ? "লাইভ তথ্য" : "সংরক্ষিত তথ্য"} · শেষ যাচাই: {verified}
       </p>
 
       <h2 className="mt-10 text-2xl font-bold text-navy">
         📋 চলমান বিজ্ঞপ্তি ({bn(active.length)}টি)
       </h2>
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        {(
+          [
+            ["all", `সব (${bn(activeAll.length)})`],
+            ["govt", `সরকারি (${bn(govtCount)})`],
+            ["private", `বেসরকারি (${bn(privateCount)})`],
+          ] as const
+        ).map(([key, label]) => (
+          <button
+            key={key}
+            type="button"
+            onClick={() => setSector(key)}
+            className={
+              sector === key
+                ? "rounded-full bg-navy px-4 py-2 text-sm font-bold text-white"
+                : "rounded-full border border-navy/20 bg-white/75 px-4 py-2 text-sm font-bold text-navy"
+            }
+          >
+            {label}
+          </button>
+        ))}
+        <button
+          type="button"
+          onClick={() => setSort(sort === "soon" ? "late" : "soon")}
+          className="rounded-full border border-navy/20 bg-white/75 px-4 py-2 text-sm font-bold text-navy"
+        >
+          {sort === "soon" ? "⏳ ডেডলাইন কাছে আগে" : "⏳ ডেডলাইন দূরে আগে"}
+        </button>
+      </div>
       {active.length === 0 ? (
         <p className="glass mt-4 rounded-[20px] p-6 text-[15px] text-muted">
-          এই মুহূর্তে চলমান কোনো বিজ্ঞপ্তি পাওয়া যায়নি — নতুন বিজ্ঞপ্তি এলে
-          এখানে দেখা যাবে।
+          {sector === "all"
+            ? "এই মুহূর্তে চলমান কোনো বিজ্ঞপ্তি পাওয়া যায়নি — নতুন বিজ্ঞপ্তি এলে এখানে দেখা যাবে।"
+            : "এই ভাগে এই মুহূর্তে চলমান কোনো বিজ্ঞপ্তি নেই — \"সব\" চাপ দিলে বাকিগুলো দেখা যাবে।"}
         </p>
       ) : (
         <div className="mt-4 space-y-5">
           {active.map((j, i) => (
-            <JobCard key={j.bookmark?.id ?? `${j.title}-${i}`} job={j} />
+            <JobCard
+              key={j.bookmark?.id ?? `${j.title}-${i}`}
+              job={j}
+              verified={verified}
+            />
           ))}
         </div>
       )}
@@ -245,7 +341,7 @@ export default function JobsPage() {
       ) : (
         <div className="mt-3 space-y-5">
           {activeDeshi.map((j, i) => (
-            <JobCard key={j.bookmark?.id ?? `d-${i}`} job={j} />
+            <JobCard key={j.bookmark?.id ?? `d-${i}`} job={j} verified={verified} />
           ))}
         </div>
       )}
@@ -264,7 +360,7 @@ export default function JobsPage() {
       ) : (
         <div className="mt-3 space-y-5">
           {activeBideshi.map((j, i) => (
-            <JobCard key={j.bookmark?.id ?? `b-${i}`} job={j} />
+            <JobCard key={j.bookmark?.id ?? `b-${i}`} job={j} verified={verified} />
           ))}
         </div>
       )}
