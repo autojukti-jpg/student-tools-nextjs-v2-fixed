@@ -90,6 +90,13 @@ export const TOOLS: ToolEntry[] = [
       "exam পরীক্ষা bcs bank ব্যাংক mcq model test মডেল টেস্ট প্রস্তুতি job চাকরি ntrca primary প্রাইমারি",
   },
   {
+    title: "SSC/HSC MCQ Exam Test",
+    desc: "বোর্ডের আসল MCQ প্রশ্নে পরীক্ষা — বিষয়, বোর্ড, সাল বেছে নাও",
+    href: "/ssc-hsc-mcq",
+    keywords:
+      "ssc hsc mcq exam test বোর্ড প্রশ্ন পরীক্ষা মাধ্যমিক উচ্চমাধ্যমিক board question",
+  },
+  {
     title: "রুটিন মেকার",
     desc: "পড়াশোনার রুটিন বানাও",
     href: "/routine",
@@ -478,6 +485,7 @@ const MORE = [
   { label: "ফ্রি কোর্স", href: "/courses" },
   { label: "বই", href: "/books" },
   { label: "মক টেস্ট", href: "/mock-test" },
+  { label: "SSC/HSC MCQ", href: "/ssc-hsc-mcq" },
   { label: "স্কলারশিপ অ্যালার্ট", href: "/scholarship-alerts" },
   { label: "যোগাযোগ", href: "/contact" },
 ];
