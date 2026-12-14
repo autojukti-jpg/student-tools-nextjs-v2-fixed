@@ -169,8 +169,8 @@ export default function AboutPage() {
         <div className="mt-6 rounded-2xl border border-accent/20 bg-accent/5 p-4 text-center">
           <p className="text-[15px] font-semibold text-navy">
             💻 এই ওয়েবসাইট ডেভেলপ ও বিল্ড করেছেন —{" "}
-            <b className="font-bold text-accent">Md Mridul Ahamed</b> ও{" "}
-            <b className="font-bold text-accent">Md Shahriar Hossain Emon</b>
+            <a href="https://project-deployment-2194d7.netlify.app/" target="_blank" rel="noopener noreferrer" className="font-bold text-accent underline">Md Mridul Ahamed</a> ও{" "}
+            <a href="https://sarkermdemon73-blip.github.io/Personal-portfolio-website-/" target="_blank" rel="noopener noreferrer" className="font-bold text-accent underline">Md Shahriar Hossain Emon</a>
           </p>
         </div>
       </div>
