@@ -11,6 +11,7 @@ import Link from "next/link";
 import { supabase } from "@/lib/supabase";
 import { safeUrl } from "@/lib/content";
 import { courses } from "@/lib/site-data";
+import { track } from "@/lib/track";
 
 const BN = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
 function toBn(n: number | string): string {
@@ -125,9 +126,45 @@ function accLabel(
         ssc_hsc: "SSC / HSC",
         nu: "জাতীয় বিশ্ববিদ্যালয়",
       };
-      const type = str(d.type);
-      return { ic: "📋", cls: "", t: "ফলাফল চেক করেছো", s: types2[type] || type };
+      const exam = str(d.exam) || types2[str(d.type)] || str(d.type);
+      const parts = [
+        exam,
+        str(d.board),
+        d.year != null ? String(d.year) : "",
+        str(d.institute),
+        d.gpa ? "GPA " + String(d.gpa) : "",
+        d.cgpa ? "CGPA " + String(d.cgpa) : "",
+        str(d.result),
+      ].filter(Boolean);
+      return { ic: "📋", cls: "", t: "ফলাফল চেক করেছো", s: parts.join(" · ") };
     }
+    case "exam_score": {
+      const title = str(d.title) || (d.level != null ? "লেভেল " + String(d.level) : "পরীক্ষা");
+      const sc =
+        d.score != null
+          ? "স্কোর " + String(d.score) + (d.total != null ? "/" + String(d.total) : "") +
+            (d.percent != null ? " (" + String(d.percent) + "%)" : "")
+          : "";
+      return { ic: "✅", cls: "green", t: "পরীক্ষা দিয়েছো", s: [title, sc].filter(Boolean).join(" · ") };
+    }
+    case "cv_created":
+      return {
+        ic: "📄",
+        cls: "gold",
+        t: "CV বানিয়েছো",
+        s: [str(d.name), str(d.category)].filter(Boolean).join(" · ") || "CV Maker",
+      };
+    case "saved_item":
+      return { ic: "🔖", cls: "gold", t: "সেভ করেছো", s: str(d.title) };
+    case "saved_item_remove":
+      return { ic: "🔖", cls: "", t: "সেভ থেকে সরিয়েছো", s: str(d.title) };
+    case "course_progress":
+      return {
+        ic: "🎓",
+        cls: d.done ? "green" : "",
+        t: d.done ? "কোর্স শেষ করেছো" : "কোর্স আবার শুরু করেছো",
+        s: str(d.title),
+      };
     case "exam_start":
       return {
         ic: "📝",
@@ -174,10 +211,22 @@ const FILTERS: { key: Filter; label: string }[] = [
 function filterRows(rows: ActivityRow[], f: Filter): ActivityRow[] {
   return rows.filter((r) => {
     if (f === "all") return true;
-    if (f === "cv") return r.action === "cv_submit";
+    if (f === "cv") return r.action === "cv_submit" || r.action === "cv_created";
     if (f === "download") return r.action === "download";
-    if (f === "exam") return r.action === "exam_start" || r.action === "exam_submit";
-    if (f === "save") return r.action === "bookmark_add" || r.action === "bookmark_remove";
+    if (f === "exam")
+      return (
+        r.action === "exam_start" ||
+        r.action === "exam_submit" ||
+        r.action === "exam_score" ||
+        r.action === "result_check"
+      );
+    if (f === "save")
+      return (
+        r.action === "bookmark_add" ||
+        r.action === "bookmark_remove" ||
+        r.action === "saved_item" ||
+        r.action === "saved_item_remove"
+      );
     if (f === "login") return r.action === "login" || r.action === "logout";
     return true;
   });
@@ -207,7 +256,7 @@ export default function AccountPage() {
         .select("action,detail,created_at")
         .eq("user_id", uid)
         .order("created_at", { ascending: false })
-        .limit(120),
+        .limit(300),
       supabase
         .from("cv_submissions")
         .select("name,email,category,status,created_at")
@@ -287,6 +336,13 @@ export default function AccountPage() {
     } catch {
       // স্টোরেজ বন্ধ থাকলেও এই সেশনে কাজ করবে
     }
+    // লগইন থাকলে কোর্সের অগ্রগতি অ্যাকাউন্টেও সেভ হয়।
+    const idx = Number(key.replace(/^c/, ""));
+    track("course_progress", {
+      key,
+      title: courses[idx]?.title || "কোর্স",
+      done: checked,
+    });
   }
 
   async function logout() {
@@ -315,8 +371,52 @@ export default function AccountPage() {
   const joined = bnDate(profile.created_at ?? null);
   const logins = profile.login_count != null ? toBn(profile.login_count) : "—";
   const nDl = rows.filter((r) => r.action === "download").length;
-  const nExam = rows.filter((r) => r.action === "exam_submit").length;
-  const doneCount = courses.filter((_, ci) => !!courseProg["c" + ci]).length;
+  const examRows = rows.filter(
+    (r) => r.action === "exam_score" || r.action === "exam_submit",
+  );
+  const nExam = examRows.length;
+  const resultRows = rows.filter((r) => r.action === "result_check");
+  // অ্যাকাউন্টে সেভ করা আইটেম (সর্বশেষ অবস্থা) + এই ব্রাউজারের পুরনো সেভ —
+  // দুটো মিলিয়ে দেখাই, যাতে আগের ডাটা হারিয়ে না যায়।
+  const accountSaved: SavedItem[] = [];
+  {
+    const seen = new Set<string>();
+    for (const r of rows) {
+      if (r.action !== "saved_item" && r.action !== "saved_item_remove" &&
+          r.action !== "bookmark_add" && r.action !== "bookmark_remove") continue;
+      const d = r.detail || {};
+      const id = String(d.id || d.title || "");
+      if (!id || seen.has(id)) continue;
+      seen.add(id);
+      if (r.action === "saved_item" || r.action === "bookmark_add") {
+        accountSaved.push({
+          id,
+          title: typeof d.title === "string" ? d.title : id,
+          url: typeof d.href === "string" ? d.href : undefined,
+        });
+      }
+    }
+  }
+  const mergedSaved: SavedItem[] = [...accountSaved];
+  for (const s of saved) {
+    if (!mergedSaved.some((m) => m.id === s.id || (s.title && m.title === s.title)))
+      mergedSaved.push(s);
+  }
+  // কোর্স অগ্রগতি: অ্যাকাউন্টের সর্বশেষ অবস্থা + এই ব্রাউজারের পুরনো ডাটা।
+  const mergedCourseProg: Record<string, number> = { ...courseProg };
+  {
+    const seen = new Set<string>();
+    for (const r of rows) {
+      if (r.action !== "course_progress") continue;
+      const d = r.detail || {};
+      const key = typeof d.key === "string" ? d.key : "";
+      if (!key || seen.has(key)) continue;
+      seen.add(key);
+      if (d.done) mergedCourseProg[key] = 1;
+      else delete mergedCourseProg[key];
+    }
+  }
+  const doneCount = courses.filter((_, ci) => !!mergedCourseProg["c" + ci]).length;
   const shownRows = filterRows(rows, filter);
 
   return (
@@ -333,7 +433,12 @@ export default function AccountPage() {
 
       {status === "signed-out" && (
         <div className="glass rounded-[20px] p-8 text-center">
-          <p className="text-[15.5px] text-muted">অ্যাকাউন্ট দেখতে আগে লগইন করো।</p>
+          <p className="mx-auto max-w-[560px] text-[15.5px] leading-relaxed text-muted">
+            লগইন করলে তোমার সব ডাটা অ্যাকাউন্টে সেভ থাকবে — কী সেভ করেছো,
+            কেমন CV বানিয়েছো, পরীক্ষায় কত পেয়েছো, কোন কোর্স করছো, আর
+            SSC/HSC/Diploma/BSc রেজাল্ট চেকের ইতিহাস — সব এই পেজে দেখতে পাবে,
+            যেকোনো ডিভাইস থেকে।
+          </p>
           <Link
             href="/login"
             className="mt-5 inline-block rounded-full bg-navy px-6 py-3 text-[15px] font-bold text-white"
@@ -393,7 +498,7 @@ export default function AccountPage() {
             </div>
             <div className="glass rounded-[16px] px-4 py-3.5">
               <div className="text-[13px] text-muted">সেভ করা</div>
-              <div className="mt-0.5 text-[28px] font-extrabold">{toBn(saved.length)}</div>
+              <div className="mt-0.5 text-[28px] font-extrabold">{toBn(mergedSaved.length)}</div>
             </div>
             <div className="glass rounded-[16px] px-4 py-3.5">
               <div className="text-[13px] text-muted">ডাউনলোড</div>
@@ -440,15 +545,15 @@ export default function AccountPage() {
           {/* সেভ করা আইটেম */}
           <div className="glass mt-4 rounded-[20px] p-5">
             <h3 className="text-[18px] font-bold">
-              🔖 সেভ করা আইটেম ({toBn(saved.length)}টি)
+              🔖 আমার সেভ করা আইটেম ({toBn(mergedSaved.length)}টি)
             </h3>
             <p className="mb-2 text-[13px] text-muted">
               যেসব চাকরি, স্কলারশিপ বা ভর্তি তথ্য 🔖 দিয়ে সেভ করেছো।
             </p>
-            {saved.length === 0 ? (
-              <p className="py-6 text-center text-muted">এখনো কিছু সেভ করোনি।</p>
+            {mergedSaved.length === 0 ? (
+              <p className="py-6 text-center text-muted">এখনো কিছু সেভ করোনি। চাকরি বা স্কলারশিপ কার্ডে 🔖 সেভ করো চাপলেই এখানে আসবে।</p>
             ) : (
-              saved.slice(0, 20).map((s) => (
+              mergedSaved.slice(0, 20).map((s) => (
                 <div
                   key={s.id}
                   className="flex items-start gap-3 border-b border-navy/10 py-3 last:border-b-0"
@@ -489,7 +594,7 @@ export default function AccountPage() {
             ) : (
               courses.map((c, ci) => {
                 const key = "c" + ci;
-                const done = !!courseProg[key];
+                const done = !!mergedCourseProg[key];
                 return (
                   <label
                     key={key}
@@ -508,6 +613,78 @@ export default function AccountPage() {
                       </small>
                     </span>
                   </label>
+                );
+              })
+            )}
+          </div>
+
+          {/* পরীক্ষার ফলাফল */}
+          <div className="glass mt-4 rounded-[20px] p-5">
+            <h3 className="text-[18px] font-bold">📝 পরীক্ষার ফলাফল</h3>
+            <p className="mb-2 text-[13px] text-muted">
+              BCS, Bank মডেল টেস্ট আর চাকরি পরীক্ষায় কত পেয়েছো — স্কোর,
+              শতাংশ আর তারিখসহ।
+            </p>
+            {examRows.length === 0 ? (
+              <p className="py-6 text-center text-muted">
+                এখনো কোনো পরীক্ষা দাওনি। লগইন অবস্থায় পরীক্ষা জমা দিলেই
+                ফলাফল এখানে সেভ থাকবে।
+              </p>
+            ) : (
+              examRows.slice(0, 20).map((r, i) => {
+                const L = accLabel(r.action, r.detail || {});
+                return (
+                  <div
+                    key={i}
+                    className="flex items-start gap-3 border-b border-navy/10 py-3 last:border-b-0"
+                  >
+                    <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-full bg-emerald-100 text-[18px] text-emerald-800">
+                      ✅
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <b className="block text-[15px]">{L.s || L.t}</b>
+                      <span className="text-[13px] text-muted">{bnDate(r.created_at)}</span>
+                    </div>
+                    <span className="whitespace-nowrap text-[12px] text-muted">
+                      {timeAgo(r.created_at)}
+                    </span>
+                  </div>
+                );
+              })
+            )}
+          </div>
+
+          {/* রেজাল্ট চেকের ইতিহাস */}
+          <div className="glass mt-4 rounded-[20px] p-5">
+            <h3 className="text-[18px] font-bold">📋 রেজাল্ট চেকের ইতিহাস</h3>
+            <p className="mb-2 text-[13px] text-muted">
+              SSC, HSC, Diploma আর BSc — কোন রেজাল্ট কবে চেক করেছো, GPA/CGPA
+              কত ছিল। রোল নম্বর এখানে রাখা হয় না।
+            </p>
+            {resultRows.length === 0 ? (
+              <p className="py-6 text-center text-muted">
+                এখনো কোনো রেজাল্ট চেক করোনি। লগইন অবস্থায় রেজাল্ট চেক
+                করলেই ইতিহাস এখানে সেভ থাকবে।
+              </p>
+            ) : (
+              resultRows.slice(0, 20).map((r, i) => {
+                const L = accLabel(r.action, r.detail || {});
+                return (
+                  <div
+                    key={i}
+                    className="flex items-start gap-3 border-b border-navy/10 py-3 last:border-b-0"
+                  >
+                    <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-full bg-indigo-100 text-[18px] text-indigo-800">
+                      📋
+                    </span>
+                    <div className="min-w-0 flex-1">
+                      <b className="block text-[15px]">{L.s || "ফলাফল চেক"}</b>
+                      <span className="text-[13px] text-muted">{bnDate(r.created_at)}</span>
+                    </div>
+                    <span className="whitespace-nowrap text-[12px] text-muted">
+                      {timeAgo(r.created_at)}
+                    </span>
+                  </div>
                 );
               })
             )}
