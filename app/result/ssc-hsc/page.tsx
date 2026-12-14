@@ -147,12 +147,55 @@ const SUBJECT_NAMES: Record<string, string> = {
   "156": "CAREER EDUCATION",
 };
 
+/* HSC বিষয় কোড — SSC-র সাথে কিছু কোড মিলে যায় (109, 126, 129…),
+   তাই HSC-তে আলাদা তালিকা। বোর্ডের Grade Sheet-এর বানান। */
+const HSC_SUBJECT_NAMES: Record<string, string> = {
+  "101": "BANGLA",
+  "107": "ENGLISH",
+  "109": "ECONOMICS",
+  "111": "ISLAMIC HISTORY AND CULTURE",
+  "115": "HISTORY",
+  "117": "POLITICAL SCIENCE",
+  "118": "CIVICS AND GOOD GOVERNANCE",
+  "121": "LOGIC",
+  "123": "PSYCHOLOGY",
+  "125": "GEOGRAPHY",
+  "126": "GEOGRAPHY",
+  "129": "STATISTICS",
+  "130": "STATISTICS",
+  "174": "PHYSICS",
+  "175": "PHYSICS",
+  "176": "CHEMISTRY",
+  "177": "CHEMISTRY",
+  "178": "BIOLOGY",
+  "179": "BIOLOGY",
+  "239": "AGRICULTURE",
+  "240": "AGRICULTURE",
+  "253": "ACCOUNTING",
+  "254": "ACCOUNTING",
+  "265": "HIGHER MATHEMATICS",
+  "266": "HIGHER MATHEMATICS",
+  "269": "MARKETING",
+  "270": "MARKETING",
+  "272": "FINANCE, BANKING AND INSURANCE",
+  "273": "HOME SCIENCE",
+  "274": "HOME SCIENCE",
+  "275": "INFORMATION AND COMMUNICATION TECHNOLOGY",
+  "277": "BUSINESS ORGANISATION AND MANAGEMENT",
+  "278": "BUSINESS ORGANISATION AND MANAGEMENT",
+  "286": "ISLAMIC STUDIES",
+  "287": "ISLAMIC STUDIES",
+  "288": "ARABIC",
+  "289": "ARABIC",
+};
+
 /* data-র মধ্যে subject-সেরা array খোঁজে (code + name/grade থাকলে)। */
-function extractSubjects(data: EbrData): SubjectRow[] {
+function extractSubjects(data: EbrData, exam: EbrExam = "ssc"): SubjectRow[] {
+  const NAMES = exam === "hsc" ? HSC_SUBJECT_NAMES : SUBJECT_NAMES;
   const norm = (o: EbrData) => {
     const code = String(o["code"] ?? o["subjectCode"] ?? o["subject_code"] ?? "");
     const rawName = String(o["name"] ?? o["subjectName"] ?? o["subject_name"] ?? o["title"] ?? "");
-    const name = rawName && rawName !== code ? rawName : SUBJECT_NAMES[code] ?? rawName;
+    const name = rawName && rawName !== code ? rawName : NAMES[code] ?? rawName;
     /* বোর্ডের আসল letter grade-ই নেওয়া হয় (A+, A, A- হুবহু)।
        শুধু point থাকলে বোর্ডের নিয়মে letter বসে: 5.00=A+, 4.00=A,
        3.50=A-, 3.00=B, 2.00=C, 1.00=D, 0=F। */
@@ -210,7 +253,7 @@ function extractSubjects(data: EbrData): SubjectRow[] {
       const code = m[1];
       if (seen.has(code)) continue;
       seen.add(code);
-      const name = SUBJECT_NAMES[code] ?? code;
+      const name = NAMES[code] ?? code;
       rows.push({ code, name, grade: m[2], ca: isCaSubject(code, name) });
     }
     return rows;
@@ -243,7 +286,7 @@ function extractSubjects(data: EbrData): SubjectRow[] {
       const rows: SubjectRow[] = [];
       for (const [k, val] of Object.entries(v)) {
         if (/^\d{3}$/.test(k) && typeof val === "string") {
-          const name = SUBJECT_NAMES[k] ?? k;
+          const name = NAMES[k] ?? k;
           rows.push({ code: k, name, grade: val, ca: isCaSubject(k, name) });
         }
       }
@@ -325,7 +368,7 @@ function SscHscResultCard({
   const typeText =
     get(["studtype", "type", "candidatetype", "studenttype", "restype", "examtype", "regtype", "category"]) ||
     findValue(/^(REGULAR|IRREGULAR)$/i);
-  const subjects = extractSubjects(data);
+  const subjects = extractSubjects(data, exam);
 
   /* বোর্ডের পুরনো Grade Sheet-এর মতো দুই কলামে তথ্য:
      বামে Roll/Board/Group/Type/Result/GPA, ডানে Name/Father/Mother/DOB/Institute। */
