@@ -7,6 +7,7 @@ import { itemsOf } from "@/lib/content";
 import { useNow } from "@/lib/useNow";
 import AdSlot from "@/components/AdSlot";
 import SaveButton from "@/components/SaveButton";
+import FaqSection from "@/components/FaqSection";
 import {
   scholarships as fallbackLocal,
   foreignScholarships as fallbackForeign,
@@ -266,6 +267,27 @@ export default function ScholarshipsPage() {
           স্কলারশিপ অ্যালার্ট সেট করো →
         </Link>
       </div>
+
+      <FaqSection
+        items={[
+          {
+            q: "কোন কোন বিদেশি স্কলারশিপ এখানে আছে?",
+            a: "Chevening, Commonwealth, MEXT, DAAD, Erasmus Mundus, Australia Awards, Türkiye Burslari আর CSC — এই ৮টি বিদেশি স্কলারশিপের তথ্য আছে, দেশি উপবৃত্তির পাশাপাশি।",
+          },
+          {
+            q: "ডেডলাইন পেরিয়ে গেলে কী হয়?",
+            a: "ডেডলাইন পেরিয়ে যাওয়া স্কলারশিপের কার্ড সরে যায়, যাতে পুরনো তথ্য দেখে কেউ ভুল না করে। তথ্য প্রতি সপ্তাহে সোমবার যাচাই করা হয়।",
+          },
+          {
+            q: "আবেদনের আগে কী যাচাই করব?",
+            a: "যোগ্যতা, ডেডলাইন আর প্রয়োজনীয় কাগজপত্র অফিসিয়াল স্কলারশিপ ওয়েবসাইটে মিলিয়ে নাও — কার্ডের লিংক অফিসিয়াল পেজেই নিয়ে যায়।",
+          },
+          {
+            q: "নতুন স্কলারশিপ এলে খবর পাব কীভাবে?",
+            a: "স্কলারশিপ অ্যালার্টে সাইনআপ করে রাখলে তোমার লেভেল আর পছন্দের সাথে মেলা স্কলারশিপের খবর ইমেইলে পাঠানো হয়।",
+          },
+        ]}
+      />
     </div>
   );
 }
