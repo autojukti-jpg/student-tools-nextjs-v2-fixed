@@ -622,7 +622,7 @@ export default function AccountPage() {
           <div className="glass mt-4 rounded-[20px] p-5">
             <h3 className="text-[18px] font-bold">📝 পরীক্ষার ফলাফল</h3>
             <p className="mb-2 text-[13px] text-muted">
-              BCS, Bank মডেল টেস্ট আর চাকরি পরীক্ষায় কত পেয়েছো — স্কোর,
+              BCS, Bank মডেল টেস্ট, SSC/HSC MCQ আর চাকরি পরীক্ষায় কত পেয়েছো — স্কোর,
               শতাংশ আর তারিখসহ।
             </p>
             {examRows.length === 0 ? (
