@@ -262,7 +262,7 @@ function DiplomaForm() {
   const [roll, setRoll] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [result, setResult] = useState<BtebRecord | null>(null);
+  const [result, setResult] = useState<BtebRecord[] | null>(null);
 
   /* API থেকে কারিকুলাম তালিকা আনো — না এলে বেক করা তালিকাই থাকবে। */
   useEffect(() => {
@@ -321,17 +321,29 @@ function DiplomaForm() {
         return;
       }
       const obj = j as { success?: boolean; error?: string; data?: unknown };
-      let item: BtebRecord | null = null;
+      let items: BtebRecord[] = [];
       if (obj.success !== false) {
         if (Array.isArray(obj.data) && obj.data.length)
-          item = btebPickBestRecord(obj.data as BtebRecord[]);
-        else if (isObj(obj.data)) item = obj.data as BtebRecord;
+          items = (obj.data as BtebRecord[]).filter(
+            (it) =>
+              it &&
+              typeof it === "object" &&
+              Array.isArray(it.semesterResults) &&
+              it.semesterResults.some((sem) => btebHasGpa(sem)),
+          );
+        else if (isObj(obj.data)) items = [obj.data as BtebRecord];
       }
+      items.sort(
+        (a, b) =>
+          (parseInt(String(b.regulation ?? ""), 10) || 0) -
+          (parseInt(String(a.regulation ?? ""), 10) || 0),
+      );
+      const item = items[0] ?? null;
       if (!item) {
         setError(obj.error ? String(obj.error) : BTEB_NOT_FOUND);
         return;
       }
-      setResult(item);
+      setResult(items);
       // লগইন থাকলে রেজাল্ট চেকের ইতিহাস অ্যাকাউন্টে থাকবে — রোল সেভ হয় না।
       try {
         const inst =
@@ -408,9 +420,11 @@ function DiplomaForm() {
       {!loading && error && <ErrorBox msg={error} />}
       {!loading && result && (
         <>
-          <div className="mt-6">
-            <DiplomaResult item={result} curriculumName={curriculumName} />
-          </div>
+          {result.map((it, i) => (
+            <div className="mt-6" key={i}>
+              <DiplomaResult item={it} curriculumName={curriculumName} />
+            </div>
+          ))}
           <PrintButton />
         </>
       )}
