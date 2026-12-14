@@ -6,25 +6,29 @@ import ExamRunner from "@/components/ExamRunner";
 
 const bn = (n: number) => n.toLocaleString("bn-BD");
 
-const bnNum = (n: number) => n.toLocaleString("bn-BD");
-
-/* BCS ১০টি + Bank ১০টি মডেল টেস্ট, সালসহ। প্রশ্ন যাচাই করা প্রশ্নব্যাংক
-   থেকে বিষয়ভিত্তিক কোটায় সাজানো (exam-data.json level 13–32)। */
+/* বিগত বছরের আসল প্রশ্ন — BCS ১০ সেট + Bank ১০ সেট, সালসহ
+   (exam-data.json level 13–32) */
 const TESTS = [
-  ...Array.from({ length: 10 }, (_, i) => ({
-    level: 13 + i,
-    name: `BCS মডেল টেস্ট ${bnNum(i + 1)} — ২০২৬`,
-    desc: "BCS প্রিলিমিনারি পরীক্ষার আদলে সাজানো পূর্ণাঙ্গ মডেল টেস্ট — বাংলা, ইংরেজি, গণিত, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি, বিজ্ঞান, আইসিটি ও মানসিক দক্ষতা।",
-    badge: "BCS প্রিলিমিনারি · ২০২৬",
-    category: "bcs" as const,
-  })),
-  ...Array.from({ length: 10 }, (_, i) => ({
-    level: 23 + i,
-    name: `Bank মডেল টেস্ট ${bnNum(i + 1)} — ২০২৬`,
-    desc: "ব্যাংক নিয়োগ পরীক্ষার আদলে সাজানো পূর্ণাঙ্গ মডেল টেস্ট — বাংলা, ইংরেজি, গণিত, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি, বিজ্ঞান, আইসিটি ও মানসিক দক্ষতা।",
-    badge: "ব্যাংক নিয়োগ · ২০২৬",
-    category: "bank" as const,
-  })),
+  { level: 13, name: "৪৭তম BCS প্রিলিমিনারি — ২০২৫", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 14, name: "৪৬তম BCS প্রিলিমিনারি — ২০২৪", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 15, name: "৪৫তম BCS প্রিলিমিনারি — ২০২৩", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 16, name: "৪৪তম BCS প্রিলিমিনারি — ২০২২", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 17, name: "৪৩তম BCS প্রিলিমিনারি — ২০২১", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 18, name: "৪১তম BCS প্রিলিমিনারি — ২০২১", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 19, name: "৪০তম BCS প্রিলিমিনারি — ২০১৯", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 20, name: "৩৯তম BCS প্রিলিমিনারি — ২০১৮", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 21, name: "৩৮তম BCS প্রিলিমিনারি — ২০১৭", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 22, name: "৩৭তম BCS প্রিলিমিনারি — ২০১৬", desc: "এই সেটের সব প্রশ্ন আসল BCS প্রিলিমিনারি পরীক্ষায় এসেছিল।", badge: "BCS বিগত বছরের প্রশ্ন", category: "bcs" as const },
+  { level: 23, name: "Combined 9 Bank Officer (General) — ২০২৫", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 24, name: "Combined 7 Bank Officer (Cash) — ২০২৪", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 25, name: "Combined 10 Bank Officer (General) — ২০২৪", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 26, name: "Bangladesh Bank Assistant Director — ২০২৩", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 27, name: "Combined 10 Bank Senior Officer — ২০২৩", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 28, name: "Combined 5 Bank Officer — ২০১৯", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 29, name: "Combined 8 Bank Officer — ২০১৯", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 30, name: "Bangladesh Bank Officer (General) — ২০১৯", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 31, name: "Rupali Bank Senior Officer — ২০১৯", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
+  { level: 32, name: "Bangladesh Bank Assistant Director — ২০১৮", desc: "এই সেটের সব প্রশ্ন আসল ব্যাংক নিয়োগ পরীক্ষায় এসেছিল।", badge: "Bank বিগত বছরের প্রশ্ন", category: "bank" as const },
 ];
 
 export default function MockTestPage() {
@@ -55,11 +59,11 @@ export default function MockTestPage() {
             className="glass rounded-[20px] p-6 text-left sm:p-8"
           >
             <span className="w-fit rounded-full bg-navy px-3 py-1 text-[13px] font-bold text-white">
-              BCS প্রিলিমিনারি · ২০২৬
+              BCS বিগত বছরের প্রশ্ন
             </span>
             <h2 className="mt-4 text-[26px] font-bold leading-snug">BCS মডেল টেস্ট</h2>
             <p className="mt-2 text-[15px] leading-relaxed text-muted">
-              ১০টি মডেল টেস্ট — যেকোনো একটা বেছে সরাসরি পরীক্ষা দাও।
+              বিগত ১০টি BCS পরীক্ষার আসল প্রশ্ন, সালসহ — যেকোনো একটা বেছে সরাসরি পরীক্ষা দাও।
             </p>
             <p className="mt-4 text-[16px] font-bold text-accent">মডেল টেস্টগুলো দেখো →</p>
           </button>
@@ -69,11 +73,11 @@ export default function MockTestPage() {
             className="glass rounded-[20px] p-6 text-left sm:p-8"
           >
             <span className="w-fit rounded-full bg-navy px-3 py-1 text-[13px] font-bold text-white">
-              ব্যাংক নিয়োগ · ২০২৬
+              Bank বিগত বছরের প্রশ্ন
             </span>
             <h2 className="mt-4 text-[26px] font-bold leading-snug">Bank মডেল টেস্ট</h2>
             <p className="mt-2 text-[15px] leading-relaxed text-muted">
-              ১০টি মডেল টেস্ট — যেকোনো একটা বেছে সরাসরি পরীক্ষা দাও।
+              বিগত ১০টি ব্যাংক পরীক্ষার আসল প্রশ্ন, সালসহ — যেকোনো একটা বেছে সরাসরি পরীক্ষা দাও।
             </p>
             <p className="mt-4 text-[16px] font-bold text-accent">মডেল টেস্টগুলো দেখো →</p>
           </button>
@@ -88,7 +92,7 @@ export default function MockTestPage() {
             ← BCS / Bank বেছে নাও
           </button>
           <h2 className="mt-5 text-2xl font-bold text-navy">
-            {category === "bcs" ? "BCS মডেল টেস্ট — ২০২৬" : "Bank মডেল টেস্ট — ২০২৬"}
+            {category === "bcs" ? "BCS বিগত বছরের প্রশ্ন" : "Bank বিগত বছরের প্রশ্ন"}
           </h2>
           <div className="mt-5 grid gap-5 md:grid-cols-2">
           {TESTS.filter((t) => t.category === category).map((test) => (
