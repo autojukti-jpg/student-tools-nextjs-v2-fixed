@@ -1149,7 +1149,7 @@
       "ii ও iii",
       "i, ii ও iii"
      ],
-     "answer": 0,
+     "answer": 1,
      "explanation": ""
     },
     {
@@ -1227,17 +1227,6 @@
       "এন্ডোপ্লাজমিক রেটিকুলাম"
      ],
      "answer": 1,
-     "explanation": ""
-    },
-    {
-     "q": "বীজহীন ফল উৎপাদনে কোনটির ব্যবহার রয়েছে?",
-     "options": [
-      "ইথিলিন",
-      "সাইটোকাইনিন",
-      "জিবেরেলিন",
-      "অক্সিন"
-     ],
-     "answer": 3,
      "explanation": ""
     },
     {
@@ -2719,17 +2708,6 @@
      "explanation": ""
     },
     {
-     "q": "Passage: 26 March, our Independence Day, is one of the most important state festivals. The day is celebrated every year in the country with great enthusiasm and fervour. It is a national holiday. All offices, educational institutions, shops and factories remain closed on this day. The day begins with a 31 gun salute. Early in the morning the President and the Prime Minister, on behalf of the nation place floral wreaths at the National Mausoleum at Savar. Then other leaders, political parties, diplomats, social and cultural organisations, educational institutions and freedom fighters pay homage to the martyrs. People from all walks of life also go there in rallies and processions. There are many cultural programmes throughout the day, highlighting the heroic struggle and sacrifice in 1971. In Bangabandhu National Stadium, school children, scouts and girls guides take part in various displays to entertain thousands of spectators. Educational institutions also organise their individual programmes. Sports meets and tournaments are also organised on the day, including the exciting boat race in the river Buriganga. In the evening, all major public buildings are illuminated with colourful lights. Bangla Academy, Bangladesh Shilpakala Academy and other socio-cultural organisations hold cultural functions.\nThe National Memorial located at Savar stands for -----.",
-     "options": [
-      "Mass Upsurge in 1969",
-      "Language Movement in 1952",
-      "Martyred heroes",
-      "War of Liberation in 1971"
-     ],
-     "answer": 3,
-     "explanation": ""
-    },
-    {
      "q": "Passage: 26 March, our Independence Day, is one of the most important state festivals. The day is celebrated every year in the country with great enthusiasm and fervour. It is a national holiday. All offices, educational institutions, shops and factories remain closed on this day. The day begins with a 31 gun salute. Early in the morning the President and the Prime Minister, on behalf of the nation place floral wreaths at the National Mausoleum at Savar. Then other leaders, political parties, diplomats, social and cultural organisations, educational institutions and freedom fighters pay homage to the martyrs. People from all walks of life also go there in rallies and processions. There are many cultural programmes throughout the day, highlighting the heroic struggle and sacrifice in 1971. In Bangabandhu National Stadium, school children, scouts and girls guides take part in various displays to entertain thousands of spectators. Educational institutions also organise their individual programmes. Sports meets and tournaments are also organised on the day, including the exciting boat race in the river Buriganga. In the evening, all major public buildings are illuminated with colourful lights. Bangla Academy, Bangladesh Shilpakala Academy and other socio-cultural organisations hold cultural functions.\nWhich of the following has the closest meaning of the word 'enthusiasm'?",
      "options": [
       "Entertainment",
@@ -3932,17 +3910,6 @@
      "explanation": ""
     },
     {
-     "q": "মোট সদস্য সংখ্যা ১৭ জন — স্থানীয় সরকার প্রতিষ্ঠানটি কোনটি?",
-     "options": [
-      "পৌরসভা",
-      "ইউনিয়ন পরিষদ",
-      "জেলা পরিষদ",
-      "সিটি কর্পোরেশন"
-     ],
-     "answer": 0,
-     "explanation": "পৌরসভার মোট সদস্য সংখ্যা ১৭ জন।"
-    },
-    {
      "q": "টেকসই উন্নয়নের বড় চ্যালেঞ্জ হলো— i. সম্পদের অসম বণ্টন ii. বৈষম্য বৃদ্ধি iii. নিরক্ষরতা। নিচের কোনটি সঠিক?",
      "options": [
       "i ও ii",
@@ -4608,17 +4575,6 @@
      "explanation": ""
     },
     {
-     "q": "উদ্দীপক: 10 kg ভরের একটি স্থির বস্তুর উপর 10 s যাবৎ 22 N বল প্রয়োগ করা হলো। বস্তুটি যে তলে চলছিলো তার ঘর্ষণ বলের মান 2 N। উপরোক্ত তথ্যের আলোকে নিচের কোনটি সঠিক?",
-     "options": [
-      "সময়ের সাথে বস্তুর গতিশক্তি হ্রাস পায়",
-      "প্রথম 5 s-এ অতিক্রান্ত দূরত্ব পরবর্তী 5 s-এ অতিক্রান্ত দূরত্বের সমান",
-      "বস্তুর উপর কার্যকর বল 24 N",
-      "বলের ঘাত, বস্তুর শেষ ভরবেগের সমান"
-     ],
-     "answer": 3,
-     "explanation": ""
-    },
-    {
      "q": "উদ্দীপক: দুইটি বস্তু A ও B পৃথিবী পৃষ্ঠে 3 m ব্যবধানে রাখা আছে। এদের ভর যথাক্রমে 1 kg ও 500 g। চন্দ্রপৃষ্ঠে অভিকর্ষজ ত্বরণের মান 1.63 ms⁻²। চন্দ্রপৃষ্ঠে B বস্তুটির ওজন কত?",
      "options": [
       "0.815 N",
@@ -4638,17 +4594,6 @@
       "3.70×10⁻¹² N"
      ],
      "answer": 3,
-     "explanation": ""
-    },
-    {
-     "q": "উদ্দীপক: একটি পুকুরের দৈর্ঘ্য, প্রস্থ ও গভীরতা যথাক্রমে ৩০ মিটার, ২০ মিটার ও ৩ মিটার। পুকুরটি পানি দিয়ে পূর্ণ। পুকুরটির পানির ভর কত?",
-     "options": [
-      "১৮ কেজি",
-      "১৮০০ কেজি",
-      "১.৮ × ১০⁶ কেজি",
-      "৬ × ১০⁵ কেজি"
-     ],
-     "answer": 2,
      "explanation": ""
     },
     {
@@ -6117,7 +6062,7 @@
       "১২টি",
       "২৪টি"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": ""
     },
     {
@@ -6292,17 +6237,6 @@
       "আম"
      ],
      "answer": 1,
-     "explanation": ""
-    },
-    {
-     "q": "শাপলা কোন পর্বের অন্তর্ভুক্ত?",
-     "options": [
-      "২",
-      "৫",
-      "৬",
-      "৮"
-     ],
-     "answer": 0,
      "explanation": ""
     },
     {
@@ -6511,7 +6445,7 @@
       "ধুতুরা",
       "শিমুল"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": "জবা ফুলে পুংকেশর দলের (পাপড়ির) সাথে লেগে থাকে, অর্থাৎ দললগ্ন পুংস্তবক রয়েছে।"
     }
    ]
@@ -9074,7 +9008,7 @@
       "স্থূলকোণ",
       "পূরককোণ"
      ],
-     "answer": 2,
+     "answer": 0,
      "explanation": ""
     },
     {
@@ -12460,17 +12394,6 @@
      "explanation": ""
     },
     {
-     "q": "সবচেয়ে বেশি খাদ্যসার শোষণ হয় কোথায়?",
-     "options": [
-      "ইলিয়াম",
-      "জেজুনাম",
-      "সিকাম",
-      "ডিওডেনাম"
-     ],
-     "answer": 1,
-     "explanation": ""
-    },
-    {
      "q": "কোনটিকে হৃৎপিণ্ডের পেসমেকার বলা হয়?",
      "options": [
       "সাইনো অ্যাট্রিয়াল নোড",
@@ -12552,17 +12475,6 @@
       "অতিরিক্ত ওজন",
       "১ম শ্রেণির স্থূলতা",
       "২য় শ্রেণির স্থূলতা"
-     ],
-     "answer": 2,
-     "explanation": ""
-    },
-    {
-     "q": "রুই মাছের গলবিলীয় অঞ্চলে কতটি ফুলকা ছিদ্র থাকে?",
-     "options": [
-      "৩ জোড়া",
-      "৪ জোড়া",
-      "৫ জোড়া",
-      "৬ জোড়া"
      ],
      "answer": 2,
      "explanation": ""
@@ -12892,7 +12804,7 @@
       "৪র্থ",
       "৫ম"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": ""
     },
     {
@@ -12946,17 +12858,6 @@
       "i ও iii",
       "ii ও iii",
       "i, ii ও iii"
-     ],
-     "answer": 3,
-     "explanation": ""
-    },
-    {
-     "q": "AB + BC-এর দ্বৈত পরিপূরক কোনটি?",
-     "options": [
-      "(AB ⊕ BC) এর পরিপূরক",
-      "(AB + BC) এর পরিপূরক",
-      "(ĀB̄ + BC) এর পরিপূরক",
-      "(ĀB̄ + B̄C̄) এর পরিপূরক"
      ],
      "answer": 3,
      "explanation": ""
@@ -13026,17 +12927,6 @@
      ],
      "answer": 1,
      "explanation": "কোরকে ঘিরে থাকা স্তরটি ক্ল্যাডিং।"
-    },
-    {
-     "q": "উদ্দীপক: অপটিক্যাল ফাইবারের প্রস্থচ্ছেদের চিত্র, যেখানে মাঝখানের কোরকে ঘিরে বাইরের একটি স্তর আছে।\nপ্রশ্ন: অপটিক্যাল ফাইবারের ক্ষেত্রে— i. বিভিন্ন তরঙ্গদৈর্ঘ্যের আলোক রশ্মি পাঠানো যায় ii. স্বল্প দূরত্বে হাই স্পিড ট্রান্সমিশন হয় iii. প্রযুক্তি সহজলভ্য। নিচের কোনটি সঠিক?",
-     "options": [
-      "i ও ii",
-      "i ও iii",
-      "ii ও iii",
-      "i, ii ও iii"
-     ],
-     "answer": 0,
-     "explanation": "i ও ii সঠিক; প্রযুক্তিটি ব্যয়বহুল ও সহজলভ্য নয়।"
     }
    ]
   },
@@ -13973,7 +13863,7 @@
      "q": "'কপিল দাস মুর্মুর শেষ কাজ' গল্পে জমিদার ও কৃষকদের মধ্যে মধ্যস্বত্বভোগী শ্রেণিকে কী বলা হয়?"
     },
     {
-     "answer": 3,
+     "answer": 2,
      "explanation": "উচ্চাকাঙ্ক্ষা ও আভিজাত্য দেখানোর মোহে ঋণগ্রস্ত হয়ে তাকে অমানবিক পরিশ্রম করতে হয়।",
      "options": [
       "প্রতিহিংসা",
@@ -14039,7 +13929,7 @@
      "q": "মোহাম্মদী বেগ কত টাকার বিনিময়ে সিরাজকে হত্যা করতে চেয়েছিল?"
     },
     {
-     "answer": 1,
+     "answer": 3,
      "explanation": "ক্ষমতার লোভে নবাবের পতন ঘটানোর চেষ্টা তার স্বার্থপরতার প্রমাণ।",
      "options": [
       "নিষ্ঠুরতা",
@@ -14072,7 +13962,7 @@
      "q": "উদ্দীপক: 'তোমাকে পাওয়ার জন্যে, হে স্বাধীনতা... আর কতবার ভাসতে হবে রক্তগঙ্গায়?' উদ্দীপকের শেষ চরণের সঙ্গে 'রেইনকোট' গল্পের সাদৃশ্য রয়েছে নিচের কোন বিষয়টিতে?"
     },
     {
-     "answer": 0,
+     "answer": 2,
      "explanation": "যুদ্ধ ও রক্তপাতের মধ্য দিয়েই মানবসভ্যতা মুক্তির পথে এগিয়ে চলেছে।",
      "options": [
       "পৃথিবীর ক্রমমুক্তি",
@@ -14124,17 +14014,6 @@
       "নিঃস্বার্থভাবে সাধারণ মানুষের উপকার করে"
      ],
      "answer": 0,
-     "explanation": ""
-    },
-    {
-     "q": "উদ্দীপক: রহমত আলী জিনের ভয় দেখিয়ে গ্রামের সহজ-সরল মানুষের কাছ থেকে টাকা হাতিয়ে নেন। গ্রামের স্কুল শিক্ষক প্রতিবাদ করলে রহমত আলী তাকে ‘নাস্তিক’ আখ্যা দিয়ে গ্রামছাড়া করার হুমকি দেন।\nপ্রশ্ন: উদ্দীপকের স্কুল শিক্ষকের পরিণতি ‘লালসালু’ উপন্যাসের কোন দিকটিকে নির্দেশ করে? i. কুসংস্কারের বিরুদ্ধে যুক্তিবাদী কণ্ঠস্বর রুদ্ধ হওয়া ii. গ্রামীণ সমাজ ব্যবস্থায় শিক্ষিত মানুষের অসহায়ত্ব iii. ভণ্ডামির কাছে সততার চূড়ান্ত পরাজয়। নিচের কোনটি সঠিক?",
-     "options": [
-      "i ও ii",
-      "i ও iii",
-      "ii ও iii",
-      "i, ii ও iii"
-     ],
-     "answer": 1,
      "explanation": ""
     },
     {
@@ -14849,17 +14728,6 @@
      "explanation": ""
     },
     {
-     "q": "প্রতিমাসে ২০০ টাকা হারে বার্ষিক বিমা খরচ ২,৪০০ টাকা, যার এক-তৃতীয়াংশ (১/৩) পরিশোধ হয়নি। আয় বিবরণীতে বিমা খরচ হবে—",
-     "options": [
-      "নগদানভিত্তিক হিসাবরক্ষণ পদ্ধতিতে ১,৬০০ টাকা",
-      "বকেয়াভিত্তিক হিসাবরক্ষণ পদ্ধতিতে ২,৪০০ টাকা",
-      "নগদানভিত্তিক হিসাবরক্ষণ পদ্ধতিতে ২,৪০০ টাকা",
-      "বকেয়াভিত্তিক হিসাবরক্ষণ পদ্ধতিতে ৩,২০০ টাকা"
-     ],
-     "answer": 1,
-     "explanation": "বকেয়াভিত্তিক পদ্ধতিতে পুরো বছরের খরচ ২,৪০০ টাকাই দেখাতে হয়।"
-    },
-    {
      "q": "ব্যবসা প্রতিষ্ঠানের নামে হিসাব রাখা হয় কোন নীতির ভিত্তিতে?",
      "options": [
       "ব্যবসায়িক সত্তা",
@@ -15034,17 +14902,6 @@
      ],
      "answer": 2,
      "explanation": "মোট সুদ ১৫,০০০ − পরিশোধিত ১০,০০০ = বকেয়া ৫,০০০ টাকা।"
-    },
-    {
-     "q": "অগ্রিম আয়কে মোট আয় থেকে বাদ দিতে হয় কোন নীতির ভিত্তিতে?",
-     "options": [
-      "মিলকরণ",
-      "পূর্ণপ্রকাশ",
-      "রাজস্ব স্বীকৃতি",
-      "বস্তুনিষ্ঠতা"
-     ],
-     "answer": 0,
-     "explanation": ""
     },
     {
      "q": "উদ্দীপক: ২০২৫ সালের ১ জানুয়ারি তারিখে রহমত ব্রাদার্স-এর অনাদায়ী পাওনা সঞ্চিতির পরিমাণ ৭০০ টাকা। প্রাপ্য হিসাবের জের ৩৫,০০০ টাকা এবং অলিখিত অনাদায়ী পাওনা ৩,০০০ টাকা। প্রাপ্য হিসাবের ওপর ৫% হারে অনাদায়ী পাওনা সঞ্চিতি ধার্য করার সিদ্ধান্ত গৃহীত হয়।\nপ্রশ্ন: আয় বিবরণীতে অনাদায়ী পাওনা খরচের পরিমাণ কত?",
@@ -16584,7 +16441,7 @@
       "ইভটিজিং",
       "সন্ত্রাসবাদ"
      ],
-     "answer": 1,
+     "answer": 2,
      "explanation": ""
     },
     {
@@ -16594,17 +16451,6 @@
       "নতুন কর্মসংস্থান সৃষ্টি করা",
       "সুযোগের সমতা নিশ্চিত করা",
       "বেসরকারি সহযোগিতা গ্রহণ করা"
-     ],
-     "answer": 2,
-     "explanation": ""
-    },
-    {
-     "q": "নিচের কোন নিয়োগ সরকারি কর্ম কমিশনের এখতিয়ারভুক্ত নয়?",
-     "options": [
-      "শাকিল ‘ক’ উপজেলা স্বাস্থ্য কমপ্লেক্সের দায়িত্বপ্রাপ্ত চিকিৎসক",
-      "শিমুলের বাবা সরকারি কলেজের রাষ্ট্রবিজ্ঞানের অধ্যাপক",
-      "মনির বাবা একজন পুলিশ অফিসার",
-      "কেয়া ‘চ’ স্কুল অ্যান্ড কলেজের রসায়ন বিভাগের প্রভাষক"
      ],
      "answer": 2,
      "explanation": ""
@@ -16703,7 +16549,7 @@
       "C.E",
       "E.3"
      ],
-     "answer": 3,
+     "answer": 1,
      "explanation": ""
     },
     {
@@ -19508,7 +19354,7 @@
      "q": "সার্বজনীন গেইট হলো— i. NAND ii. XOR iii. NOR। নিচের কোনটি সঠিক?"
     },
     {
-     "answer": 1,
+     "answer": 0,
      "explanation": "হেডার, বডি ও ফুটার—মোট 3টি অংশ।",
      "options": [
       "2",
@@ -19563,7 +19409,7 @@
      "q": "প্রসেসরের সবচেয়ে কাছে থাকে কোনটি?"
     },
     {
-     "answer": 1,
+     "answer": 2,
      "explanation": "নিরীক্ষণ বা টেস্টিংয়ে 20%–40% সময় ব্যয় হয়।",
      "options": [
       "রক্ষণাবেক্ষণ",
@@ -19607,7 +19453,7 @@
      "q": "উদ্দীপক: #include <stdio.h> main() { int a, b; b = 10; a = b % 5; printf(\"%d\", a); } — প্রোগ্রামটির আউটপুট কত?"
     },
     {
-     "answer": 3,
+     "answer": 0,
      "explanation": "সি কেস সেনসিটিভ এবং মধ্যম ও উচ্চ স্তরের ভাষা হিসেবে স্বীকৃত।",
      "options": [
       "i ও ii",
@@ -20844,17 +20690,6 @@
      ],
      "answer": 3,
      "explanation": "বিক্রয় ১০০, লাভ ২৫, ক্রয়মূল্য ৭৫; হার = ২৫/৭৫ × ১০০ = ৩৩.৩৩%।"
-    },
-    {
-     "q": "রিয়াদ কোম্পানি লি.-এর অনুমোদিত মূলধন প্রতিটি ১০ টাকা মূল্যের ১,০০,০০০ শেয়ারে বিভক্ত। ইস্যুকৃত মূলধনের পরিমাণ ৮০% এবং বিলিকৃত মূলধনের পরিমাণ ৭০% হলে, রিয়াদ কোম্পানি লি.-এর বিলিকৃত মূলধনের পরিমাণ কত?",
-     "options": [
-      "৫,৬০,০০০ টাকা",
-      "৭,০০,০০০ টাকা",
-      "৮,০০,০০০ টাকা",
-      "১০,০০,০০০ টাকা"
-     ],
-     "answer": 0,
-     "explanation": ""
     },
     {
      "q": "নিট মুনাফার অনুপাতের আদর্শ মান হলো—",
