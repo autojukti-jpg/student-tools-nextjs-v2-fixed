@@ -16,16 +16,19 @@ const TESTS = [
     name: `BCS মডেল টেস্ট ${bnNum(i + 1)} — ২০২৬`,
     desc: "BCS প্রিলিমিনারি পরীক্ষার আদলে সাজানো পূর্ণাঙ্গ মডেল টেস্ট — বাংলা, ইংরেজি, গণিত, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি, বিজ্ঞান, আইসিটি ও মানসিক দক্ষতা।",
     badge: "BCS প্রিলিমিনারি · ২০২৬",
+    category: "bcs" as const,
   })),
   ...Array.from({ length: 10 }, (_, i) => ({
     level: 23 + i,
     name: `Bank মডেল টেস্ট ${bnNum(i + 1)} — ২০২৬`,
     desc: "ব্যাংক নিয়োগ পরীক্ষার আদলে সাজানো পূর্ণাঙ্গ মডেল টেস্ট — বাংলা, ইংরেজি, গণিত, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি, বিজ্ঞান, আইসিটি ও মানসিক দক্ষতা।",
     badge: "ব্যাংক নিয়োগ · ২০২৬",
+    category: "bank" as const,
   })),
 ];
 
 export default function MockTestPage() {
+  const [category, setCategory] = useState<"bcs" | "bank" | null>(null);
   const [chosenLevel, setChosenLevel] = useState<number | null>(null);
 
   const chosen = TESTS.find((t) => t.level === chosenLevel);
@@ -44,9 +47,51 @@ export default function MockTestPage() {
         ব্যাখ্যাসহ পূর্ণ উত্তরপত্র পাবে।
       </p>
 
-      {chosenLevel === null ? (
+      {chosenLevel === null && category === null ? (
         <div className="mt-8 grid gap-5 md:grid-cols-2">
-          {TESTS.map((test) => (
+          <button
+            type="button"
+            onClick={() => setCategory("bcs")}
+            className="glass rounded-[20px] p-6 text-left sm:p-8"
+          >
+            <span className="w-fit rounded-full bg-navy px-3 py-1 text-[13px] font-bold text-white">
+              BCS প্রিলিমিনারি · ২০২৬
+            </span>
+            <h2 className="mt-4 text-[26px] font-bold leading-snug">BCS মডেল টেস্ট</h2>
+            <p className="mt-2 text-[15px] leading-relaxed text-muted">
+              ১০টি মডেল টেস্ট — যেকোনো একটা বেছে সরাসরি পরীক্ষা দাও।
+            </p>
+            <p className="mt-4 text-[16px] font-bold text-accent">মডেল টেস্টগুলো দেখো →</p>
+          </button>
+          <button
+            type="button"
+            onClick={() => setCategory("bank")}
+            className="glass rounded-[20px] p-6 text-left sm:p-8"
+          >
+            <span className="w-fit rounded-full bg-navy px-3 py-1 text-[13px] font-bold text-white">
+              ব্যাংক নিয়োগ · ২০২৬
+            </span>
+            <h2 className="mt-4 text-[26px] font-bold leading-snug">Bank মডেল টেস্ট</h2>
+            <p className="mt-2 text-[15px] leading-relaxed text-muted">
+              ১০টি মডেল টেস্ট — যেকোনো একটা বেছে সরাসরি পরীক্ষা দাও।
+            </p>
+            <p className="mt-4 text-[16px] font-bold text-accent">মডেল টেস্টগুলো দেখো →</p>
+          </button>
+        </div>
+      ) : chosenLevel === null ? (
+        <>
+          <button
+            type="button"
+            onClick={() => setCategory(null)}
+            className="mt-6 rounded-full bg-white/70 px-5 py-2.5 text-[15px] font-bold text-navy shadow-sm"
+          >
+            ← BCS / Bank বেছে নাও
+          </button>
+          <h2 className="mt-5 text-2xl font-bold text-navy">
+            {category === "bcs" ? "BCS মডেল টেস্ট — ২০২৬" : "Bank মডেল টেস্ট — ২০২৬"}
+          </h2>
+          <div className="mt-5 grid gap-5 md:grid-cols-2">
+          {TESTS.filter((t) => t.category === category).map((test) => (
             <div
               key={test.level}
               className="glass flex flex-col rounded-[20px] p-6 sm:p-8"
@@ -72,7 +117,8 @@ export default function MockTestPage() {
               </button>
             </div>
           ))}
-        </div>
+          </div>
+        </>
       ) : (
         <>
           <button
