@@ -30,7 +30,8 @@ function asScholarshipArray(v: unknown): ScholarshipItem[] {
       typeof x === "object" &&
       x !== null &&
       (typeof (x as ScholarshipItem).title === "string" ||
-        typeof (x as ScholarshipItem).name === "string"),
+        typeof (x as ScholarshipItem).name === "string") &&
+      !/TEST ROW|muse_test/i.test((x as ScholarshipItem).title ?? ""),
   );
 }
 
