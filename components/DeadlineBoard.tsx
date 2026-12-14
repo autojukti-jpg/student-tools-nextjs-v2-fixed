@@ -55,7 +55,7 @@ export default function DeadlineBoard() {
   const rows = now === null ? [] : all.filter((r) => r.at > now).sort((a, b) => a.at - b.at).slice(0, 4);
 
   return (
-    <div className="board animate-hero-delay-2 rounded-[26px] bg-navy p-5 text-left text-white sm:p-6">
+    <div className="board animate-hero-delay-2 w-full min-w-0 max-w-full rounded-[26px] bg-navy p-5 text-left text-white sm:p-6">
       <h2 className="text-[19px] font-bold">সামনের ডেডলাইন</h2>
       {now !== null && rows.length === 0 && (
         <p className="mt-4 text-[15px] text-white/80">এই মুহূর্তে চলমান কোনো ডেডলাইন নেই।</p>
