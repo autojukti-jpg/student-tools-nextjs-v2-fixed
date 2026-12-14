@@ -56,12 +56,14 @@ const team = [
   {
     name: "Md Mridul Ahamed",
     role: "Co-founder & COO",
+    link: "https://project-deployment-2194d7.netlify.app/",
     photo: "/mridul-team.jpg",
     initial: "M",
   },
   {
     name: "Md Shahriar Hossain Emon",
     role: "Co-founder & CEO",
+    link: "https://sarkermdemon73-blip.github.io/Personal-portfolio-website-/",
     photo: "/team/emon.jpg",
     initial: "E",
   },
@@ -161,7 +163,7 @@ export default function AboutPage() {
                   {m.initial}
                 </div>
               )}
-              <p className="mt-3 text-[17px] font-bold text-navy">{m.name}</p>
+              <p className="mt-3 text-[17px] font-bold text-navy">{"link" in m && m.link ? (<a href={m.link} target="_blank" rel="noopener noreferrer" className="underline">{m.name}</a>) : m.name}</p>
               <p className="mt-0.5 text-[14.5px] font-semibold text-muted">{m.role}</p>
             </div>
           ))}
