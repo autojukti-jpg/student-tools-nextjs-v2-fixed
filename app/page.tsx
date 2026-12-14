@@ -7,6 +7,7 @@ import LiveMeta from "@/components/LiveMeta";
 import DeadlineBoard from "@/components/DeadlineBoard";
 import AdSlot from "@/components/AdSlot";
 import { courses, foreignScholarships, jobs } from "@/lib/site-data";
+import { flatSearchResults, KIND_LABEL } from "@/components/Header";
 
 /** Counts a stat number up when it scrolls into view (Bangla digits). */
 function StatValue({ target, suffix }: { target: number; suffix: string }) {
@@ -134,6 +135,11 @@ const WHY = [
 export default function Home() {
   const router = useRouter();
   const [query, setQuery] = useState("");
+  const [suggestOpen, setSuggestOpen] = useState(false);
+  const suggestions = useMemo(
+    () => (query.trim() ? flatSearchResults(query.trim(), 8) : []),
+    [query]
+  );
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return TOOLS;
@@ -158,6 +164,7 @@ export default function Home() {
             রেজাল্ট, CGPA, CV আর পরীক্ষার প্রস্তুতি। সম্পূর্ণ ফ্রি।
           </p>
 
+          <div className="relative mx-auto max-w-[540px] lg:mx-0">
           <form
             role="search"
             onSubmit={(e) => {
@@ -165,20 +172,55 @@ export default function Home() {
               const q = query.trim();
               if (q) router.push(`/search?q=${encodeURIComponent(q)}`);
             }}
-            className="animate-hero-delay-2 mx-auto mt-6 flex max-w-[540px] items-center rounded-full border border-white/90 bg-white/85 py-1.5 pl-5 pr-1.5 shadow-[0_12px_32px_rgba(23,59,112,0.12)] backdrop-blur-md focus-within:ring-2 focus-within:ring-accent/40 lg:mx-0"
+            className="animate-hero-delay-2 mt-6 flex items-center rounded-full border border-white/90 bg-white/85 py-1.5 pl-5 pr-1.5 shadow-[0_12px_32px_rgba(23,59,112,0.12)] backdrop-blur-md focus-within:ring-2 focus-within:ring-accent/40 lg:mx-0"
           >
             <input
               type="text"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
+              onChange={(e) => { setQuery(e.target.value); setSuggestOpen(true); }}
+              onFocus={() => { if (query.trim()) setSuggestOpen(true); }}
               placeholder="চাকরি, CGPA, CV…"
               aria-label="টুল খুঁজুন"
-              className="min-w-0 flex-1 bg-transparent font-bangla text-base text-ink outline-none placeholder:text-[#6b7499]"
+              className="min-w-0 flex-1 bg-transparent font-bangla text-base text-ink outline-none focus:outline-none focus-visible:outline-none placeholder:text-[#6b7499]"
             />
             <button type="submit" className="rounded-full bg-accent px-6 py-3 text-[15.5px] font-bold text-white">
               খুঁজো
             </button>
           </form>
+          {suggestOpen && query.trim() && (
+            <div className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-[24px] border border-white/80 bg-white/95 text-left shadow-[0_18px_44px_rgba(23,59,112,0.16)] backdrop-blur">
+              {suggestions.length === 0 ? (
+                <p className="px-4 py-3 text-[14.5px] text-muted">
+                  “{query.trim()}” দিয়ে কিছু পাওয়া যায়নি
+                </p>
+              ) : (
+                <ul>
+                  {suggestions.map((hit, i) => (
+                    <li key={`${hit.kind}-${hit.href}-${i}`}>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setSuggestOpen(false);
+                          if (hit.external) window.open(hit.href, "_blank", "noopener,noreferrer");
+                          else router.push(hit.href);
+                        }}
+                        className="flex w-full items-start gap-2.5 px-4 py-3 text-left hover:bg-accent/10"
+                      >
+                        <span className="mt-0.5 shrink-0 rounded-full bg-accent/10 px-2.5 py-0.5 text-[12px] font-bold text-accent">
+                          {KIND_LABEL[hit.kind]}
+                        </span>
+                        <span className="min-w-0">
+                          <span className="block truncate text-[15px] font-bold text-ink">{hit.title}</span>
+                          <span className="block truncate text-[13px] text-muted">{hit.meta}</span>
+                        </span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
+          </div>
 
           <div className="animate-hero-delay-3 mt-5 flex flex-wrap justify-center gap-3 lg:justify-start">
             <a href="#tools" className="inline-block rounded-full bg-navy px-6 py-3 text-[15.5px] font-bold text-white">
