@@ -23,6 +23,7 @@ import {
 } from "@/lib/result-shared";
 import { bnToEn } from "@/lib/digits";
 import { asset } from "@/lib/asset";
+import { track } from "@/lib/track";
 
 /*
  * SSC / HSC রেজাল্ট — শিক্ষা বোর্ড। রোল + রেজিস্ট্রেশন নম্বর +
@@ -724,6 +725,24 @@ function EbrForm() {
       const obj = j as { success?: boolean; error?: string; data?: unknown };
       if (obj.success && isObj(obj.data)) {
         setResult(obj.data);
+        // লগইন থাকলে রেজাল্ট চেকের ইতিহাস অ্যাকাউন্টে থাকবে —
+        // রোল/রেজিস্ট্রেশন নম্বর কখনোই সেভ হয় না।
+        try {
+          const raw = JSON.stringify(obj.data);
+          const gpa =
+            raw.match(/GPA\s*=\s*\[?([\d.]+)\]?/i)?.[1] ||
+            gradeOf(obj.data as EbrData) ||
+            "";
+          track("result_check", {
+            exam: exam === "ssc" ? "SSC" : "HSC",
+            board,
+            year,
+            gpa,
+            result: gpa ? (parseFloat(gpa) > 0 ? "PASSED" : "FAILED") : "",
+          });
+        } catch {
+          /* ইতিহাস সেভ না হলেও রেজাল্ট দেখাবে */
+        }
         return;
       }
       const err = obj.error
