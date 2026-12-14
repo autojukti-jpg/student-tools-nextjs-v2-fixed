@@ -1,0 +1,29 @@
+# Student Tools
+
+> বাংলাদেশি শিক্ষার্থীদের জন্য ফ্রি বাংলা ওয়েবসাইট — চাকরির বিজ্ঞপ্তি, স্কলারশিপ, SSC/HSC বোর্ড MCQ পরীক্ষা, BCS ও ব্যাংক আগের বছরের প্রশ্ন, CGPA ক্যালকুলেটর, CV Maker, রেজাল্ট চেকার, ভর্তি তথ্য, ফ্রি কোর্স আর NCTB বই — সব এক জায়গায়, সব ফ্রি।
+
+## মূল পেজ
+
+- [হোম](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/): সব টুল আর তথ্য এক জায়গায় — চাকরি, স্কলারশিপ, রেজাল্ট, CGPA, CV Maker, MCQ পরীক্ষা।
+- [চাকরির বিজ্ঞপ্তি ও রিমোট জব](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/jobs/): চলমান সরকারি ও বেসরকারি চাকরির বিজ্ঞপ্তি আর রিমোট জব, ডেডলাইন আর অফিসিয়াল আবেদন লিংকসহ। প্রতি সপ্তাহে (সোমবার) যাচাই করে হালনাগাদ হয়; ডেডলাইন পেরিয়ে গেলে কার্ড সরে যায়।
+- [স্কলারশিপ](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/scholarships/): দেশি উপবৃত্তি আর ৮টি বিদেশি স্কলারশিপ (Chevening, Commonwealth, MEXT, DAAD, Erasmus Mundus, Australia Awards, Türkiye Burslari, CSC)।
+- [SSC/HSC MCQ Exam Test](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/ssc-hsc-mcq/): আসল বোর্ড প্রশ্ন দিয়ে পরীক্ষা — বিষয়, তারপর বোর্ড, তারপর সাল বেছে ৩০ মিনিটের পরীক্ষা। বিষয় অনুযায়ী প্রশ্ন ২৫ বা ৩০টি, বোর্ড প্রশ্নপত্রে যেমন ছিল। কিছু সেটে ছবিওয়ালা বা বিতর্কিত প্রশ্ন বাদ দেওয়ায় প্রশ্ন কম থাকতে পারে; বানানো প্রশ্ন যোগ করা হয় না।
+- [মক টেস্ট (BCS ও ব্যাংক)](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/mock-test/): BCS ও ব্যাংকের আগের বছরের আসল প্রশ্ন, সাল লেখা সেট ধরে পরীক্ষা।
+- [রেজাল্ট চেকার](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/result/): ডিপ্লোমা (BTEB, শুধু রোল নম্বর), SSC/HSC (রোল + রেজিস্ট্রেশন + Captcha, বোর্ডের Grade Sheet হুবহু) আর BSc (জাতীয় বিশ্ববিদ্যালয়) রেজাল্ট।
+- [CGPA ক্যালকুলেটর](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/cgpa-calculator/): ডিপ্লোমা (BTEB Probidhan 2016 ও Regulation 2022 — অফিসিয়াল Probidhan থেকে যাচাই করা ওজন) আর BSc (জাতীয় বিশ্ববিদ্যালয়, ক্রেডিট-ওজনযুক্ত) CGPA হিসাব।
+- [CV Maker](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/cv-maker/): ফ্রি সিভি বানিয়ে PDF ডাউনলোড, আর সেই CV দিয়ে মিলে যাওয়া জব খোঁজা।
+- [ভর্তি তথ্য](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/admission/): বিশ্ববিদ্যালয় ভর্তির তথ্য আর GPA যোগ্যতা যাচাই (আসল ২০২৫-২৬ নিয়ম)।
+- [ফ্রি কোর্স](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/courses/): যাচাই করা ফ্রি কোর্সের তালিকা।
+- [NCTB বই](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/books/): SSC ও HSC শ্রেণির NCTB পাঠ্যবই ফ্রি ডাউনলোড।
+- [রুটিন মেকার](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/routine/): পড়ার রুটিন বানিয়ে PDF ডাউনলোড — ফ্রি।
+
+## তথ্যের মান
+
+- তথ্য অফিসিয়াল সোর্স থেকে নেওয়া হয় (BTEB, শিক্ষা বোর্ড, সরকারি বিজ্ঞপ্তি, অফিসিয়াল স্কলারশিপ ওয়েবসাইট)।
+- চাকরি আর স্কলারশিপের তথ্য প্রতি সপ্তাহে (সোমবার) যাচাই করা হয়; প্রতিটা কার্ডে শেষ যাচাইয়ের তারিখ থাকে।
+- সাইট কখনো সংখ্যা, তারিখ, ডেডলাইন বা ফলাফল বানায় না; জানা না থাকলে সেটা বলে দেয়।
+- রেজাল্ট চেকারে রোল/রেজিস্ট্রেশন নম্বর সংরক্ষণ করা হয় না — শুধু অফিসিয়াল সিস্টেম থেকে রেজাল্ট আনার জন্য পাঠানো হয়।
+
+## সাইটম্যাপ
+
+- [sitemap.xml](https://autojukti-jpg.github.io/student-tools-nextjs-v2-fixed/sitemap.xml)
