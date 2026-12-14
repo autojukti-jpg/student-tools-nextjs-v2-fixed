@@ -159,9 +159,9 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <div className="grid items-center gap-8 pb-4 pt-6 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:pt-14">
+      <div className="grid items-center gap-8 pb-4 pt-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:pt-14">
         <div className="text-center lg:text-left">
-          <h1 className="animate-hero font-display text-[clamp(50px,8vw,96px)] font-extrabold leading-[1.02] tracking-[-0.02em]">
+          <h1 className="animate-hero font-display text-[clamp(38px,11vw,96px)] font-extrabold leading-[1.02] tracking-[-0.02em]">
             Student
             <br />
             Tools<span className="text-accent">.</span>
