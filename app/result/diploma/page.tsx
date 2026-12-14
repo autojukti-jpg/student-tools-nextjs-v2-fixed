@@ -23,6 +23,7 @@ import {
   PrivacyNote,
 } from "@/lib/result-shared";
 import { bnToEn } from "@/lib/digits";
+import { track } from "@/lib/track";
 
 /*
  * ডিপ্লোমা রেজাল্ট — BTEB। শুধু রোল নম্বর + কারিকুলাম লাগে,
@@ -331,6 +332,29 @@ function DiplomaForm() {
         return;
       }
       setResult(item);
+      // লগইন থাকলে রেজাল্ট চেকের ইতিহাস অ্যাকাউন্টে থাকবে — রোল সেভ হয় না।
+      try {
+        const inst =
+          item.institute && typeof item.institute === "object"
+            ? item.institute
+            : {};
+        let cgpa: string | number | null = null;
+        (Array.isArray(item.semesterResults) ? item.semesterResults : []).forEach(
+          (sem) => {
+            if (!sem || !Array.isArray(sem.results)) return;
+            sem.results.forEach((r) => {
+              if (r && hasValue(r.cgpa)) cgpa = r.cgpa;
+            });
+          },
+        );
+        track("result_check", {
+          exam: "Diploma",
+          institute: inst.name || inst.nameBn || "",
+          cgpa: cgpa != null ? String(cgpa) : "",
+        });
+      } catch {
+        /* ইতিহাস সেভ না হলেও রেজাল্ট দেখাবে */
+      }
     } catch {
       setError(RES_NET_ERR);
     } finally {
