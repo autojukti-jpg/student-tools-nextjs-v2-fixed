@@ -244,9 +244,10 @@ const zebra = (i: number): CSSProperties => ({
   background: i % 2 ? "#f1f8f1" : "#ffffff",
 });
 const cellTd: CSSProperties = {
-  padding: "7px 12px",
-  fontSize: "14.5px",
+  padding: "7px 8px",
+  fontSize: "13.5px",
   color: "#1a2a1a",
+  wordBreak: "break-word",
 };
 
 function SscHscResultCard({
