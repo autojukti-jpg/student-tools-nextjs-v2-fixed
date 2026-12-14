@@ -18,6 +18,7 @@ import {
   PrivacyNote,
 } from "@/lib/result-shared";
 import { bnToEn } from "@/lib/digits";
+import { track } from "@/lib/track";
 
 /*
  * BSc রেজাল্ট — জাতীয় বিশ্ববিদ্যালয় (NU Honours)। বর্ষ, সাল,
@@ -128,6 +129,26 @@ function NuForm() {
       if (obj.success && Array.isArray(obj.table) && obj.table.length) {
         setTable(obj.table as NuTable);
         setShownRoll(cleanRoll);
+        // লগইন থাকলে রেজাল্ট চেকের ইতিহাস অ্যাকাউন্টে থাকবে —
+        // রোল/রেজিস্ট্রেশন নম্বর কখনোই সেভ হয় না।
+        try {
+          let cgpa = "";
+          for (const row of obj.table as unknown[][]) {
+            if (!Array.isArray(row)) continue;
+            const cells = row.map((c) => String(c ?? "").trim());
+            const idx = cells.findIndex((c) => /^(cgpa|gpa)$/i.test(c));
+            if (idx >= 0 && cells[idx + 1]) cgpa = cells[idx + 1];
+          }
+          track("result_check", {
+            exam: "BSc",
+            year: cleanYear,
+            examYear:
+              NU_EXAM_YEARS.find((y) => y.value === examYear)?.label ?? examYear,
+            cgpa,
+          });
+        } catch {
+          /* ইতিহাস সেভ না হলেও রেজাল্ট দেখাবে */
+        }
         return;
       }
       setError(
