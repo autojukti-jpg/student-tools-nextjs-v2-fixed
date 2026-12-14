@@ -48,7 +48,8 @@ function asJobArray(v: unknown): JobItem[] {
   if (!Array.isArray(v)) return [];
   return v.filter(
     (x): x is JobItem =>
-      typeof x === "object" && x !== null && typeof (x as JobItem).title === "string",
+      typeof x === "object" && x !== null && typeof (x as JobItem).title === "string" &&
+      !/TEST ROW|muse_test/i.test((x as JobItem).title ?? ""),
   );
 }
 
