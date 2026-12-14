@@ -160,7 +160,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <div className="grid items-center gap-8 pb-4 pt-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-12 lg:pt-14">
-        <div className="text-center lg:text-left">
+        <div className="min-w-0 text-center lg:text-left">
           <h1 className="animate-hero font-display text-[clamp(38px,11vw,96px)] font-extrabold leading-[1.02] tracking-[-0.02em]">
             Student
             <br />
@@ -171,7 +171,7 @@ export default function Home() {
             রেজাল্ট, CGPA, CV আর পরীক্ষার প্রস্তুতি। সম্পূর্ণ ফ্রি।
           </p>
 
-          <div className="relative mx-auto max-w-[540px] lg:mx-0">
+          <div className="relative mx-auto w-full min-w-0 max-w-[540px] lg:mx-0">
           <form
             role="search"
             onSubmit={(e) => {
