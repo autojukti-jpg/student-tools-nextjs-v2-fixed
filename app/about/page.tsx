@@ -55,31 +55,31 @@ const features = [
 const team = [
   {
     name: "Md Mridul Ahamed",
-    role: "Co-founder & CTO",
+    role: "Co-founder & COO",
     photo: "/mridul-team.jpg",
     initial: "M",
   },
   {
     name: "Md Shahriar Hossain Emon",
-    role: "সহ-প্রতিষ্ঠাতা ও CEO",
+    role: "Co-founder & CEO",
     photo: "/team/emon.jpg",
     initial: "E",
   },
   {
     name: "Md Azizul Haq",
-    role: "সহ-প্রতিষ্ঠাতা ও CTO",
+    role: "Co-founder & CTO",
     photo: "/team/azizul-haq.jpg",
     initial: "A",
   },
   {
     name: "Piyas Roy",
-    role: "সহ-প্রতিষ্ঠাতা ও CMO",
+    role: "Co-founder & CMO",
     photo: "/team/piyas-roy.jpg",
     initial: "P",
   },
   {
     name: "Md Jahidul Islam",
-    role: "মার্কেটিং",
+    role: "Co-founder & CFO",
     photo: "/team/jahidul-islam.jpg",
     initial: "J",
   },
