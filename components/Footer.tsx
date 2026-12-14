@@ -106,7 +106,7 @@ export default function Footer() {
         <p className="text-[14px] text-muted">
           Made with ❤️ by <b className="text-ink">AutoJukti</b>
           <span className="mx-2 text-navy/30">|</span>
-          ওয়েবসাইট ডেভেলপ ও বিল্ড: <b className="text-ink">Md Mridul Ahamed</b> ও <b className="text-ink">Md Shahriar Hossain Emon</b>
+          ওয়েবসাইট ডেভেলপ ও বিল্ড: <a href="https://project-deployment-2194d7.netlify.app/" target="_blank" rel="noopener noreferrer" className="font-bold text-ink underline">Md Mridul Ahamed</a> ও <a href="https://sarkermdemon73-blip.github.io/Personal-portfolio-website-/" target="_blank" rel="noopener noreferrer" className="font-bold text-ink underline">Md Shahriar Hossain Emon</a>
         </p>
       </div>
     </footer>
