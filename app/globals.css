@@ -152,3 +152,19 @@ a[class*="rounded-full"]:active, button:active { transform: scale(0.97); }
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- মোবাইল সাইজ ঠিক (Emon 2026-12-14) ---------- */
+@media (max-width: 767px) {
+  /* লম্বা URL/ইংরেজি শব্দ কার্ড ছাড়িয়ে যাবে না */
+  p, li, a, span, td, th { overflow-wrap: anywhere; }
+  img, table { max-width: 100%; }
+  /* বড় হেডিং মোবাইলে একটু ছোট, পড়তে সুবিধা */
+  h1 { font-size: clamp(26px, 8vw, 34px) !important; line-height: 1.25 !important; }
+  h2 { font-size: clamp(21px, 6vw, 26px) !important; line-height: 1.3 !important; }
+  /* বাটন আঙুলে চাপার মতো বড় */
+  button, a[class*="rounded-full"] { min-height: 44px; }
+  /* Grade Sheet মোবাইলে: একই বোর্ড লেআউট, ছোট ফন্ট/প্যাডিং */
+  #result-print-area td, #result-print-area th { padding: 5px 4px !important; font-size: 11.5px !important; }
+  #result-print-area img { width: 46px !important; height: 46px !important; }
+  #result-print-area > div:nth-child(2) { padding: 12px 10px 14px !important; }
+}
