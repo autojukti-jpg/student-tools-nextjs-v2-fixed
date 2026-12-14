@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { safeUrl } from "@/lib/content";
 import { supabase } from "../../lib/supabase";
+import { track } from "@/lib/track";
 
 // খসড়া (draft) — রিফ্রেশ বা অন্য পেজে গেলেও ফর্মের তথ্য হারায় না।
 const DRAFT_KEY = "cvDraft";
@@ -343,9 +344,11 @@ export default function CvMakerPage() {
           .map((j) => j.title || j.name || "")
           .filter(Boolean)
           .join("; ");
+        const sessionUser =
+          (await supabase.auth.getSession()).data.session?.user ?? null;
         await supabase.from("cv_submissions").insert({
-            user_id: (await supabase.auth.getSession()).data.session?.user.id ?? null,
-            email: email || null,
+            user_id: sessionUser?.id ?? null,
+            email: email || sessionUser?.email || null,
             name: name || "",
             phone: phone || "",
             education: eduPayload
@@ -355,6 +358,8 @@ export default function CvMakerPage() {
             category: category || "",
             jobs_text: jobsText,
           });
+        // লগইন থাকলে CV বানানোর খবর অ্যাকাউন্টের ইতিহাসেও থাকবে।
+        track("cv_created", { name: name || "", category: category || "" });
       } catch {
         /* Supabase ব্যর্থ হলে জব খোঁজা আটকায় না */
       }
