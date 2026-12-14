@@ -6,20 +6,24 @@ import ExamRunner from "@/components/ExamRunner";
 
 const bn = (n: number) => n.toLocaleString("bn-BD");
 
+const bnNum = (n: number) => n.toLocaleString("bn-BD");
+
+/* BCS ১০টি + Bank ১০টি মডেল টেস্ট, সালসহ। প্রশ্ন যাচাই করা প্রশ্নব্যাংক
+   থেকে বিষয়ভিত্তিক কোটায় সাজানো (exam-data.json level 13–32)। */
 const TESTS = [
-  {
-    level: 11,
-    name: "BCS মডেল টেস্ট",
+  ...Array.from({ length: 10 }, (_, i) => ({
+    level: 13 + i,
+    name: `BCS মডেল টেস্ট ${bnNum(i + 1)} — ২০২৬`,
     desc: "BCS প্রিলিমিনারি পরীক্ষার আদলে সাজানো পূর্ণাঙ্গ মডেল টেস্ট — বাংলা, ইংরেজি, গণিত, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি, বিজ্ঞান, আইসিটি ও মানসিক দক্ষতা।",
-    badge: "BCS প্রিলিমিনারি",
-  },
-  {
-    level: 12,
-    name: "Bank মডেল টেস্ট",
+    badge: "BCS প্রিলিমিনারি · ২০২৬",
+  })),
+  ...Array.from({ length: 10 }, (_, i) => ({
+    level: 23 + i,
+    name: `Bank মডেল টেস্ট ${bnNum(i + 1)} — ২০২৬`,
     desc: "ব্যাংক নিয়োগ পরীক্ষার আদলে সাজানো পূর্ণাঙ্গ মডেল টেস্ট — বাংলা, ইংরেজি, গণিত, বাংলাদেশ ও আন্তর্জাতিক বিষয়াবলি, বিজ্ঞান, আইসিটি ও মানসিক দক্ষতা।",
-    badge: "ব্যাংক নিয়োগ",
-  },
-] as const;
+    badge: "ব্যাংক নিয়োগ · ২০২৬",
+  })),
+];
 
 export default function MockTestPage() {
   const [chosenLevel, setChosenLevel] = useState<number | null>(null);
