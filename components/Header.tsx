@@ -125,11 +125,17 @@ function textOf(value: unknown): string {
 }
 
 function matches(query: string, ...parts: unknown[]): boolean {
-  return parts
+  const hay = parts
     .map((p) => textOf(p))
     .join(" ")
-    .toLowerCase()
-    .includes(query);
+    .toLowerCase();
+  // পুরো লেখা মিললে তো হবেই; না মিললে শব্দ ধরে ধরে মেলাও —
+  // একটা শব্দ লিখলেই সাজেশন আসবে।
+  if (hay.includes(query)) return true;
+  return query
+    .split(/\s+/)
+    .filter(Boolean)
+    .every((w) => hay.includes(w));
 }
 
 /** বাংলা/ইংরেজি — যেকোনো ভাষায় লেখা খোঁজা শব্দ title, org, desc
@@ -243,10 +249,9 @@ function SearchBox({ id }: { id: string }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  // টাইপ করার ~200ms পর খোঁজা চালাও (প্রতিটা অক্ষরে নয়)।
+  // একটা অক্ষর/শব্দ লিখলেই সাথে সাথে সাজেশন দেখাও (user-friendly)।
   useEffect(() => {
-    const t = setTimeout(() => setDebounced(value.trim()), 200);
-    return () => clearTimeout(t);
+    setDebounced(value.trim());
   }, [value]);
 
   const results = useMemo(
@@ -395,7 +400,7 @@ function SearchBox({ id }: { id: string }) {
           id={`${id}-listbox`}
           role="listbox"
           style={{ animation: "dropdown-in 160ms ease-out" }}
-          className="glass absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-2xl"
+          className="absolute left-0 right-0 top-full z-50 mt-2 overflow-hidden rounded-[24px] border border-white/80 bg-white/95 shadow-[0_18px_44px_rgba(23,59,112,0.16)] backdrop-blur"
         >
           {results.length === 0 ? (
             <button
