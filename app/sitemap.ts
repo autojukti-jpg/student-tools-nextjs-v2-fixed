@@ -19,6 +19,7 @@ const PAGES: { path: string; priority: number; changefreq: MetadataRoute.Sitemap
 
   // টুল পেজ
   { path: "/jobs/", priority: 0.9, changefreq: "daily" },
+  { path: "/feed/", priority: 0.8, changefreq: "daily" },
   { path: "/scholarships/", priority: 0.8, changefreq: "weekly" },
   { path: "/scholarship-alerts/", priority: 0.7, changefreq: "weekly" },
   { path: "/courses/", priority: 0.7, changefreq: "weekly" },
