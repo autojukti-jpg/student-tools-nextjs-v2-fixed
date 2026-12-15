@@ -550,6 +550,9 @@ export default function Header() {
 
   const isOn = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
 
+  // Feed পেজে বড় সাইট হেডার থাকবে না — সেখানে শুধু ব্যাক বাটন + লোগো (FeedList-এ)
+  if (path.startsWith("/feed")) return null;
+
   return (
     <header
       className={`sticky top-0 z-40 transition-colors duration-300 print:hidden ${

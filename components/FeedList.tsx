@@ -1,7 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { getAllFeedItems, feedFetchedAt, type FeedItem } from "@/lib/feed";
+import { BASE_PATH } from "@/lib/config";
 
 const PAGE_SIZE = 10;
 
@@ -44,9 +46,8 @@ function FeedCard({ it }: { it: FeedItem }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img src={it.image} alt={it.title} loading="lazy" referrerPolicy="no-referrer" onError={() => setImgFailed(true)} className="block h-[210px] w-full bg-[#2a2a2a] object-cover" />
         ) : (
-          <div className={`flex h-[210px] w-full items-center justify-center text-[84px] leading-none ${ai ? "bg-gradient-to-br from-[#1b0645] via-[#321080] to-[#6418C8]" : "bg-gradient-to-br from-[#0a1f3d] via-[#173B70] to-[#2E6BFF]"}`}>
-            {ai ? "🤖" : "🎓"}
-          </div>
+          // ছবি লোড না হলে শুধু রঙিন গ্রেডিয়েন্ট — কোনো আইকন/রোবট নয়
+          <div aria-hidden className={`h-[210px] w-full ${ai ? "bg-gradient-to-br from-[#1b0645] via-[#321080] to-[#6418C8]" : "bg-gradient-to-br from-[#0a1f3d] via-[#173B70] to-[#2E6BFF]"}`} />
         )}
       </a>
       <div className="px-3.5 pb-2.5 pt-3">
@@ -88,8 +89,146 @@ function FeedCard({ it }: { it: FeedItem }) {
  * স্ক্রল করলে গতকাল, তার আগের দিন — আর্কাইভের শেষ পর্যন্ত। প্রতিদিন
  * নতুন খবর যোগ হয়, আর্কাইভ বাড়তেই থাকে; পুরনো খবর repeat হয় না।
  */
+/**
+ * প্রতি মিনিটে ব্রাউজার থেকে RSS চেক — পেজ রিলোড ছাড়াই নতুন খবর উপরে যোগ হয়।
+ * CORS proxy দিয়ে সরাসরি প্রকাশকের RSS পড়া হয়; শুধু ছবিসহ খবরই যোগ হয়
+ * (ছবি লোড হয় কিনা ব্রাউজারেই যাচাই করে), ডুপ্লিকেট বাদ।
+ */
+const LIVE_FEEDS: { category: "ai" | "student"; source: string; url: string; filter?: RegExp }[] = [
+  { category: "ai", source: "The Verge · AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
+  { category: "ai", source: "WIRED · AI", url: "https://www.wired.com/feed/tag/ai/latest/rss" },
+  { category: "ai", source: "TechCrunch · AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/" },
+  { category: "ai", source: "The Decoder", url: "https://the-decoder.com/feed/" },
+  { category: "student", source: "দেশ রূপান্তর", url: "https://www.deshrupantor.com/feed/", filter: /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|এসএসসি|এইচএসসি/ },
+  { category: "student", source: "বাংলা ট্রিবিউন", url: "https://www.banglatribune.com/feed/", filter: /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|এসএসসি|এইচএসসি/ },
+  { category: "student", source: "Dhaka Tribune", url: "https://www.dhakatribune.com/feed/", filter: /education|admission|scholarship|university|student|school|college|teacher|exam/i },
+];
+
+const CORS_PROXIES = [
+  (u: string) => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
+  (u: string) => `https://api.codetabs.com/v1/proxy?quest=${encodeURIComponent(u)}`,
+  (u: string) => `https://corsproxy.io/?url=${encodeURIComponent(u)}`,
+];
+
+async function fetchViaProxy(url: string): Promise<string | null> {
+  for (const proxy of CORS_PROXIES) {
+    try {
+      const ctrl = new AbortController();
+      const t = setTimeout(() => ctrl.abort(), 12000);
+      const res = await fetch(proxy(url), { signal: ctrl.signal });
+      clearTimeout(t);
+      if (!res.ok) continue;
+      const text = await res.text();
+      if (text.includes("<item") || text.includes("<entry")) return text;
+    } catch { /* পরের proxy চেষ্টা */ }
+  }
+  return null;
+}
+
+function xmlText(el: Element, tag: string): string {
+  return el.getElementsByTagName(tag)[0]?.textContent?.trim() || "";
+}
+
+function parseLiveFeed(xml: string, meta: (typeof LIVE_FEEDS)[number]): FeedItem[] {
+  const doc = new DOMParser().parseFromString(xml, "text/xml");
+  const nodes = [...doc.getElementsByTagName("item"), ...doc.getElementsByTagName("entry")];
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
+  const out: FeedItem[] = [];
+  for (const node of nodes.slice(0, 25)) {
+    const title = xmlText(node, "title").replace(/<[^>]+>/g, "").trim();
+    let link = xmlText(node, "link");
+    if (!link || !/^https?:/.test(link)) {
+      const linkEl = [...node.getElementsByTagName("link")].find((l) => l.getAttribute("href"));
+      link = linkEl?.getAttribute("href") || "";
+    }
+    if (!title || !/^https?:/.test(link)) continue;
+    const summaryRaw = xmlText(node, "description") || xmlText(node, "summary") || xmlText(node, "content");
+    const summary = summaryRaw.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim().slice(0, 280);
+    if (meta.filter && !meta.filter.test(`${title} ${summary}`)) continue;
+
+    // ছবি: media:content / media:thumbnail / enclosure / description-এর img
+    let image = "";
+    for (const el of [...node.getElementsByTagName("*")]) {
+      const name = el.localName;
+      if (name === "content" || name === "thumbnail" || name === "enclosure") {
+        const u = el.getAttribute("url") || "";
+        if (/^https:\/\//.test(u) && !/\.mp[34](\?|$)/i.test(u)) { image = u; break; }
+      }
+    }
+    if (!image) {
+      const img = summaryRaw.match(/<img[^>]+src=["'](https:\/\/[^"']+)["']/i);
+      if (img) image = img[1];
+    }
+    if (!image) continue; // ছবি ছাড়া খবর যোগ হবে না
+
+    const dateRaw = xmlText(node, "pubDate") || xmlText(node, "published") || xmlText(node, "updated");
+    const d = dateRaw ? new Date(dateRaw) : null;
+    const date = d && !Number.isNaN(d.getTime())
+      ? d.toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" })
+      : today;
+    out.push({ category: meta.category, title, summary: summary || title, source: meta.source, date, url: link, image });
+  }
+  return out;
+}
+
+function imageLoads(url: string): Promise<boolean> {
+  return new Promise((resolve) => {
+    const img = new Image();
+    const t = setTimeout(() => resolve(false), 8000);
+    img.referrerPolicy = "no-referrer";
+    img.onload = () => { clearTimeout(t); resolve(img.naturalWidth >= 200); };
+    img.onerror = () => { clearTimeout(t); resolve(false); };
+    img.src = url;
+  });
+}
+
 export default function FeedList() {
-  const items = useMemo(() => getAllFeedItems(), []);
+  const baseItems = useMemo(() => getAllFeedItems(), []);
+  const [liveItems, setLiveItems] = useState<FeedItem[]>([]);
+  const [newCount, setNewCount] = useState(0);
+  const knownRef = useRef<Set<string> | null>(null);
+  if (!knownRef.current) {
+    knownRef.current = new Set(baseItems.flatMap((it) => [it.url, it.title.toLowerCase()]));
+  }
+  const items = useMemo(() => {
+    const seen = new Set<string>();
+    return [...liveItems, ...baseItems].filter((it) => {
+      if (seen.has(it.url)) return false;
+      seen.add(it.url);
+      return true;
+    });
+  }, [liveItems, baseItems]);
+
+  // প্রতি মিনিটে নতুন খবর চেক (পেজ খোলা থাকলে, ট্যাব visible থাকলে)
+  useEffect(() => {
+    let stopped = false;
+    const check = async () => {
+      if (document.visibilityState !== "visible") return;
+      const found: FeedItem[] = [];
+      for (const feed of LIVE_FEEDS) {
+        if (stopped) return;
+        const xml = await fetchViaProxy(feed.url);
+        if (!xml) continue;
+        for (const it of parseLiveFeed(xml, feed)) {
+          const known = knownRef.current!;
+          if (known.has(it.url) || known.has(it.title.toLowerCase())) continue;
+          if (await imageLoads(it.image!)) {
+            known.add(it.url);
+            known.add(it.title.toLowerCase());
+            found.push(it);
+          }
+        }
+      }
+      if (!stopped && found.length > 0) {
+        found.sort((a, b) => b.date.localeCompare(a.date));
+        setLiveItems((prev) => [...found, ...prev]);
+        setNewCount((c) => c + found.length);
+      }
+    };
+    const first = setTimeout(check, 4000);
+    const timer = setInterval(check, 60_000);
+    return () => { stopped = true; clearTimeout(first); clearInterval(timer); };
+  }, []);
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [count, setCount] = useState(PAGE_SIZE);
@@ -116,15 +255,29 @@ export default function FeedList() {
   useEffect(() => {
     const el = sentinelRef.current;
     if (!el || !hasMore) return;
+    const loadMore = () =>
+      setCount((c) => Math.min(c + PAGE_SIZE, filtered.length));
     const io = new IntersectionObserver(
       (entries) => {
-        if (entries.some((e) => e.isIntersecting))
-          setCount((c) => Math.min(c + PAGE_SIZE, filtered.length));
+        if (entries.some((e) => e.isIntersecting)) loadMore();
       },
-      { rootMargin: "600px 0px" },
+      { rootMargin: "800px 0px" },
     );
     io.observe(el);
-    return () => io.disconnect();
+    // মোবাইল/in-app ব্রাউজারে IntersectionObserver মিস করলে scroll fallback —
+    // sentinel স্ক্রিনের কাছাকাছি এলেই আরও খবর লোড হবে
+    const onScroll = () => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight + 800) loadMore();
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    onScroll();
+    return () => {
+      io.disconnect();
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, [filtered.length, count, hasMore]);
 
   useEffect(() => {
@@ -138,11 +291,26 @@ export default function FeedList() {
 
   return (
     <div className="-mx-4 bg-[#121212] pb-8 text-[#e8e8e8] sm:-mx-6 sm:rounded-2xl">
+      {/* Feed পেজে শুধু ব্যাক বাটন + Student Tools লোগো (বড় সাইট হেডার নেই) */}
+      <div className="flex items-center gap-3 bg-[#1a1a1a] px-4 pb-1 pt-3 sm:rounded-t-2xl">
+        <button
+          type="button"
+          aria-label="পিছনে যাও"
+          onClick={() => (window.history.length > 1 ? window.history.back() : (window.location.href = BASE_PATH + "/"))}
+          className="flex h-9 w-9 items-center justify-center rounded-full bg-[#2a2a2a] text-[18px] leading-none text-white"
+        >
+          ←
+        </button>
+        <Link href="/" className="flex items-center gap-2 text-[16px] font-extrabold text-white">
+          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-lg bg-[#173B70] text-[15px] text-white">S</span>
+          Student Tools
+        </Link>
+      </div>
       {/* News হেডার + সার্চ (ডেমোর মতো sticky) */}
-      <div className="sticky top-0 z-40 border-b border-[#2a2a2a] bg-[#1a1a1a] px-4 pb-3.5 pt-3 sm:rounded-t-2xl">
-        <h1 className="mb-3 text-[20px] font-bold text-white">News{feedFetchedAt ? <span className="ml-2 align-middle text-[11px] font-semibold text-[#8ab4f8]">· auto</span> : null}</h1>
+      <div className="sticky top-0 z-40 border-b border-[#2a2a2a] bg-[#1a1a1a] px-4 pb-2.5 pt-2 sm:rounded-t-2xl">
+        <h1 className="mb-2 text-[17px] font-bold text-white">News{feedFetchedAt ? <span className="ml-2 align-middle text-[11px] font-semibold text-[#8ab4f8]">· auto</span> : null}{newCount > 0 ? <span className="ml-2 align-middle rounded-full bg-[#006a4e] px-2.5 py-0.5 text-[11px] font-bold text-white">{newCount.toLocaleString("bn-BD")}টা নতুন খবর এসেছে</span> : null}</h1>
         <div ref={boxRef} className="relative">
-          <div className="flex items-center gap-2.5 rounded-full bg-[#2a2a2a] px-4 py-2.5">
+          <div className="flex items-center gap-2.5 rounded-full bg-[#2a2a2a] px-4 py-2">
             <span className="text-[16px] text-[#888]">🔍</span>
             <input
               type="search"
