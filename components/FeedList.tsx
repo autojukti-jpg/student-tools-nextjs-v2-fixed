@@ -53,39 +53,49 @@ function FeedCard({ it }: { it: FeedItem }) {
       }
     } catch { /* ব্যবহারকারী বাতিল করলে কিছু নয় */ }
   };
+  const ai = it.category === "ai";
   return (
-    <article className="glass overflow-hidden rounded-[20px]">
-      <a href={it.url} target="_blank" rel="noopener noreferrer" className="block">
-        <div className="relative aspect-[16/9] w-full overflow-hidden">
-          {it.image ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={it.image} alt={it.title} loading="lazy" className="h-full w-full object-cover" />
-          ) : (
-            <div className={`flex h-full w-full items-center justify-center text-[64px] ${it.category === "ai" ? "bg-gradient-to-br from-[#321080] via-[#6418C8] to-[#32D9E8]" : "bg-gradient-to-br from-[#173B70] via-[#2E6BFF] to-[#32D9E8]"}`}>
-              {it.category === "ai" ? "🤖" : "🎓"}
-            </div>
-          )}
-          <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-[12.5px] font-bold text-white ${it.category === "ai" ? "bg-accent" : "bg-navy"}`}>
-            {it.category === "ai" ? "🤖 AI News" : "🎓 Student News"}
-          </span>
+    <article className="group relative aspect-[4/5] overflow-hidden rounded-[22px] shadow-[0_16px_40px_rgba(23,59,112,0.22)]">
+      {/* পুরো কার্ডজুড়ে ছবি ব্যাকগ্রাউন্ড */}
+      {it.image ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={it.image} alt={it.title} loading="lazy" className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+      ) : (
+        <div className={`absolute inset-0 flex items-start justify-center pt-16 text-[110px] leading-none ${ai ? "bg-gradient-to-br from-[#1b0645] via-[#321080] to-[#6418C8]" : "bg-gradient-to-br from-[#0a1f3d] via-[#173B70] to-[#2E6BFF]"}`}>
+          <span className="drop-shadow-[0_10px_24px_rgba(0,0,0,0.45)]">{ai ? "🤖" : "🎓"}</span>
         </div>
-        <div className="p-5 pb-3">
-          <h3 className="text-[20px] font-bold leading-snug text-ink">{it.title}</h3>
-          <p className="mt-2 line-clamp-3 text-[15px] leading-[1.65] text-muted">{it.summary}</p>
-        </div>
-      </a>
-      <div className="flex items-center gap-3 px-5 pb-5 pt-1 text-[13.5px] font-semibold text-muted">
-        <span className="min-w-0 truncate">{it.source}</span>
-        <span className="shrink-0">· {relativeTime(it.date)}</span>
-        <span className="ml-auto flex shrink-0 items-center gap-1">
-          <button type="button" aria-label="লাইক" onClick={() => setLiked(!liked)} className="rounded-full p-2 text-[18px] leading-none hover:bg-black/5">
-            {liked ? "❤️" : "🤍"}
-          </button>
-          <button type="button" aria-label="শেয়ার" onClick={share} className="rounded-full p-2 text-[18px] leading-none hover:bg-black/5">
-            {copied ? "✓" : "↗"}
-          </button>
+      )}
+      {/* নিচে গাঢ় গ্রেডিয়েন্ট — লেখা পড়ার জন্য */}
+      <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/10" />
+      <a href={it.url} target="_blank" rel="noopener noreferrer" className="absolute inset-0 flex flex-col p-5">
+        <span className={`w-fit rounded-md px-2.5 py-1 text-[12px] font-extrabold uppercase tracking-wide ${ai ? "bg-[#FFD400] text-black" : "bg-[#22C55E] text-white"}`}>
+          {ai ? "🤖 AI News" : "🎓 Student News"}
         </span>
-      </div>
+        <span className="mt-auto block">
+          <span className="block text-[24px] font-extrabold leading-[1.25] text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.6)]">
+            {it.title}
+          </span>
+          <span className="mt-2 line-clamp-2 block text-[14px] leading-[1.6] text-white/85">
+            {it.summary}
+          </span>
+          <span className="mt-4 flex items-center gap-3">
+            <span className="rounded-md bg-[#FFD400] px-3 py-1.5 text-[13px] font-extrabold text-black">
+              বিস্তারিত পড়ো →
+            </span>
+            <span className="min-w-0 truncate text-[12.5px] font-semibold text-white/80">
+              Source: {it.source} · {relativeTime(it.date)}
+            </span>
+          </span>
+        </span>
+      </a>
+      <span className="absolute right-3 top-3 flex items-center gap-1">
+        <button type="button" aria-label="লাইক" onClick={() => setLiked(!liked)} className="rounded-full bg-black/35 p-2 text-[17px] leading-none backdrop-blur hover:bg-black/55">
+          {liked ? "❤️" : "🤍"}
+        </button>
+        <button type="button" aria-label="শেয়ার" onClick={share} className="rounded-full bg-black/35 p-2 text-[17px] font-bold leading-none text-white backdrop-blur hover:bg-black/55">
+          {copied ? "✓" : "↗"}
+        </button>
+      </span>
     </article>
   );
 }
@@ -136,7 +146,7 @@ export default function FeedList() {
           <h2 className="text-[20px] font-bold text-navy">
             {dayLabel(g.date)}
           </h2>
-          <div className="mt-4 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+          <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {g.list.map((it) => (
               <FeedCard key={it.url + it.title} it={it} />
             ))}
