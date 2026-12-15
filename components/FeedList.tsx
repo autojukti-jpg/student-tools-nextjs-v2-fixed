@@ -90,18 +90,30 @@ function FeedCard({ it }: { it: FeedItem }) {
  * নতুন খবর যোগ হয়, আর্কাইভ বাড়তেই থাকে; পুরনো খবর repeat হয় না।
  */
 /**
- * প্রতি মিনিটে ব্রাউজার থেকে RSS চেক — পেজ রিলোড ছাড়াই নতুন খবর উপরে যোগ হয়।
- * CORS proxy দিয়ে সরাসরি প্রকাশকের RSS পড়া হয়; শুধু ছবিসহ খবরই যোগ হয়
- * (ছবি লোড হয় কিনা ব্রাউজারেই যাচাই করে), ডুপ্লিকেট বাদ।
+ * প্রতি ৩০ সেকেন্ডে ব্রাউজার থেকে RSS চেক — খবর প্রকাশ হলেই পেজ রিলোড
+ * ছাড়াই উপরে যোগ হয়। CORS proxy দিয়ে সরাসরি প্রকাশকের RSS পড়া হয়;
+ * শুধু ছবিসহ খবরই যোগ হয় (ছবি লোড হয় কিনা ব্রাউজারেই যাচাই করে), ডুপ্লিকেট বাদ।
  */
+const BN_STUDENT_RE = /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|এসএসসি|এইচএসসি/;
+const EN_STUDENT_RE = /education|admission|scholarship|university|student|school|college|teacher|exam/i;
+const AI_RE = /artificial intelligence|\bAI\b|ChatGPT|OpenAI|Anthropic|Gemini|LLM|machine learning/i;
 const LIVE_FEEDS: { category: "ai" | "student"; source: string; url: string; filter?: RegExp }[] = [
   { category: "ai", source: "The Verge · AI", url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" },
   { category: "ai", source: "WIRED · AI", url: "https://www.wired.com/feed/tag/ai/latest/rss" },
   { category: "ai", source: "TechCrunch · AI", url: "https://techcrunch.com/category/artificial-intelligence/feed/" },
   { category: "ai", source: "The Decoder", url: "https://the-decoder.com/feed/" },
-  { category: "student", source: "দেশ রূপান্তর", url: "https://www.deshrupantor.com/feed/", filter: /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|এসএসসি|এইচএসসি/ },
-  { category: "student", source: "বাংলা ট্রিবিউন", url: "https://www.banglatribune.com/feed/", filter: /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|এসএসসি|এইচএসসি/ },
-  { category: "student", source: "Dhaka Tribune", url: "https://www.dhakatribune.com/feed/", filter: /education|admission|scholarship|university|student|school|college|teacher|exam/i },
+  { category: "ai", source: "ZDNet · AI", url: "https://www.zdnet.com/topic/artificial-intelligence/rss.xml" },
+  { category: "ai", source: "MIT Technology Review", url: "https://www.technologyreview.com/topic/artificial-intelligence/feed/" },
+  { category: "ai", source: "Engadget", url: "https://www.engadget.com/rss.xml", filter: AI_RE },
+  { category: "ai", source: "Ars Technica", url: "https://feeds.arstechnica.com/arstechnica/technology-lab", filter: AI_RE },
+  { category: "student", source: "শিক্ষা সংবাদ", url: "https://shikshasangbad.com/feed/" },
+  { category: "student", source: "Educations BD", url: "https://educations.bd/feed/" },
+  { category: "student", source: "প্রথম আলো", url: "https://www.prothomalo.com/feed", filter: BN_STUDENT_RE },
+  { category: "student", source: "দেশ রূপান্তর", url: "https://www.deshrupantor.com/feed/", filter: BN_STUDENT_RE },
+  { category: "student", source: "বাংলা ট্রিবিউন", url: "https://www.banglatribune.com/feed/", filter: BN_STUDENT_RE },
+  { category: "student", source: "Dhaka Tribune", url: "https://www.dhakatribune.com/feed/", filter: EN_STUDENT_RE },
+  { category: "student", source: "The Daily Star", url: "https://www.thedailystar.net/frontpage/rss.xml", filter: EN_STUDENT_RE },
+  { category: "student", source: "The Business Standard", url: "https://www.tbsnews.net/rss.xml", filter: EN_STUDENT_RE },
 ];
 
 const CORS_PROXIES = [
@@ -114,8 +126,8 @@ async function fetchViaProxy(url: string): Promise<string | null> {
   for (const proxy of CORS_PROXIES) {
     try {
       const ctrl = new AbortController();
-      const t = setTimeout(() => ctrl.abort(), 12000);
-      const res = await fetch(proxy(url), { signal: ctrl.signal });
+      const t = setTimeout(() => ctrl.abort(), 10000);
+      const res = await fetch(proxy(url), { signal: ctrl.signal, cache: "no-store" });
       clearTimeout(t);
       if (!res.ok) continue;
       const text = await res.text();
@@ -199,35 +211,67 @@ export default function FeedList() {
     });
   }, [liveItems, baseItems]);
 
-  // প্রতি মিনিটে নতুন খবর চেক (পেজ খোলা থাকলে, ট্যাব visible থাকলে)
+  // খবর প্রকাশ হলেই Feed-এ ঢুকবে — পেজ খোলার সাথে সাথে প্রথম চেক, তারপর
+  // প্রতি ৩০ সেকেন্ডে সব ফিড একসাথে চেক। ট্যাব hidden থাকলে ৫ মিনিটে একবার
+  // (ব্যাটারি/ডেটা বাঁচাতে), ট্যাবে ফিরলেই সাথে সাথে চেক।
   useEffect(() => {
     let stopped = false;
+    let checking = false;
+    let timer: ReturnType<typeof setTimeout> | null = null;
+    const schedule = () => {
+      if (stopped) return;
+      if (timer) clearTimeout(timer);
+      timer = setTimeout(check, document.visibilityState === "visible" ? 30_000 : 300_000);
+    };
     const check = async () => {
-      if (document.visibilityState !== "visible") return;
-      const found: FeedItem[] = [];
-      for (const feed of LIVE_FEEDS) {
+      if (stopped || checking) return;
+      checking = true;
+      try {
+        // সব ফিড সমান্তরালে — একটার জন্য আরেকটা অপেক্ষা করে না
+        const results = await Promise.all(
+          LIVE_FEEDS.map(async (feed) => {
+            const xml = await fetchViaProxy(feed.url);
+            return xml ? parseLiveFeed(xml, feed) : [];
+          }),
+        );
         if (stopped) return;
-        const xml = await fetchViaProxy(feed.url);
-        if (!xml) continue;
-        for (const it of parseLiveFeed(xml, feed)) {
-          const known = knownRef.current!;
+        const known = knownRef.current!;
+        const candidates: FeedItem[] = [];
+        for (const it of results.flat()) {
           if (known.has(it.url) || known.has(it.title.toLowerCase())) continue;
-          if (await imageLoads(it.image!)) {
-            known.add(it.url);
-            known.add(it.title.toLowerCase());
-            found.push(it);
-          }
+          known.add(it.url);
+          known.add(it.title.toLowerCase());
+          candidates.push(it);
         }
-      }
-      if (!stopped && found.length > 0) {
-        found.sort((a, b) => b.date.localeCompare(a.date));
-        setLiveItems((prev) => [...found, ...prev]);
-        setNewCount((c) => c + found.length);
+        // ছবি যাচাইও সমান্তরালে; ছবি ছাড়া/ভাঙা ছবির খবর ঢুকবে না
+        const checked = await Promise.all(
+          candidates.map(async (it) => ((await imageLoads(it.image!)) ? it : null)),
+        );
+        const found = checked.filter((it): it is FeedItem => it !== null);
+        if (!stopped && found.length > 0) {
+          found.sort((a, b) => b.date.localeCompare(a.date));
+          setLiveItems((prev) => [...found, ...prev]);
+          setNewCount((c) => c + found.length);
+        }
+      } finally {
+        checking = false;
+        schedule();
       }
     };
-    const first = setTimeout(check, 4000);
-    const timer = setInterval(check, 60_000);
-    return () => { stopped = true; clearTimeout(first); clearInterval(timer); };
+    const onVisible = () => {
+      if (document.visibilityState === "visible") void check();
+      else schedule();
+    };
+    const onOnline = () => void check();
+    document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("online", onOnline);
+    void check(); // পেজ খোলার সাথে সাথেই প্রথম চেক
+    return () => {
+      stopped = true;
+      if (timer) clearTimeout(timer);
+      document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("online", onOnline);
+    };
   }, []);
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
