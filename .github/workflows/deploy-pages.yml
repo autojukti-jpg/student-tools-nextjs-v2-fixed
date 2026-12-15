@@ -1,11 +1,17 @@
 # Build the Next.js static export and deploy it to GitHub Pages.
-# Runs on every push to main. No secrets needed.
+# Runs on every push to main, and after "Fetch news feeds" finishes
+# (bot-token commits do not trigger push workflows, so workflow_run
+# is what carries auto-fetched news to the live site). No secrets needed.
 name: Deploy to GitHub Pages
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_run:
+    workflows: ["Fetch news feeds"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
@@ -20,6 +26,8 @@ concurrency:
 
 jobs:
   build:
+    # When triggered by workflow_run, only deploy if the feed fetch succeeded.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

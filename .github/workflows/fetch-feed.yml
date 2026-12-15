@@ -1,4 +1,7 @@
-# Every 5 minutes: pull RSS → update lib/feed-live.json → commit → deploy runs on push.
+# Every 5 minutes: pull RSS → update lib/feed-live.json → commit → dispatch deploy.
+# (Bot-token commits do not trigger push workflows, so the last step explicitly
+# dispatches "Deploy to GitHub Pages"; deploy-pages.yml also listens via
+# workflow_run as a backstop.)
 # (GitHub Actions-এর সর্বনিম্ন schedule ৫ মিনিট; পেজ খোলা থাকলে ব্রাউজার প্রতি মিনিটে চেক করে।)
 name: Fetch news feeds
 
@@ -9,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: fetch-feed
@@ -30,13 +34,24 @@ jobs:
         run: node scripts/fetch-rss-feeds.cjs
 
       - name: Commit if changed
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add lib/feed-live.json
           if git diff --staged --quiet; then
             echo "No feed changes"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "chore(feed): auto-update live news $(date -u +%Y-%m-%d)"
             git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+
+      # Bot-token pushes never trigger the deploy workflow, so dispatch it
+      # explicitly whenever new news was committed.
+      - name: Dispatch deploy
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-pages.yml --ref main
