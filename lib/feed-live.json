@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-15T19:28:18.256Z",
+  "fetchedAt": "2026-12-15T20:47:02.308Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T20:28:45.000Z",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200"
+    },
+    {
+      "category": "student",
+      "title": "আজ সরকারি-বেসরকারি স্কুলে প্রথম শ্রেণিতে ভর্তির লটারি, ফল জানার উপায়",
+      "summary": "আজ সরকারি-বেসরকারি স্কুলে প্রথম শ্রেণিতে ভর্তির লটারি, ফল জানার উপায় বাংলার আলো নিউজ",
+      "source": "বাংলার আলো নিউজ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T20:22:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xX1I1cHpvNEVVY1BqcVNBc2dhd2F4aF9ZZHVOSXJaUm1WX1RYam1Jc2NsSF9jdzBRSFp5a2RER3l3SGRvcjctODF6bmUyTFFjeWNtSg?oc=5",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/4gvpoays/120.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+      "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progr",
+      "source": "The Decoder",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:56:35.000Z",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
+    },
+    {
+      "category": "ai",
+      "title": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:48:51.000Z",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675"
+    },
+    {
+      "category": "ai",
+      "title": "New York Times enters AI content partnership with Google",
+      "summary": "The multiyear agreement lets the search giant display real-time summaries and short excerpts from the newspaper.",
+      "source": "Engadget",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:30:36.000Z",
+      "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+      "image": "https://www.engadget.com/img/gallery/new-york-times-enters-ai-content-partnership-with-google/l-intro-1797362982.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 3",
+      "source": "The Decoder",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:27:47.000Z",
+      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png"
+    },
     {
       "category": "ai",
       "title": "Google opens background Computer Use to free Gemini Mac users",
@@ -11,6 +71,16 @@
       "datetime": "2026-12-15T19:20:13.000Z",
       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"
+    },
+    {
+      "category": "student",
+      "title": "পশ্চিমবঙ্গে বাংলাদেশি তরুণীকে দলবদ্ধ ধর্ষণের অভিযোগ, বিচারের দাবিতে ঢাকা বিশ্ববিদ্যালয়ে মশালমিছিল",
+      "summary": "মঙ্গলবার রাত নয়টার দিকে ঢাকা বিশ্ববিদ্যালয়ের জগন্নাথ হল থেকে মিছিলটি বের হয়। এরপর সন্ত্রাসবিরোধী রাজু ভাস্কর্যের পাদদেশে গিয়ে শেষ হয়। পরে সেখানে সংক্ষিপ্ত সমাবেশ করেন শিক্ষার্থীরা।",
+      "source": "প্রথম আলো",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:15:50.000Z",
+      "url": "https://www.prothomalo.com/bangladesh/4414k1foov",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/lf1ssebw/DU.jpg"
     },
     {
       "category": "ai",
@@ -248,7 +318,7 @@
       "summary": "বিজয় দিবসে নায়েমের প্রশিক্ষণার্থীদের নিয়ে বিশেষ আয়োজন শিক্ষা সংবাদ",
       "source": "শিক্ষা সংবাদ",
       "date": "2026-12-15",
-      "datetime": "2026-12-15T16:19:54.000Z",
+      "datetime": "2026-12-15T16:19:45.000Z",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44ZGJxRGZwN0pXVVdSUkE3bGRMcnE1NVpPU3BJTWR4UjM2QTY0QVg1NVFLbEp2RVZka2xPalNNbE1MWFh5YTQ4dlFFMUhFOXJDZTBYU2N3?oc=5",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/11/NAEM.png"
     },
@@ -261,16 +331,6 @@
       "datetime": "2026-12-15T16:19:08.000Z",
       "url": "https://shikshasangbad.com/secondary/29324/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/11/NAEM.png"
-    },
-    {
-      "category": "student",
-      "title": "বিদ্যালয়ে পুনর্ভর্তি ফি নিলে ব্যবস্থা নেওয়া হবে: শিক্ষামন্ত্রী",
-      "summary": "বিদ্যালয়ে পুনর্ভর্তি ফি নিলে ব্যবস্থা নেওয়া হবে: শিক্ষামন্ত্রী",
-      "source": "প্রথম আলো",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:15:35.000Z",
-      "url": "https://www.prothomalo.com/bangladesh/sgkpqjzdnt",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/2x1dc4is/Education-Minister-01.jpeg"
     },
     {
       "category": "ai",
@@ -304,16 +364,6 @@
     },
     {
       "category": "student",
-      "title": "Zee 24 Ghanta. . SFI Agitation | শিক্ষার হাল নিয়ে ক্ষোভ! বিকাশ ভবন অভিযানে পুলিসের সঙ্গে ধাক্কাধাক্কি SFI-এর | Zee 24 Ghanta #SFI #agitation #Zee24Ghanta #latestnews",
-      "summary": "Zee 24 Ghanta. . SFI Agitation | শিক্ষার হাল নিয়ে ক্ষোভ! বিকাশ ভবন অভিযানে পুলিসের সঙ্গে ধাক্কাধাক্কি SFI-এর | Zee 24 Ghanta #SFI #agitation #Zee24Ghanta #latestnews Facebook",
-      "source": "Facebook",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:49:23.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiugZBVV95cUxQTGVpMlRWWUo3enpITmhrOUxCMFlFSklLQ0pxVVNtYW95eGVlTEY1N3hPaXk5S3FfeUZ6ZzR0ZjIwMUNUMVRacVgtcFFJYmU1MVNrd3dxVVdUQ3FFV3pEZ3NoZlUwbldSXzBad0JVeUljcGYxY0JjRnFSdTFaX0N6cUtyRGZRRjJkWkhDcmhFS3A5bEExQmg5emp5bnlTTnNOOWRZczR4LXB5VkthSkVXY2tFRVNNcWpMSUpJMW9Md2xQWVQwekhjRHdXOTdOd2sxa1dBOVp5WHN3YmFvdkNEeXBJb1JBYXlxdGpkeXMwX3YzbmdvX0E2RmV3ckw2QlhBQmx6WUlmQnB0ZG9vbDVtenFyZm4tMEltTmdJTm5IcnZiMmNZV2p6Q0RDR080bmtDb052Uk9IVjd2Q0xiam9Kd3VSbDZWN1p3LWFSRW1nTmhmREt1QWxFSURxR1p2cUtnb2hqTlYyS3hZZnR6V1l2OWF1SjRfYnlpcmhXZVRPOFQwekxyOHZnaFdMQUFFaHRHQ1RiSWlLMlZiLWVRemhyRVlSSmxib0J6SDB5d1k0NXM0c1ZaUHBqeWo0UjFURnFZN0tlUG9tN1pPUmpZdDRGSy1LT2JxVEx3SGFGTnZOTFJSUVR1RUEyWDNSWkNkdW9DVUExRmJUMDc4TUhwbF9jcDR4eHJxczFLeEFieDAyeHpkR0pkOC0ySHpWaG9uWjRrVlBLY3NQODdWbGdObkotWG51ZE5UQUY0THREa2p2Y2NQWkZvRUFyQmJEMkVvM2lHLWMtMWh3Q05ZT3lvdmFleGg0NHZNaktTRW1haXJNaXh4ajFKUWU3VVpiXzNhaGs5Y1JNdnZZaHNxaHVDbWllYTh3LVFmQjZPTEt1MnVKTkNkWGJuNlVScUlndFI2UVZRSUFBS19UM0M1N1d5RTBVb1BRUzZRcU5jeEpRWHBCZllkSExFNU1tVS10c1BBUnBIOVVGMUxmLXhHdE1ENlBOa2NzLUVsUGRkNGhPQWR4NzZwN2RrREZncm1wdkZRanpFbF9KS3E4MUF0MENTc1hVeWtYUHlDVktxbjdMNEtLd0R5V0tlcmU1WlJ3?oc=5",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/958162593_1746027033792675_8731673333171598774_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=OLsc_jak8GYQ7kNvwEz8ZCa&_nc_oc=AdqaLAVh0mqyAfW--xqlWlRqNeYFSjXJ2XIC65p4teXRe_-CidLt9_8r4jBcyyJrSSk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=ZDFp5dG04_4uhjEi22goGA&_nc_ss=70389&oh=00_AQXKOwHgsXCFCY4MH5neNZArHYG5NXupePAO8tKzwsUZBg&oe=6B277B4A"
-    },
-    {
-      "category": "student",
       "title": "৪৪তম বিসিএসের ৭২১ প্রার্থীর নিয়োগ নিয়ে আলোচনা সংসদীয় কমিটির",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ৪৪তম বিসিএসের নন-ক্যাডার থেকে সরকারি মাধ্যমিক বিদ্যালয়ে সহকারী শিক্ষক পদে নিয়োগের জন্য ৭২১ জন প্রার্থীর বিষয়ে আলোচনা করবে শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটি। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকের আলোচ্যসূচিতে বিষয়টি অন্তর্ভুক",
       "source": "শিক্ষা সংবাদ",
@@ -321,16 +371,6 @@
       "datetime": "2026-12-15T15:45:46.000Z",
       "url": "https://shikshasangbad.com/employment/bcs/29322/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/1212.webp"
-    },
-    {
-      "category": "student",
-      "title": "এক শ্রেণি থেকে পরের শ্রেণিতে উঠতে ভর্তি ফি নয়, কড়া বার্তা শিক্ষামন্ত্রীর",
-      "summary": "এক শ্রেণি থেকে পরের শ্রেণিতে উঠতে ভর্তি ফি নয়, কড়া বার্তা শিক্ষামন্ত্রীর citizensvoicebd.com",
-      "source": "citizensvoicebd.com",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:30:13.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wdlY0RkhER3YtS1VmN0JQamFnY3J0ZXN5RjdNMGVqc1lZbzVlYUVTVDY4UTNvbi1YSmZsTlFHcEtWU2NlUXJ0MXNRRWgtSTNNQk9seEVLaEw?oc=5",
-      "image": "https://citizensvoicebd.com/wp-content/uploads/2026/12/1797332081-38350963439d6ac6cfbdf38eca049648.webp"
     },
     {
       "category": "student",
@@ -391,16 +431,6 @@
       "datetime": "2026-12-15T14:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg?resize=1200,900"
-    },
-    {
-      "category": "student",
-      "title": "শাহরিয়ারের সাত গোলের রেকর্ডের দিনে চূড়ান্ত পর্বে গণ, ড্যাফোডিল ও ফারইস্ট",
-      "summary": "ইস্পাহানি-প্রথম আলো আন্তবিশ্ববিদ্যালয় ফুটবল টুর্নামেন্টে ঢাকার শেষ দল হিসেবে কোয়ার্টার ফাইনালে উঠেছে ফারইস্ট ইন্টারন্যাশনাল ইউনিভার্সিটি।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T13:45:30.000Z",
-      "url": "https://www.prothomalo.com/sports/football/ik0kbjvtoe",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/9d6hisac/1000819348.jpg"
     },
     {
       "category": "ai",
@@ -494,16 +524,6 @@
     },
     {
       "category": "ai",
-      "title": "This developer got a real college diploma while an AI agent handled his coursework and exams",
-      "summary": "Riley Walz enrolled an AI agent at Newlane University, an accredited school, and got a diploma after 22 courses and video exams without doing any studying himself. The agent turned in deliberately mediocre writing and fed him answers in real time during oral exams. Off-the-shelf ",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T11:37:14.000Z",
-      "url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/AI-Agent-Education.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
       "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other th",
       "source": "The Verge · AI",
@@ -544,16 +564,6 @@
     },
     {
       "category": "ai",
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "summary": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
-      "source": "Engadget",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T02:44:35.000Z",
-      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-      "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "source": "TechCrunch · AI",
@@ -571,16 +581,6 @@
       "datetime": "2026-12-14T21:43:22.000Z",
       "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summary": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The De",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T20:08:32.000Z",
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png"
     },
     {
       "category": "ai",
