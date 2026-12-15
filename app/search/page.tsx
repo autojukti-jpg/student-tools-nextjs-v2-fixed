@@ -132,6 +132,7 @@ function SearchContent() {
     results.scholarships.length +
     results.courses.length +
     results.books.length +
+    results.news.length +
     topicHits.length;
 
   const sections: { key: string; title: string; hits: SearchHit[] }[] = [
@@ -140,6 +141,7 @@ function SearchContent() {
     { key: "scholarships", title: "স্কলারশিপ", hits: results.scholarships },
     { key: "courses", title: "কোর্স", hits: results.courses },
     { key: "books", title: "বই", hits: results.books },
+    { key: "news", title: "Feed-এর খবর", hits: results.news },
   ];
 
   const submit = (e: FormEvent) => {
