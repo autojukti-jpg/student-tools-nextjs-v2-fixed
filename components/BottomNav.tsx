@@ -8,7 +8,7 @@ const ITEMS = [
   { href: "/jobs", label: "চাকরি", icon: "M4 8h16v11H4zM9 8V5h6v3M4 13h16" },
   { href: "/scholarships", label: "বৃত্তি", icon: "M12 4 2 9l10 5 10-5zM6 12v5c3 3 9 3 12 0v-5" },
   { href: "/result", label: "রেজাল্ট", icon: "M6 3h9l4 4v14H6zM9 13l2 2 4-4" },
-  { href: "/cv-maker", label: "CV", icon: "M5 3h14v18H5zM9 8h6M9 12h6M9 16h3" },
+  { href: "/feed", label: "Feed", icon: "M4 5h16M4 10h16M4 15h10M4 20h13" },
   { href: "/account", label: "প্রোফাইল", icon: "M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4 20c1-4 4.5-6 8-6s7 2 8 6" },
 ];
 
