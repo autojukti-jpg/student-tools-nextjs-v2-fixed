@@ -1,7 +1,57 @@
 {
-  "fetchedAt": "2026-12-15T20:47:02.308Z",
+  "fetchedAt": "2026-12-15T21:54:48.420Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T21:34:10.000Z",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
+    },
+    {
+      "category": "ai",
+      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T21:23:38.000Z",
+      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg"
+    },
+    {
+      "category": "student",
+      "title": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক",
+      "summary": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক এইমাত্র",
+      "source": "এইমাত্র",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T21:13:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY0JiX2haUVJzYVlzSUM1Ny1DZGpBYmZ0bmdfT3NNa0JMTUoxR0NWOER4TTdfc3BGVVBsQU5Ccm9TVFFjbmtFRzZmVm9CMUVWeWxpXy1vcWt1Mi1TcGxOenVR?oc=5",
+      "image": "https://api.eimattro.com/uploads/2ff93518-8629-421f-96c2-9e6d093f3564.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to ",
+      "source": "The Verge · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T21:09:49.000Z",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T20:49:47.000Z",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889"
+    },
     {
       "category": "ai",
       "title": "Will a cuter robot get physical AI into homes faster?",
@@ -85,7 +135,7 @@
     {
       "category": "ai",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
       "source": "The Verge · AI",
       "date": "2026-12-16",
       "datetime": "2026-12-15T19:00:00.000Z",
@@ -174,6 +224,16 @@
     },
     {
       "category": "student",
+      "title": "সাধারণ বোর্ডে জিপিএ ৬.৫০, মাদ্রাসার ৭.৫০-জাবি ভর্তিতে আলাদা শর্ত",
+      "summary": "সাধারণ বোর্ডে জিপিএ ৬.৫০, মাদ্রাসার ৭.৫০-জাবি ভর্তিতে আলাদা শর্ত Times Today",
+      "source": "Times Today",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:48:45.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5TFFLbG9MQWN6ajhRNlRRcDlIQmF0bmZTazRSSDZtNmVxamtMLXhOVnlJWlk5OWdBU29vanJnWk1ZUEtydFV5OUZxSWZVc2tBSzQtSGlkaw?oc=5",
+      "image": "https://timestoday.sgp1.digitaloceanspaces.com/folders/2026/12/f77ea8cf-d604-4598-a206-7130503804f6-rCS35z.webp"
+    },
+    {
+      "category": "student",
       "title": "প্রথম শ্রেণির ভর্তি লটারির ফল প্রকাশ",
       "summary": "প্রথম শ্রেণির ভর্তি লটারির ফল প্রকাশ The sangbad",
       "source": "The sangbad",
@@ -234,16 +294,6 @@
     },
     {
       "category": "student",
-      "title": "অবসরে যাওয়া সব শিক্ষক–কর্মচারীকে ২০২৭ সালের মধ্যে পুরো টাকা দেওয়া হবে, আশা শিক্ষামন্ত্রীর",
-      "summary": "অবসরে যাওয়া সব শিক্ষক–কর্মচারীকে ২০২৭ সালের মধ্যে পুরো টাকা দেওয়া হবে, আশা শিক্ষামন্ত্রীর",
-      "source": "প্রথম আলো",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T17:21:43.000Z",
-      "url": "https://www.prothomalo.com/bangladesh/rmoproydbq",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/ooy6vne6/edu-minister.jpg"
-    },
-    {
-      "category": "student",
       "title": "যুদ্ধের প্রভাবে বিপর্যস্ত ইরানের শিক্ষা ব্যবস্থা, মানসিক চাপে পড়ুয়ারা",
       "summary": "যুদ্ধের প্রভাবে বিপর্যস্ত ইরানের শিক্ষা ব্যবস্থা, মানসিক চাপে পড়ুয়ারা Aaro Ananda",
       "source": "Aaro Ananda",
@@ -271,16 +321,6 @@
       "datetime": "2026-12-15T16:46:04.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-      "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-      "source": "WIRED · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:42:22.000Z",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg"
     },
     {
       "category": "student",
@@ -554,16 +594,6 @@
     },
     {
       "category": "ai",
-      "title": "Apple's Siri AI is now on HomePod mini 2",
-      "summary": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
-      "source": "Engadget",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T03:53:29.000Z",
-      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-      "image": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "source": "TechCrunch · AI",
@@ -631,16 +661,6 @@
       "datetime": "2026-12-14T18:40:41.000Z",
       "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with",
-      "source": "The Verge · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:32:19.000Z",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
     },
     {
       "category": "ai",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-13T21:51:05.000Z",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
-    },
-    {
-      "category": "ai",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T16:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T15:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
     }
   ]
 }
