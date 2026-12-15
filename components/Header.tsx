@@ -104,6 +104,13 @@ export const TOOLS: ToolEntry[] = [
       "routine রুটিন timetable সময়সূচি class ক্লাস study পড়াশোনা planner প্ল্যানার",
   },
   {
+    title: "Feed — আজকের খবর",
+    desc: "তাজা AI news আর student news একসাথে",
+    href: "/feed",
+    keywords:
+      "feed news খবর ai news student news আজকের খবর সংবাদ artificial intelligence শিক্ষার্থী",
+  },
+  {
     title: "ফ্রি কোর্স",
     desc: "Harvard, Google-সহ ফ্রি অনলাইন কোর্স",
     href: "/courses",
@@ -473,11 +480,12 @@ const NAV = [
   { label: "স্কলারশিপ", href: "/scholarships" },
   { label: "রেজাল্ট", href: "/result" },
   { label: "পরীক্ষা", href: "/job-exam" },
-  { label: "About", href: "/about" },
+  { label: "Feed", href: "/feed" },
 ];
 
 // মোবাইল/ছোট ল্যাপটপের মেনুতে বাকি সব পাতা।
 const MORE = [
+  { label: "About", href: "/about" },
   { label: "CV Maker", href: "/cv-maker" },
   { label: "CV Analyzer", href: "/cv-analyzer" },
   { label: "ভর্তি তথ্য", href: "/admission" },
