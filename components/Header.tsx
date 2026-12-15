@@ -11,8 +11,11 @@ import {
   courses,
   foreignScholarships,
   jobs,
+  remoteBideshi,
+  remoteDeshi,
   scholarships,
 } from "@/lib/site-data";
+import { feedItems } from "@/lib/feed-data";
 
 // ---------------------------------------------------------------------------
 // সাইট-জুড়ে খোঁজা (search) — Header-এর লাইভ ড্রপডাউন আর /search পেজ,
@@ -20,7 +23,7 @@ import {
 // ডেটা শুধু @/lib/site-data থেকে আসে — এখানে কোনো নতুন তথ্য বানানো হয়নি।
 // ---------------------------------------------------------------------------
 
-export type SearchKind = "tool" | "job" | "scholarship" | "course" | "book";
+export type SearchKind = "tool" | "job" | "scholarship" | "course" | "book" | "news";
 
 export interface SearchHit {
   kind: SearchKind;
@@ -37,6 +40,7 @@ export const KIND_LABEL: Record<SearchKind, string> = {
   scholarship: "স্কলারশিপ",
   course: "কোর্স",
   book: "বই",
+  news: "খবর",
 };
 
 export interface ToolEntry {
@@ -125,6 +129,7 @@ export interface GroupedResults {
   scholarships: SearchHit[];
   courses: SearchHit[];
   books: SearchHit[];
+  news: SearchHit[];
 }
 
 /** site-data-র কোনো ফিল্ড string, { html } অবজেক্ট বা null — যাই হোক,
@@ -161,6 +166,7 @@ export function searchSite(rawQuery: string): GroupedResults {
     scholarships: [],
     courses: [],
     books: [],
+    news: [],
   };
   const q = rawQuery.trim().toLowerCase();
   if (!q) return empty;
@@ -175,7 +181,7 @@ export function searchSite(rawQuery: string): GroupedResults {
     external: false,
   }));
 
-  const jobHits: SearchHit[] = jobs
+  const jobHits: SearchHit[] = [...jobs, ...remoteDeshi, ...remoteBideshi]
     .filter((j) => matches(q, j.title, j.org, j.desc))
     .map((j) => ({
       kind: "job" as const,
@@ -228,12 +234,25 @@ export function searchSite(rawQuery: string): GroupedResults {
       external: true,
     }));
 
+  const newsHits: SearchHit[] = feedItems
+    .filter((it) =>
+      matches(q, it.title, it.summary, it.source, it.category === "ai" ? "ai news খবর" : "student news খবর"),
+    )
+    .map((it) => ({
+      kind: "news" as const,
+      title: it.title,
+      meta: `${it.source} · ${it.category === "ai" ? "AI News" : "Student News"}`,
+      href: it.url,
+      external: true,
+    }));
+
   return {
     tools,
     jobs: jobHits,
     scholarships: [...domestic, ...foreign],
     courses: courseHits,
     books: bookHits,
+    news: newsHits,
   };
 }
 
@@ -244,7 +263,7 @@ export function flatSearchResults(
   limit = 8
 ): SearchHit[] {
   const g = searchSite(rawQuery);
-  return [...g.tools, ...g.jobs, ...g.scholarships, ...g.courses, ...g.books].slice(
+  return [...g.tools, ...g.news, ...g.jobs, ...g.scholarships, ...g.courses, ...g.books].slice(
     0,
     limit
   );
