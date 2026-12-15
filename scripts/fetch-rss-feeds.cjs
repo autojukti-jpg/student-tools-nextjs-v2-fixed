@@ -20,7 +20,7 @@ const ROOT = path.join(__dirname, "..");
 const OUT_FILE = path.join(ROOT, "lib", "feed-live.json");
 const ARCHIVE_TS = path.join(ROOT, "lib", "feed-data.ts");
 
-/** @typedef {{ category: "ai"|"student"; title: string; summary: string; source: string; date: string; url: string; image?: string }} FeedItem */
+/** @typedef {{ category: "ai"|"student"; title: string; summary: string; source: string; date: string; datetime?: string; url: string; image?: string }} FeedItem */
 
 const STUDENT_RE =
   /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|পাঠ্যবই|এসএসসি|এইচএসসি|\bSSC\b|\bHSC\b|education|admission|scholarship|university|students?\b|school|college|teacher|exam/i;
@@ -115,6 +115,20 @@ function toIsoDate(raw) {
   return d.toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
 }
 
+/** RSS pubDate-এর পুরো সময় ISO আকারে (সাজানো + কার্ডে সময় দেখানোর জন্য)। */
+function toIsoDateTime(raw) {
+  if (!raw) return undefined;
+  const d = new Date(raw);
+  if (Number.isNaN(d.getTime())) return undefined;
+  return d.toISOString();
+}
+
+/** সাজানোর সময়: datetime থাকলে সেটা, না থাকলে ওই দিনের শুরু (ঢাকা)। */
+function sortTime(it) {
+  const t = it.datetime ? Date.parse(it.datetime) : NaN;
+  return Number.isNaN(t) ? Date.parse(`${it.date}T00:00:00+06:00`) : t;
+}
+
 function pickImage(block) {
   // media:content / media:thumbnail / enclosure / description-এর img
   const media =
@@ -154,12 +168,14 @@ function parseRssOrAtom(xml, feedMeta) {
     const summary = stripHtml(tagText(block, "description") || tagText(block, "summary") || "").slice(0, 280);
     if (feedMeta.filter && !feedMeta.filter.test(`${title} ${summary}`)) continue;
 
-    const date =
-      toIsoDate(tagText(block, "pubDate")) || toIsoDate(tagText(block, "dc:date")) ||
-      toIsoDate(tagText(block, "published")) || today;
+    const datetime =
+      toIsoDateTime(tagText(block, "pubDate")) || toIsoDateTime(tagText(block, "dc:date")) ||
+      toIsoDateTime(tagText(block, "published"));
+    const date = (datetime && toIsoDate(datetime)) || today;
     const image = pickImage(block);
     items.push({
-      category: feedMeta.category, title, summary: summary || title, source, date, url: link,
+      category: feedMeta.category, title, summary: summary || title, source, date,
+      ...(datetime ? { datetime } : {}), url: link,
       ...(image ? { image } : {}),
     });
   }
@@ -173,11 +189,13 @@ function parseRssOrAtom(xml, feedMeta) {
     const summary = stripHtml(tagText(block, "summary") || tagText(block, "content") || "").slice(0, 280);
     if (feedMeta.filter && !feedMeta.filter.test(`${title} ${summary}`)) continue;
 
-    const date =
-      toIsoDate(tagText(block, "published")) || toIsoDate(tagText(block, "updated")) || today;
+    const datetime =
+      toIsoDateTime(tagText(block, "published")) || toIsoDateTime(tagText(block, "updated"));
+    const date = (datetime && toIsoDate(datetime)) || today;
     const image = pickImage(block);
     items.push({
-      category: feedMeta.category, title, summary: summary || title, source: feedMeta.source, date, url: link,
+      category: feedMeta.category, title, summary: summary || title, source: feedMeta.source, date,
+      ...(datetime ? { datetime } : {}), url: link,
       ...(image ? { image } : {}),
     });
   }
@@ -399,7 +417,8 @@ async function enrichAll(items, prevByUrl) {
     const prev = prevByUrl.get(normalizeUrl(it.url));
     const image = (prev && (await verifyImage(prev.image))) || (await ensureImage(it));
     if (image) withImage++;
-    return image ? { ...it, image } : { ...it, image: undefined };
+    const datetime = it.datetime || (prev && prev.datetime) || undefined;
+    return { ...it, ...(datetime ? { datetime } : {}), image: image || undefined };
   });
   console.log(`ছবি: ${withImage}/${items.length}টা খবরে যাচাই করা ছবি পাওয়া গেছে`);
   return results;
@@ -440,7 +459,7 @@ async function main() {
     seenTitle.add(tKey);
     unique.push(it);
   }
-  unique.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+  unique.sort((a, b) => sortTime(b) - sortTime(a)); // সঠিক সময় অনুযায়ী, নতুন আগে
 
   // শুধু গত ৭ দিনের খবর (পুরনো পোস্ট Feed-এ নয়)
   const cutoff = new Date(Date.now() - 7 * 86_400_000).toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
@@ -469,7 +488,7 @@ async function main() {
     const rest = withImages.filter((it) => !live.includes(it));
     live = [...live, ...rest.slice(0, 80 - live.length)];
   }
-  live.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+  live.sort((a, b) => sortTime(b) - sortTime(a)); // সঠিক সময় অনুযায়ী, নতুন আগে
 
   if (live.length === 0) {
     console.warn("No live items with images — keeping existing lib/feed-live.json");
