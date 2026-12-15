@@ -171,6 +171,11 @@ export function searchSite(rawQuery: string): GroupedResults {
   const q = rawQuery.trim().toLowerCase();
   if (!q) return empty;
 
+  // মেয়াদ শেষ চাকরি/স্কলারশিপ সার্চে আসবে না — পেজগুলোর মতোই এখানেও বাদ।
+  const now = Date.now();
+  const notExpired = (j: { deadline?: string | null }) =>
+    !j.deadline || new Date(j.deadline).getTime() > now;
+
   const tools: SearchHit[] = TOOLS.filter((t) =>
     matches(q, t.title, t.desc, t.keywords)
   ).map((t) => ({
@@ -182,7 +187,7 @@ export function searchSite(rawQuery: string): GroupedResults {
   }));
 
   const jobHits: SearchHit[] = [...jobs, ...remoteDeshi, ...remoteBideshi]
-    .filter((j) => matches(q, j.title, j.org, j.desc))
+    .filter((j) => notExpired(j) && matches(q, j.title, j.org, j.desc))
     .map((j) => ({
       kind: "job" as const,
       title: j.title ?? j.bookmark?.title ?? "চাকরি",
@@ -192,7 +197,7 @@ export function searchSite(rawQuery: string): GroupedResults {
     }));
 
   const domestic = scholarships
-    .filter((s) => matches(q, s.title, s.name, s.place, s.org, s.desc))
+    .filter((s) => notExpired(s) && matches(q, s.title, s.name, s.place, s.org, s.desc))
     .map((s) => ({
       kind: "scholarship" as const,
       title: s.title ?? s.name ?? "স্কলারশিপ",
@@ -202,7 +207,7 @@ export function searchSite(rawQuery: string): GroupedResults {
     }));
 
   const foreign = foreignScholarships
-    .filter((s) => matches(q, s.name, s.place, s.org, s.desc))
+    .filter((s) => notExpired(s) && matches(q, s.name, s.place, s.org, s.desc))
     .map((s) => ({
       kind: "scholarship" as const,
       // বিদেশি স্কলারশিপের নাম `name` ফিল্ডে থাকে, `title`-এ নয়।
