@@ -174,19 +174,19 @@ const fmtGpa = (n: number) => bn(n, 2);
 function RuleRequirements({ rule }: { rule: EligibilityRule }) {
   return (
     <dl className="mt-3 grid grid-cols-3 gap-2 text-center">
-      <div className="rounded-xl bg-white/60 px-2 py-2.5">
+      <div className="min-w-0 rounded-xl bg-white/60 px-1 py-2.5 sm:px-2">
         <dt className="text-[13px] font-semibold text-muted">SSC ন্যূনতম</dt>
         <dd className="mt-0.5 text-lg font-bold text-navy">
           {fmtGpa(rule.min_ssc)}
         </dd>
       </div>
-      <div className="rounded-xl bg-white/60 px-2 py-2.5">
+      <div className="min-w-0 rounded-xl bg-white/60 px-1 py-2.5 sm:px-2">
         <dt className="text-[13px] font-semibold text-muted">HSC ন্যূনতম</dt>
         <dd className="mt-0.5 text-lg font-bold text-navy">
           {fmtGpa(rule.min_hsc)}
         </dd>
       </div>
-      <div className="rounded-xl bg-white/60 px-2 py-2.5">
+      <div className="min-w-0 rounded-xl bg-white/60 px-1 py-2.5 sm:px-2">
         <dt className="text-[13px] font-semibold text-muted">মোট ন্যূনতম</dt>
         <dd className="mt-0.5 text-lg font-bold text-navy">
           {fmtGpa(rule.min_total)}
@@ -323,35 +323,35 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
     : 0;
 
   return (
-    <div className="pb-10 pt-10">
+    <div className="min-w-0 pb-10 pt-6 sm:pt-10">
       <Link href="/" className="text-sm font-bold text-accent">
         ← হোমে ফিরে যাও
       </Link>
 
       {/* ---------- হিরো: সবচেয়ে কাছের পরীক্ষা ---------- */}
-      <section className="glass mt-4 rounded-[20px] p-6 sm:p-8">
-        <span className="inline-block rounded-full bg-navy px-3.5 py-1.5 text-sm font-bold text-white">
+      <section className="glass mt-4 min-w-0 overflow-hidden rounded-[20px] p-4 sm:p-8">
+        <span className="inline-block max-w-full break-words rounded-full bg-navy px-3.5 py-1.5 text-center text-[13px] font-bold leading-snug text-white sm:text-sm">
           🎓 ২০২৬–২৭ শিক্ষাবর্ষ · ভর্তি পরীক্ষা
         </span>
-        <h1 className="mt-4 text-[clamp(28px,5vw,42px)] font-bold leading-tight">
+        <h1 className="mt-4 break-words text-[clamp(24px,7vw,42px)] font-bold leading-tight">
           সব বিশ্ববিদ্যালয়ের ভর্তি পরীক্ষার তারিখ — এক পেজে
         </h1>
-        <p className="mt-2 max-w-[640px] text-[17px] leading-[1.6] text-muted">
+        <p className="mt-2 max-w-[640px] break-words text-[15px] leading-[1.6] text-muted sm:text-[17px]">
           কোন বিশ্ববিদ্যালয়ের পরীক্ষা কবে — নিচে তারিখ অনুযায়ী সাজানো, কাছের
           পরীক্ষা সবার আগে। কার্ডের বাটনে ক্লিক করলেই সেই বিশ্ববিদ্যালয়ের
           অফিসিয়াল সাইটে যাওয়া যাবে।
         </p>
 
         {hero ? (
-          <div className="mt-6 rounded-[16px] bg-white/60 p-5">
+          <div className="mt-6 min-w-0 rounded-[16px] bg-white/60 p-4 sm:p-5">
             <p className="text-sm font-bold text-muted">⏳ সবচেয়ে কাছের পরীক্ষা</p>
-            <p className="mt-1 text-xl font-bold text-navy">
+            <p className="mt-1 break-words text-xl font-bold text-navy">
               {hero.item.hname ?? hero.item.title}
             </p>
             <p className="mt-1 text-[15px] font-semibold text-ink">
               📅 {hero.item.hdate ?? ""}
             </p>
-            <div className="mt-4 flex gap-2.5" role="timer" aria-label="সবচেয়ে কাছের পরীক্ষা পর্যন্ত কাউন্টডাউন">
+            <div className="mt-4 grid max-w-[420px] grid-cols-4 gap-2 sm:gap-2.5" role="timer" aria-label="সবচেয়ে কাছের পরীক্ষা পর্যন্ত কাউন্টডাউন">
               {[
                 { v: Math.floor(heroLeft / 86400), l: "দিন" },
                 { v: Math.floor((heroLeft % 86400) / 3600), l: "ঘণ্টা" },
@@ -360,7 +360,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
               ].map((b) => (
                 <div
                   key={b.l}
-                  className="flex min-w-[64px] flex-col items-center rounded-xl bg-navy px-3 py-2.5 text-white"
+                  className="flex min-w-0 flex-col items-center rounded-xl bg-navy px-1 py-2.5 text-white sm:px-3"
                 >
                   <b className="text-xl leading-none">{bn(b.v)}</b>
                   <span className="mt-1 text-xs">{b.l}</span>
@@ -371,7 +371,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
               href={hero.item.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-5 inline-block rounded-full bg-navy px-5 py-2.5 text-[15px] font-bold text-white"
+              className="mt-5 block w-full break-words rounded-full bg-navy px-4 py-3 text-center text-[14px] font-bold leading-snug text-white sm:inline-block sm:w-auto sm:px-5 sm:py-2.5 sm:text-[15px]"
             >
               University visit করতে এখানে ক্লিক করো →
             </a>
@@ -385,13 +385,13 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
       </section>
 
       {/* ---------- নিজের পরীক্ষার কাউন্টডাউন ---------- */}
-      <section className="glass mt-6 rounded-[20px] p-6">
-        <h2 className="text-2xl font-bold text-navy">🎯 নিজের পরীক্ষার কাউন্টডাউন</h2>
+      <section className="glass mt-6 min-w-0 overflow-hidden rounded-[20px] p-4 sm:p-6">
+        <h2 className="break-words text-[22px] font-bold text-navy sm:text-2xl">🎯 নিজের পরীক্ষার কাউন্টডাউন</h2>
         <p className="mt-2 text-[15px] leading-relaxed text-muted">
           SSC, HSC বা ভর্তি পরীক্ষা — বোর্ড/বিশ্ববিদ্যালয়ের নোটিশে দেওয়া
           তারিখটা বসাও, তারপর এই পেজ খুললেই দেখবে আর কত দিন-ঘণ্টা বাকি।
         </p>
-        <div className="mt-4 grid gap-3 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
+        <div className="mt-4 grid min-w-0 gap-3 [&>*]:min-w-0 sm:grid-cols-[1fr_1fr_auto] sm:items-end">
           <div>
             <label htmlFor="cdExamName" className="mb-1.5 block text-sm font-bold text-navy">
               পরীক্ষার নাম
@@ -460,7 +460,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
 
       {/* ---------- ১৯ বিশ্ববিদ্যালয়ের কার্ড ---------- */}
       <section className="mt-10">
-        <h2 className="text-2xl font-bold text-navy">
+        <h2 className="break-words text-[22px] font-bold text-navy sm:text-2xl">
           🏛️ বিশ্ববিদ্যালয় ভর্তি পরীক্ষা ২০২৬–২৭ — তারিখ ও অফিসিয়াল লিংক
         </h2>
         <p className="mt-2 max-w-[720px] text-[15px] leading-relaxed text-muted">
@@ -478,7 +478,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
               onChange={(e) => setQuery(e.target.value)}
               placeholder="বিশ্ববিদ্যালয়ের নাম লিখে খোঁজো — যেমন: বুয়েট, ঢাকা, মেডিকেল…"
               aria-label="বিশ্ববিদ্যালয় খোঁজো"
-              className="w-full bg-transparent text-[15px] font-semibold text-ink outline-none placeholder:text-muted"
+              className="min-w-0 flex-1 bg-transparent text-[15px] font-semibold text-ink outline-none placeholder:text-muted"
             />
           </div>
           <div className="flex flex-wrap gap-2" role="group" aria-label="ক্যাটাগরি ফিল্টার">
@@ -514,7 +514,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
               return (
                 <article
                   key={a.title}
-                  className={`glass rounded-[20px] p-6 ${chip.done ? "opacity-70" : ""}`}
+                  className={`glass min-w-0 overflow-hidden rounded-[20px] p-4 sm:p-6 ${chip.done ? "opacity-70" : ""}`}
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="rounded-full bg-[#e7edff] px-3 py-1 text-[13px] font-bold text-navy">
@@ -530,7 +530,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
                       {chip.text}
                     </span>
                   </div>
-                  <h3 className="mt-3 text-[19px] font-bold leading-snug text-ink">
+                  <h3 className="mt-3 break-words text-[19px] font-bold leading-snug text-ink">
                     {a.title}
                     <span className="mt-0.5 block text-[13px] font-semibold text-muted">
                       {a.en}
@@ -551,7 +551,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
                     href={a.visitUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-4 inline-block rounded-full bg-navy px-5 py-2.5 text-[15px] font-bold text-white"
+                    className="mt-4 block w-full break-words rounded-full bg-navy px-4 py-3 text-center text-[14px] font-bold leading-snug text-white sm:inline-block sm:w-auto sm:px-5 sm:py-2.5 sm:text-[15px]"
                   >
                     {a.visitText}
                   </a>
@@ -569,8 +569,8 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
       </section>
 
       {/* ---------- GPA যোগ্যতা যাচাই ---------- */}
-      <section id="sec-eligibility" className="glass mt-10 rounded-[20px] p-6 sm:p-8">
-        <h2 className="text-2xl font-bold text-navy">
+      <section id="sec-eligibility" className="glass mt-10 min-w-0 overflow-hidden rounded-[20px] p-4 sm:p-8">
+        <h2 className="break-words text-[22px] font-bold text-navy sm:text-2xl">
           🎓 ভর্তি যোগ্যতা যাচাই — SSC + HSC GPA
         </h2>
         <p className="mt-2 max-w-[720px] text-[15px] leading-relaxed text-muted">
@@ -583,7 +583,7 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
           সার্কুলার দেখো।
         </p>
 
-        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5 lg:items-end">
+        <div className="mt-5 grid min-w-0 gap-3 [&>*]:min-w-0 sm:grid-cols-2 lg:grid-cols-5 lg:items-end">
           <div className="lg:col-span-1">
             <label htmlFor="eligUni" className="mb-1.5 block text-sm font-bold text-navy">
               বিশ্ববিদ্যালয় / গুচ্ছ
@@ -913,8 +913,8 @@ export default function AdmissionClient({ builtAt }: { builtAt: number }) {
       </section>
 
       {/* ---------- সাধারণ প্রশ্ন ---------- */}
-      <section className="glass mt-10 rounded-[20px] p-6 sm:p-8">
-        <h2 className="text-2xl font-bold text-navy">সাধারণ প্রশ্ন</h2>
+      <section className="glass mt-10 min-w-0 overflow-hidden rounded-[20px] p-4 sm:p-8">
+        <h2 className="break-words text-[22px] font-bold text-navy sm:text-2xl">সাধারণ প্রশ্ন</h2>
         <div className="mt-5 space-y-5">
           {FAQS.map((f) => (
             <div key={f.q}>
