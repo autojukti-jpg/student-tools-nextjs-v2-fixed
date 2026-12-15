@@ -27,34 +27,65 @@ function dayLabel(iso: string): string {
   return bnDate(iso);
 }
 
+function relativeTime(iso: string): string {
+  const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
+  const diff = Math.round(
+    (new Date(`${today}T00:00:00+06:00`).getTime() -
+      new Date(`${iso}T00:00:00+06:00`).getTime()) / 86_400_000,
+  );
+  if (diff <= 0) return "আজ";
+  if (diff === 1) return "গতকাল";
+  return `${diff.toLocaleString("bn-BD")} দিন আগে`;
+}
+
 function FeedCard({ it }: { it: FeedItem }) {
+  const [liked, setLiked] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const share = async (e: React.MouseEvent) => {
+    e.preventDefault();
+    e.stopPropagation();
+    try {
+      if (navigator.share) await navigator.share({ title: it.title, url: it.url });
+      else {
+        await navigator.clipboard.writeText(it.url);
+        setCopied(true);
+        setTimeout(() => setCopied(false), 2000);
+      }
+    } catch { /* ব্যবহারকারী বাতিল করলে কিছু নয় */ }
+  };
   return (
-    <article className="glass flex flex-col rounded-[20px] p-6">
-      <div className="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-muted">
-        <span
-          className={`rounded-full px-3 py-1 text-[12.5px] font-bold text-white ${
-            it.category === "ai" ? "bg-accent" : "bg-navy"
-          }`}
-        >
-          {it.category === "ai" ? "🤖 AI News" : "🎓 Student News"}
-        </span>
-        <span>{bnDate(it.date)}</span>
-        <span>· {it.source}</span>
-      </div>
-      <h3 className="mt-3 text-[19px] font-bold leading-snug text-ink">
-        {it.title}
-      </h3>
-      <p className="mt-2 flex-1 text-[15px] leading-[1.65] text-muted">
-        {it.summary}
-      </p>
-      <a
-        href={it.url}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-4 inline-block text-[15px] font-bold text-accent underline"
-      >
-        আসল খবর পড়ো ↗
+    <article className="glass overflow-hidden rounded-[20px]">
+      <a href={it.url} target="_blank" rel="noopener noreferrer" className="block">
+        <div className="relative aspect-[16/9] w-full overflow-hidden">
+          {it.image ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={it.image} alt={it.title} loading="lazy" className="h-full w-full object-cover" />
+          ) : (
+            <div className={`flex h-full w-full items-center justify-center text-[64px] ${it.category === "ai" ? "bg-gradient-to-br from-[#321080] via-[#6418C8] to-[#32D9E8]" : "bg-gradient-to-br from-[#173B70] via-[#2E6BFF] to-[#32D9E8]"}`}>
+              {it.category === "ai" ? "🤖" : "🎓"}
+            </div>
+          )}
+          <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-[12.5px] font-bold text-white ${it.category === "ai" ? "bg-accent" : "bg-navy"}`}>
+            {it.category === "ai" ? "🤖 AI News" : "🎓 Student News"}
+          </span>
+        </div>
+        <div className="p-5 pb-3">
+          <h3 className="text-[20px] font-bold leading-snug text-ink">{it.title}</h3>
+          <p className="mt-2 line-clamp-3 text-[15px] leading-[1.65] text-muted">{it.summary}</p>
+        </div>
       </a>
+      <div className="flex items-center gap-3 px-5 pb-5 pt-1 text-[13.5px] font-semibold text-muted">
+        <span className="min-w-0 truncate">{it.source}</span>
+        <span className="shrink-0">· {relativeTime(it.date)}</span>
+        <span className="ml-auto flex shrink-0 items-center gap-1">
+          <button type="button" aria-label="লাইক" onClick={() => setLiked(!liked)} className="rounded-full p-2 text-[18px] leading-none hover:bg-black/5">
+            {liked ? "❤️" : "🤍"}
+          </button>
+          <button type="button" aria-label="শেয়ার" onClick={share} className="rounded-full p-2 text-[18px] leading-none hover:bg-black/5">
+            {copied ? "✓" : "↗"}
+          </button>
+        </span>
+      </div>
     </article>
   );
 }
@@ -105,7 +136,7 @@ export default function FeedList() {
           <h2 className="text-[20px] font-bold text-navy">
             {dayLabel(g.date)}
           </h2>
-          <div className="mt-4 grid gap-4 sm:grid-cols-2">
+          <div className="mt-4 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {g.list.map((it) => (
               <FeedCard key={it.url + it.title} it={it} />
             ))}
