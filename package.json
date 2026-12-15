@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "feed": "node scripts/fetch-rss-feeds.cjs",
+    "prebuild": "node scripts/fetch-rss-feeds.cjs || true"
   },
   "dependencies": {
     "@fontsource/hind-siliguri": "^5.3.1",
