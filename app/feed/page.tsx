@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 export default function FeedPage() {
   return (
-    <div className="pb-10 pt-4 sm:pt-6">
+    <div className="pb-6 pt-0">
       <FeedList />
     </div>
   );
