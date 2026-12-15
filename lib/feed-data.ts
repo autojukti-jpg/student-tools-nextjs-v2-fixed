@@ -3,7 +3,8 @@ export type FeedItem = {
   title: string;
   summary: string;
   source: string;
-  date: string; // ISO yyyy-mm-dd
+  date: string; // ISO yyyy-mm-dd (Asia/Dhaka)
+  datetime?: string; // ISO পুরো সময় (RSS pubDate) — থাকলে সঠিক সময় দেখায় ও সাজায়
   url: string;
   image?: string;
 };

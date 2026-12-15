@@ -43,7 +43,13 @@ export function getAllFeedItems(): FeedItem[] {
   for (const it of liveItems) push(it);
   for (const it of feedItems) push(it);
 
-  out.sort((a, b) => b.date.localeCompare(a.date));
+  // সঠিক সময় অনুযায়ী সাজানো — সবচেয়ে নতুন সবার উপরে।
+  // আর্কাইভের পুরনো খবরে সময় নেই, সেগুলো ওই দিনের শুরু ধরে সাজে।
+  const sortTime = (it: FeedItem) =>
+    it.datetime && !Number.isNaN(Date.parse(it.datetime))
+      ? Date.parse(it.datetime)
+      : Date.parse(`${it.date}T00:00:00+06:00`);
+  out.sort((a, b) => sortTime(b) - sortTime(a));
   return out;
 }
 
