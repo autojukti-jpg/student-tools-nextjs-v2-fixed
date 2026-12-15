@@ -1,7 +1,107 @@
 {
-  "fetchedAt": "2026-12-15T18:00:36.728Z",
+  "fetchedAt": "2026-12-15T19:28:18.256Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Google opens background Computer Use to free Gemini Mac users",
+      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a",
+      "source": "The Decoder",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:20:13.000Z",
+      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
+      "source": "The Verge · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T19:00:00.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Deepseek's newest model beat rivals on hacking performance and price",
+      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on s",
+      "source": "The Decoder",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:47:30.000Z",
+      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png"
+    },
+    {
+      "category": "ai",
+      "title": "Muse AI now has a Windows app",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac ",
+      "source": "The Verge · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:46:25.000Z",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+      "summary": "AI-enabled cyberattacks are on the rise, and companies aren’t keeping up, says a new report from Accenture.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:30:20.000Z",
+      "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
+      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so y",
+      "source": "The Verge · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:12:17.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200"
+    },
+    {
+      "category": "student",
+      "title": "‘আমার ইউনিয়ন দরগাপাশা’র বৃত্তি পরীক্ষা অনুষ্ঠিত",
+      "summary": "‘আমার ইউনিয়ন দরগাপাশা’র বৃত্তি পরীক্ষা অনুষ্ঠিত সুনামগঞ্জের খবর",
+      "source": "সুনামগঞ্জের খবর",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:12:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvb2YwN19nMXdkTnBrdV94OFhoQS1xVTYxU2xGeTI4ZUkwZk9wX2lReFAzNUE5b3NsYmFlZ2FPb2Z6QlNMN2FJa1YweUxFZzFvd3FkbXBnWTdwY2c?oc=5",
+      "image": "https://www.sunamganjerkhobor.com/images/news/56/55642.jpg?newst=1797358320"
+    },
+    {
+      "category": "ai",
+      "title": "Verizon just added iPhone Handoff support – here’s how to use it",
+      "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:09:13.000Z",
+      "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg"
+    },
+    {
+      "category": "student",
+      "title": "রক্তস্নাত অর্জনের ৫৫ বছর, আজ মহান বিজয় দিবস",
+      "summary": "কামরুন নাহার লাকী: বাঙালি জাতির হাজার বছরের ইতিহাসে সবচেয়ে গৌরবোজ্জ্বল, ত্যাগময় ও অবিস্মরণীয় দিন ১৬ ডিসেম্বর। ১৯৭১ সালের এই দিনে দীর্ঘ নয় মাসের রক্তক্ষয়ী সশস্ত্র মুক্তিযুদ্ধের পর তৎকালীন ঢাকার রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) পাকিস্তানি বাহিনীর আনুষ্ঠানিক আত্মসমর্পণে",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:02:42.000Z",
+      "url": "https://shikshasangbad.com/others/29331/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/%E0%A7%A7%E0%A7%AC-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0.webp"
+    },
+    {
+      "category": "student",
+      "title": "সিদ্ধান্ত থেকে সরে এলো জাবি সমান জিপিএ নিয়ে সুযোগ ভর্তি পাচ্ছেন মাদরাসা শিক্ষার্থীরা",
+      "summary": "সিদ্ধান্ত থেকে সরে এলো জাবি সমান জিপিএ নিয়ে সুযোগ ভর্তি পাচ্ছেন মাদরাসা শিক্ষার্থীরা Daily Naya Diganta",
+      "source": "Daily Naya Diganta",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:01:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96UGtGUTh0VUdzT1VOUmdiSVNRNnVsQzZQdGFHUnk2dGZFYy04OHNKTnItWmcxZlNYamZTZFRYcmFJeWhobkp2R3F3YjUwUXNNZzk5RTF6ZjJ0aEk?oc=5",
+      "image": "https://file.dailynayadiganta.com/assets/img/default.png"
+    },
     {
       "category": "student",
       "title": "প্রথম শ্রেণির ভর্তি লটারির ফল প্রকাশ",
@@ -54,6 +154,16 @@
     },
     {
       "category": "student",
+      "title": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন",
+      "summary": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন Newszonebd",
+      "source": "Newszonebd",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:21:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxQZkNMbmViNmY4ZGJtTmtBZXVLaVo5S0s4T2VJWGk3QjJRaUFsVzVUVGZsTkxQZ1IxNndpWUJNME1BcnhKRVJheW50M0piOWd2YlFfU0Z0RHVueFBDMUtiNHNlejdpeGZSaE5KVDdkT2hWTlhhX2ZNOGIyMmdjSVlWTGl6eU1xaFlyS1dfUFNwMFNYZkkyZFFEcmNLUUQwWDNmblk1WjMzbWU1cGk0LVJ0SUhMdmJZOXQ2SnQ4SnE4Vk1BcTNjVDJHS0ZORmdFY2RvUVJiUk9DZ1AxdHVkYXBWOUcxRHNLUlh2N0NQdUNHaXFPWFJ2aDZrZGtHWnNHNFNvSEZqUEVLOXYxcDVvSHlvS3g2dnNkRTFpRnVMeW5jOGwwY3RSazJ5cXlGd0F3UWFVSzIzQzVVbDZCcFhpZi1zUVBrSk5vV05qbjBHRW5FTXBlZkhweURZQ0VHZW13eWNjdXFSTXRRRm1pMUlDNVlNZENGR0NvU2xocVZwdmN6dldEVW84R19KNVdWNkxZYzQxOVJ3QkY1Ump6cG91Z3RscTAxck8wYjlKd3VXQ2NJeWtzd09JYm1PRVgxT2k5QWNjTVBXTHpQbllvNTgxUkxta0ZKbmVXYmFhbnowWWJjbVdlMEJxUXpXUWlSemxwWFVaZmlJSjBGTmJod3laeUhCQ3RZdUdlSk5RSkgwNFN1dTdtbVN3a0ZEV1Noc2VwSXpob2hFTGJNT2l6M3RKd2JxWm5KaWJ5VHhjVEJLWVZUcXI1UVZXRkJ2ZjUyeTA1ejdydEFfNUR0d2I5OXUxX2o5QUdyRTJQYjBnZEV1N2cwaHVCb1VlNG15eFJvYlQ4THl6WUdKRG5NVXVoOE85TzFkMzRTaldibDFNYjRLbXF4NGlRd2xZcTlya3I3ZHlQY3VILWRrX2Y1a1FWd0liclRv0gG_BUFVX3lxTE52cGdPYjhpdjMzTHQyeXNlRlZtRll3Q19QUGtrOFRxb2xIaW9rM0FXdGwxY3RDU3JyeV9QWGc3ZUpGc0Q3RndIaFNaaXdyQlQxTXpWcjl2UlVmcU1TdE9uWFlZSUVqMHhZcDNBZ3pzcl9qT0tybmtYSkdjNGk4dXRlalBZQkFuY0JBWTRSUWtLUTREWGF5cWJFeVp0aTNZbWp3NUJPR2o5cWpMWmpXdWpwQnpXei1USlNkZTMwSWI2QVo4VFQxM3B0WGtRWUJiZi1vN0wwbGY2eFVleDZzVEFvZTUwTXhoa1dvaXFqbkhBZ3h5ODNoNGpIbzFBUDZodWVQZXYxYklCdFJJeTlhWERIa01oQnZxQnJEM2RaU19ZaldIQm5FbmYyRFJCWXNGUVJSWm5XY1FVbHZkVlNrdmRhXzNmMzl5UlhsZ2VEZkM2eGo5eTR2TV93cG9wRUJpTTdzS0VURFhxTWlndEVIUU53c05HQlpTSWRWSGhGSkxodnI2M1RSNmpqcHBFNUxSRlpOSXY2WDducENmUU80Y1R1b2lSTEdJNkpGS3JkVF9qVHdrbzFrVk1aMDVoRWZqNksxRmd4RWlCa19KT3Fxd00ybU9WdzJlOWlXdU14RW9LNHFBWmRFYkpOelhZd1ZwQXYxbGNQY2lxWE5ab2hYMXFlVmtFSWlhd1ltLUFvYVlkZmFVYTdpeTFKTWlKSklVTk03c1JvOTJ3eWtfalEySDRucDNUeW9YWmllbkNiXzB5dU1Sem91cWdYRjNaYktLcjMycmdDYVlEYUNVaFVvcU53ekpCN0Y3dDhMVDA4ZXBub1JrRzBockc4Y0puY0tLS012STlTa3V1Z0pFTS10Q2NFbThMbkpKSjhSZnowZ0ZnRXU1b3o3eFI0N1Rxak9fUjdrTlE4S0RZUUZsTUM4eTQ?oc=5",
+      "image": "https://www.newszonebd.com/public/images/news/resize%20(17)(1)-1797353752.jpg"
+    },
+    {
+      "category": "student",
       "title": "অবসরে যাওয়া সব শিক্ষক–কর্মচারীকে ২০২৭ সালের মধ্যে পুরো টাকা দেওয়া হবে, আশা শিক্ষামন্ত্রীর",
       "summary": "অবসরে যাওয়া সব শিক্ষক–কর্মচারীকে ২০২৭ সালের মধ্যে পুরো টাকা দেওয়া হবে, আশা শিক্ষামন্ত্রীর",
       "source": "প্রথম আলো",
@@ -101,6 +211,16 @@
       "datetime": "2026-12-15T16:42:22.000Z",
       "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
       "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg"
+    },
+    {
+      "category": "student",
+      "title": "প্রথম শ্রেণীতে ভর্তির লটারির ড্র অনুষ্ঠিত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত)",
+      "summary": "প্রথম শ্রেণীতে ভর্তির লটারির ড্র অনুষ্ঠিত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
+      "source": "Daily Naya Diganta",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T16:33:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Rb251MmY2akctamR5eUIwUXIyR1FKdERVc0ZiTkFFV05NVnJiQkd4STBzSFlZTDNuakVrQjBSaEFLekJQSTliVlZCV2FiZ21kakNwSERadGxVWGs?oc=5",
+      "image": "https://file.dailynayadiganta.com/assets/img/default.png"
     },
     {
       "category": "ai",
@@ -184,6 +304,16 @@
     },
     {
       "category": "student",
+      "title": "Zee 24 Ghanta. . SFI Agitation | শিক্ষার হাল নিয়ে ক্ষোভ! বিকাশ ভবন অভিযানে পুলিসের সঙ্গে ধাক্কাধাক্কি SFI-এর | Zee 24 Ghanta #SFI #agitation #Zee24Ghanta #latestnews",
+      "summary": "Zee 24 Ghanta. . SFI Agitation | শিক্ষার হাল নিয়ে ক্ষোভ! বিকাশ ভবন অভিযানে পুলিসের সঙ্গে ধাক্কাধাক্কি SFI-এর | Zee 24 Ghanta #SFI #agitation #Zee24Ghanta #latestnews Facebook",
+      "source": "Facebook",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T15:49:23.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiugZBVV95cUxQTGVpMlRWWUo3enpITmhrOUxCMFlFSklLQ0pxVVNtYW95eGVlTEY1N3hPaXk5S3FfeUZ6ZzR0ZjIwMUNUMVRacVgtcFFJYmU1MVNrd3dxVVdUQ3FFV3pEZ3NoZlUwbldSXzBad0JVeUljcGYxY0JjRnFSdTFaX0N6cUtyRGZRRjJkWkhDcmhFS3A5bEExQmg5emp5bnlTTnNOOWRZczR4LXB5VkthSkVXY2tFRVNNcWpMSUpJMW9Md2xQWVQwekhjRHdXOTdOd2sxa1dBOVp5WHN3YmFvdkNEeXBJb1JBYXlxdGpkeXMwX3YzbmdvX0E2RmV3ckw2QlhBQmx6WUlmQnB0ZG9vbDVtenFyZm4tMEltTmdJTm5IcnZiMmNZV2p6Q0RDR080bmtDb052Uk9IVjd2Q0xiam9Kd3VSbDZWN1p3LWFSRW1nTmhmREt1QWxFSURxR1p2cUtnb2hqTlYyS3hZZnR6V1l2OWF1SjRfYnlpcmhXZVRPOFQwekxyOHZnaFdMQUFFaHRHQ1RiSWlLMlZiLWVRemhyRVlSSmxib0J6SDB5d1k0NXM0c1ZaUHBqeWo0UjFURnFZN0tlUG9tN1pPUmpZdDRGSy1LT2JxVEx3SGFGTnZOTFJSUVR1RUEyWDNSWkNkdW9DVUExRmJUMDc4TUhwbF9jcDR4eHJxczFLeEFieDAyeHpkR0pkOC0ySHpWaG9uWjRrVlBLY3NQODdWbGdObkotWG51ZE5UQUY0THREa2p2Y2NQWkZvRUFyQmJEMkVvM2lHLWMtMWh3Q05ZT3lvdmFleGg0NHZNaktTRW1haXJNaXh4ajFKUWU3VVpiXzNhaGs5Y1JNdnZZaHNxaHVDbWllYTh3LVFmQjZPTEt1MnVKTkNkWGJuNlVScUlndFI2UVZRSUFBS19UM0M1N1d5RTBVb1BRUzZRcU5jeEpRWHBCZllkSExFNU1tVS10c1BBUnBIOVVGMUxmLXhHdE1ENlBOa2NzLUVsUGRkNGhPQWR4NzZwN2RrREZncm1wdkZRanpFbF9KS3E4MUF0MENTc1hVeWtYUHlDVktxbjdMNEtLd0R5V0tlcmU1WlJ3?oc=5",
+      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/958162593_1746027033792675_8731673333171598774_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=OLsc_jak8GYQ7kNvwEz8ZCa&_nc_oc=AdqaLAVh0mqyAfW--xqlWlRqNeYFSjXJ2XIC65p4teXRe_-CidLt9_8r4jBcyyJrSSk&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=ZDFp5dG04_4uhjEi22goGA&_nc_ss=70389&oh=00_AQXKOwHgsXCFCY4MH5neNZArHYG5NXupePAO8tKzwsUZBg&oe=6B277B4A"
+    },
+    {
+      "category": "student",
       "title": "৪৪তম বিসিএসের ৭২১ প্রার্থীর নিয়োগ নিয়ে আলোচনা সংসদীয় কমিটির",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ৪৪তম বিসিএসের নন-ক্যাডার থেকে সরকারি মাধ্যমিক বিদ্যালয়ে সহকারী শিক্ষক পদে নিয়োগের জন্য ৭২১ জন প্রার্থীর বিষয়ে আলোচনা করবে শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটি। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকের আলোচ্যসূচিতে বিষয়টি অন্তর্ভুক",
       "source": "শিক্ষা সংবাদ",
@@ -204,26 +334,6 @@
     },
     {
       "category": "student",
-      "title": "বাংলাদেশ-মালদ্বীপের সম্পর্কোন্নয়নে সেতুবন্ধন হতে পারে শিক্ষা: শিক",
-      "summary": "বাংলাদেশ-মালদ্বীপের সম্পর্কোন্নয়নে সেতুবন্ধন হতে পারে শিক্ষা: শিক agrajatrapratidin.com",
-      "source": "agrajatrapratidin.com",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:26:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yNmRPSkc1clF1bU9ZaFM3NkVoRE81QmJqUTZhdl8tV2FPTE5RMGZ4VWpLdmZRVDRXOENiay1QUXM4SEZKM2swUkhHV2VqVWlJUzZCVG5kQTNjM3lFVU4wTDkwWQ?oc=5",
-      "image": "https://www.agrajatrapratidin.com/media/imgAll/2026December/Untitled-Design---2026-12-15T212555939-2612151526.jpg"
-    },
-    {
-      "category": "student",
-      "title": "প্রাথমিক বৃত্তি পরীক্ষার পুনঃনিরীক্ষার ফল প্রকাশ, দেখবেন যেভাবে",
-      "summary": "প্রাথমিক বৃত্তি পরীক্ষার পুনঃনিরীক্ষার ফল প্রকাশ, দেখবেন যেভাবে শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:19:34.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nZ1paRDVrbDRDNEI2eDhncFZLRVFfVTdGQlppVDlxMUJyenczREFMM0w3ejdtclJraG93SFl5bjAxaUxPVmFMeDhKYThEZV9tYVVZ?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Dpe-Shikshasangbad.webp"
-    },
-    {
-      "category": "student",
       "title": "বিভাজন-হিংসা ভুলে মানুষের পাশে দাঁড়ানোর আহ্বান প্রধানমন্ত্রীর",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মহান বিজয় দিবসে সব ধরনের বিভাজন ও হিংসা ভুলে মানুষের কল্যাণে একে অপরের পাশে দাঁড়ানোর আহ্বান জানিয়েছেন বিএনপির চেয়ারম্যান ও প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, একটি বৈষম্যহীন বাংলাদেশ গড়তে বিজয়ের দিনে সবার অঙ্গীকার হওয়া উচিত—মানুষ হিসেবে মানুষের পাশে থা",
       "source": "শিক্ষা সংবাদ",
@@ -231,26 +341,6 @@
       "datetime": "2026-12-15T15:18:02.000Z",
       "url": "https://shikshasangbad.com/others/29319/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/PM-Shikshasangbad.jpg"
-    },
-    {
-      "category": "student",
-      "title": "শান্তিগঞ্জে পঞ্চম শ্রেণির শিক্ষার্থীদের নিয়ে বৃত্তি পরীক্ষা অনুষ্ঠিত",
-      "summary": "শান্তিগঞ্জে পঞ্চম শ্রেণির শিক্ষার্থীদের নিয়ে বৃত্তি পরীক্ষা অনুষ্ঠিত সিলেট ভয়েস",
-      "source": "সিলেট ভয়েস",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:16:43.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55TzFUZ3dRdVF3cndEbHJNczRaTEp5NzZrOTB4RUxXVkdjLUQ4eE1ieDNsTWVkbC16SmZlbm1HNjEwUGVOc1ZidXdLUUE5MEFrcmc?oc=5",
-      "image": "https://sylhetvoice24.com/storage/17895/20261215_113748.webp"
-    },
-    {
-      "category": "student",
-      "title": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক",
-      "summary": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক এইমাত্র",
-      "source": "এইমাত্র",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:13:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY0JiX2haUVJzYVlzSUM1Ny1DZGpBYmZ0bmdfT3NNa0JMTUoxR0NWOER4TTdfc3BGVVBsQU5Ccm9TVFFjbmtFRzZmVm9CMUVWeWxpXy1vcWt1Mi1TcGxOenVR?oc=5",
-      "image": "https://api.eimattro.com/uploads/2ff93518-8629-421f-96c2-9e6d093f3564.jpg"
     },
     {
       "category": "ai",
@@ -261,16 +351,6 @@
       "datetime": "2026-12-15T15:11:14.000Z",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
-    },
-    {
-      "category": "student",
-      "title": "ইউনাইটেড ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষা বিষয়ক সেমিনার",
-      "summary": "ইউনাইটেড ইন্টারন্যাশনাল ইউনিভার্সিটিতে শিক্ষা বিষয়ক সেমিনার bdnews24.com",
-      "source": "bdnews24.com",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:08:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZNUdNVlE0T0lLNmwxMENtQjcwZGRQNVJobG1jaHJvaEhqdGVKZU5hbzFtYnRoNXdLbkxuNjV1U3hzS1l1b3J2WGxjbDFzSTlZVFk0QkVPOUNiMWNH?oc=5",
-      "image": "https://media.assettype.com/bdnews24/2026-12-15/d51u234j/uiu-seminar-151226-01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
     },
     {
       "category": "student",
@@ -301,16 +381,6 @@
       "datetime": "2026-12-15T14:49:59.000Z",
       "url": "https://shikshasangbad.com/secondary/29307/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-4-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "ইবতেদায়ি মাদ্রাসার প্রধান-শিক্ষকদের বেতন গ্রেড উন্নীতকরণ নিয়ে আলোচনা",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: সংযুক্ত ইবতেদায়ি মাদ্রাসার প্রধান ও শিক্ষকদের বেতন গ্রেড উন্নীত করার বিষয়ে শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটির বৈঠকে আলোচনা হবে। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকের আলোচ্যসূচিতে বিষয়টি অন্তর্ভুক্ত করা হয়েছে। ১৪ ডিসেম্বর জাত",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T14:40:20.000Z",
-      "url": "https://shikshasangbad.com/madrasa/29313/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/0000.webp"
     },
     {
       "category": "ai",
@@ -345,7 +415,7 @@
     {
       "category": "ai",
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "source": "TechCrunch · AI",
       "date": "2026-12-15",
       "datetime": "2026-12-15T12:41:58.000Z",
@@ -355,7 +425,7 @@
     {
       "category": "ai",
       "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
       "source": "TechCrunch · AI",
       "date": "2026-12-15",
       "datetime": "2026-12-15T12:24:20.000Z",
@@ -514,16 +584,6 @@
     },
     {
       "category": "ai",
-      "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
-      "summary": "OpenAI has scrapped its separate \"Work\" mode, bringing more sophisticated agent features directly into regular ChatGPT conversations. For complex tasks, ChatGPT automatically switches to a higher reasoning level or suggests doing so. ChatGPT and Codex will now share a token allow",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T19:48:19.000Z",
-      "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png"
-    },
-    {
-      "category": "ai",
       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
       "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
       "source": "TechCrunch · AI",
@@ -564,16 +624,6 @@
     },
     {
       "category": "ai",
-      "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
-      "summary": "Google is turning Gemini into an everyday assistant that can act on its own. The new Gemini agent brings questions, plans, and background tasks into one ongoing conversation, connects to Google apps, and checks in each morning without being asked. The agent is launching in four c",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:52:49.000Z",
-      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png"
-    },
-    {
-      "category": "ai",
       "title": "Apple just launched a revamped Health app – here’s what’s new",
       "summary": "Historically a rather bare-bones app, Health now has more actionable insights.",
       "source": "ZDNet · AI",
@@ -591,16 +641,6 @@
       "datetime": "2026-12-14T18:32:19.000Z",
       "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0%2C10.727837220746%2C100%2C78.544325558509&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback fro",
-      "source": "The Verge · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:16:12.000Z",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
       "category": "ai",
@@ -634,16 +674,6 @@
     },
     {
       "category": "ai",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the comp",
-      "source": "The Verge · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T17:37:01.000Z",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0%2C5.2063996553462%2C100%2C78.524215886627&w=1200"
-    },
-    {
-      "category": "ai",
       "title": "Google Takes on Meta’s Muse With Gemini Agent",
       "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
       "source": "WIRED · AI",
@@ -651,16 +681,6 @@
       "datetime": "2026-12-14T17:01:57.000Z",
       "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
       "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated",
-      "source": "The Verge · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T17:00:00.000Z",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0%2C2.8868126464378%2C100%2C94.226374707124&w=1200"
     },
     {
       "category": "ai",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-13T15:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
       "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
-    },
-    {
-      "category": "ai",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "source": "WIRED · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T11:30:00.000Z",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "image": "https://media.wired.com/photos/6b1fc85bef0f3fc0902b80ec/191:100/w_1280,c_limit/nano-banana____live-text-editing__silver-soda-can-text-3840x2160.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Google may have paused its work with data-labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-12T20:50:56.000Z",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800"
     }
   ]
 }
