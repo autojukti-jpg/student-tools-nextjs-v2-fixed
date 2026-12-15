@@ -41,7 +41,7 @@ function FeedCard({ it }: { it: FeedItem }) {
       <a href={it.url} target="_blank" rel="noopener noreferrer" className="block">
         {it.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={it.image} alt={it.title} loading="lazy" className="block h-[210px] w-full bg-[#2a2a2a] object-cover" />
+          <img src={it.image} alt={it.title} loading="lazy" referrerPolicy="no-referrer" className="block h-[210px] w-full bg-[#2a2a2a] object-cover" />
         ) : (
           <div className={`flex h-[210px] w-full items-center justify-center text-[84px] leading-none ${ai ? "bg-gradient-to-br from-[#1b0645] via-[#321080] to-[#6418C8]" : "bg-gradient-to-br from-[#0a1f3d] via-[#173B70] to-[#2E6BFF]"}`}>
             {ai ? "🤖" : "🎓"}
