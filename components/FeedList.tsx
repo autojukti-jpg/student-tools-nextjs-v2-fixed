@@ -124,9 +124,12 @@ function FeedCard({ it, isNew }: { it: FeedItem; isNew?: boolean }) {
  * নতুন খবর যোগ হয়, আর্কাইভ বাড়তেই থাকে; পুরনো খবর repeat হয় না।
  */
 /**
- * প্রতি ৩০ সেকেন্ডে ব্রাউজার থেকে RSS চেক — খবর প্রকাশ হলেই পেজ রিলোড
- * ছাড়াই উপরে যোগ হয়। CORS proxy দিয়ে সরাসরি প্রকাশকের RSS পড়া হয়;
- * শুধু ছবিসহ খবরই যোগ হয় (ছবি লোড হয় কিনা ব্রাউজারেই যাচাই করে), ডুপ্লিকেট বাদ।
+ * প্রতি ৫ সেকেন্ডে ব্রাউজার থেকে RSS চেক — খবর প্রকাশ হলেই পেজ রিলোড
+ * ছাড়াই উপরে যোগ হয়। ১৬টা ফিড একসাথে নয়, ভাগ করে ঘুরিয়ে চেক হয়
+ * (প্রতিবার ৪টা করে) — কোনো একটা সূত্র/proxy-তে চাপ পড়ে না, ব্লকও
+ * হয় না, অথচ প্রতিটা ফিড ~২০ সেকেন্ডে একবার করে দেখা হয়। CORS proxy
+ * দিয়ে সরাসরি প্রকাশকের RSS পড়া হয়; শুধু ছবিসহ খবরই যোগ হয় (ছবি
+ * লোড হয় কিনা ব্রাউজারেই যাচাই করে), ডুপ্লিকেট বাদ।
  */
 const BN_STUDENT_RE = /শিক্ষা|শিক্ষার্থী|শিক্ষক|স্কুল|কলেজ|বিশ্ববিদ্যালয়|ভর্তি|বৃত্তি|উপবৃত্তি|পরীক্ষা|মাদ্রাসা|এসএসসি|এইচএসসি/;
 const EN_STUDENT_RE = /education|admission|scholarship|university|student|school|college|teacher|exam/i;
@@ -156,8 +159,12 @@ const CORS_PROXIES = [
   (u: string) => `https://corsproxy.io/?url=${encodeURIComponent(u)}`,
 ];
 
+let proxyCursor = 0;
 async function fetchViaProxy(url: string): Promise<string | null> {
-  for (const proxy of CORS_PROXIES) {
+  // প্রতিবার আলাদা proxy থেকে শুরু — একটা proxy-তে সব চাপ পড়ে না
+  const start = proxyCursor++ % CORS_PROXIES.length;
+  const order = [...CORS_PROXIES.slice(start), ...CORS_PROXIES.slice(0, start)];
+  for (const proxy of order) {
     try {
       const ctrl = new AbortController();
       const t = setTimeout(() => ctrl.abort(), 10000);
@@ -254,24 +261,38 @@ export default function FeedList() {
   }, [liveItems, baseItems]);
 
   // খবর প্রকাশ হলেই Feed-এ ঢুকবে — পেজ খোলার সাথে সাথে প্রথম চেক, তারপর
-  // প্রতি ৩০ সেকেন্ডে সব ফিড একসাথে চেক। ট্যাব hidden থাকলে ৫ মিনিটে একবার
-  // (ব্যাটারি/ডেটা বাঁচাতে), ট্যাবে ফিরলেই সাথে সাথে চেক।
+  // প্রতি ৫ সেকেন্ডে চেক। ১৬টা ফিড একসাথে চেক করলে proxy/প্রকাশক ব্লক
+  // করে দিতে পারে, তাই ফিডগুলো ৪টা করে ভাগে ঘুরিয়ে চেক হয়: প্রতিবার
+  // এক ভাগ, পুরো ঘূর্ণন ~২০ সেকেন্ডে — প্রতিটা সূত্রে চাপ কম, অথচ নতুন
+  // খবর প্রায় সাথে সাথেই ধরা পড়ে। ট্যাব hidden থাকলে ৫ মিনিটে একবার
+  // সব ফিড (ব্যাটারি/ডেটা বাঁচাতে), ট্যাবে ফিরলেই সাথে সাথে চেক।
   useEffect(() => {
     let stopped = false;
     let checking = false;
     let timer: ReturnType<typeof setTimeout> | null = null;
-    const schedule = () => {
+    // AI আর Student ফিড মিশিয়ে ভাগ — প্রতিটা ভাগেই দুই ধরনের খবর থাকে
+    const groups: (typeof LIVE_FEEDS)[] = [[], [], [], []];
+    LIVE_FEEDS.forEach((feed, i) => groups[i % groups.length].push(feed));
+    let groupCursor = 0;
+    const schedule = (startedAt: number) => {
       if (stopped) return;
       if (timer) clearTimeout(timer);
-      timer = setTimeout(check, document.visibilityState === "visible" ? 30_000 : 300_000);
+      const wait = document.visibilityState === "visible"
+        ? Math.max(0, 5_000 - (Date.now() - startedAt))
+        : 300_000;
+      timer = setTimeout(check, wait);
     };
     const check = async () => {
       if (stopped || checking) return;
       checking = true;
+      const startedAt = Date.now();
       try {
-        // সব ফিড সমান্তরালে — একটার জন্য আরেকটা অপেক্ষা করে না
+        const feeds = document.visibilityState === "visible"
+          ? groups[groupCursor++ % groups.length]
+          : LIVE_FEEDS;
+        // ভাগের ফিডগুলো সমান্তরালে — একটার জন্য আরেকটা অপেক্ষা করে না
         const results = await Promise.all(
-          LIVE_FEEDS.map(async (feed) => {
+          feeds.map(async (feed) => {
             const xml = await fetchViaProxy(feed.url);
             return xml ? parseLiveFeed(xml, feed) : [];
           }),
@@ -298,12 +319,12 @@ export default function FeedList() {
         }
       } finally {
         checking = false;
-        schedule();
+        schedule(startedAt);
       }
     };
     const onVisible = () => {
       if (document.visibilityState === "visible") void check();
-      else schedule();
+      else schedule(Date.now());
     };
     const onOnline = () => void check();
     document.addEventListener("visibilitychange", onVisible);
