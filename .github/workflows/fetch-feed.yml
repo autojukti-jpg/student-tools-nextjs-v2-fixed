@@ -1,10 +1,10 @@
-# Daily: pull RSS → update lib/feed-live.json → commit → deploy runs on push.
+# Every 5 minutes: pull RSS → update lib/feed-live.json → commit → deploy runs on push.
+# (GitHub Actions-এর সর্বনিম্ন schedule ৫ মিনিট; পেজ খোলা থাকলে ব্রাউজার প্রতি মিনিটে চেক করে।)
 name: Fetch news feeds
 
 on:
   schedule:
-    # 02:30 UTC ≈ 08:30 BD time
-    - cron: "30 2 * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
 
 permissions:
