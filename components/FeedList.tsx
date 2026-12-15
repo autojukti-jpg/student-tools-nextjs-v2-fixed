@@ -7,15 +7,44 @@ import { BASE_PATH } from "@/lib/config";
 
 const PAGE_SIZE = 10;
 
-function relativeTime(iso: string): string {
+const bnNum = (n: number) => n.toLocaleString("bn-BD", { useGrouping: false });
+
+/** ঢাকার সময়ে "সকাল ১১:০৫" আকারে ঘণ্টা:মিনিট। */
+function dhakaClock(d: Date): string {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Dhaka", hour: "2-digit", minute: "2-digit", hour12: false,
+  }).formatToParts(d);
+  const h24 = Number(parts.find((x) => x.type === "hour")?.value ?? 0) % 24;
+  const min = Number(parts.find((x) => x.type === "minute")?.value ?? 0);
+  const period =
+    h24 >= 4 && h24 < 6 ? "ভোর" :
+    h24 >= 6 && h24 < 12 ? "সকাল" :
+    h24 >= 12 && h24 < 15 ? "দুপুর" :
+    h24 >= 15 && h24 < 18 ? "বিকাল" :
+    h24 >= 18 && h24 < 20 ? "সন্ধ্যা" : "রাত";
+  const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+  return `${period} ${bnNum(h12)}:${bnNum(min).padStart(2, "০")}`;
+}
+
+/** কার্ডের সময়: "আজ · সকাল ১১:০৫" / "গতকাল · রাত ৯:৩০" / "৩ দিন আগে · বিকাল ৪:১০"।
+ *  আর্কাইভের পুরনো খবরে সময় না থাকলে শুধু দিন। */
+function relativeTime(it: FeedItem): string {
   const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
   const diff = Math.round(
     (new Date(`${today}T00:00:00+06:00`).getTime() -
-      new Date(`${iso}T00:00:00+06:00`).getTime()) / 86_400_000,
+      new Date(`${it.date}T00:00:00+06:00`).getTime()) / 86_400_000,
   );
-  if (diff <= 0) return "আজ";
-  if (diff === 1) return "গতকাল";
-  return `${diff.toLocaleString("bn-BD")} দিন আগে`;
+  const day = diff <= 0 ? "আজ" : diff === 1 ? "গতকাল" : `${bnNum(diff)} দিন আগে`;
+  if (!it.datetime) return day;
+  const d = new Date(it.datetime);
+  if (Number.isNaN(d.getTime())) return day;
+  return `${day} · ${dhakaClock(d)}`;
+}
+
+/** সাজানোর সময়: datetime থাকলে সেটা, না থাকলে ওই দিনের শুরু (ঢাকা)। */
+function sortTime(it: FeedItem): number {
+  const t = it.datetime ? Date.parse(it.datetime) : NaN;
+  return Number.isNaN(t) ? Date.parse(`${it.date}T00:00:00+06:00`) : t;
 }
 
 const SOURCE_COLORS = ["#006a4e", "#e53935", "#1e88e5", "#7b1fa2", "#ef6c00", "#0277bd", "#c2185b", "#1565c0", "#2e7d32", "#6a1b9a"];
@@ -24,7 +53,7 @@ const sourceColor = (name: string) =>
 const sourceInitial = (name: string) =>
   name.replace(/[^A-Za-z\u0980-\u09FF]/g, "").slice(0, 2).toUpperCase() || "N";
 
-function FeedCard({ it }: { it: FeedItem }) {
+function FeedCard({ it, isNew }: { it: FeedItem; isNew?: boolean }) {
   const [imgFailed, setImgFailed] = useState(false);
   const [liked, setLiked] = useState(false);
   const [copied, setCopied] = useState(false);
@@ -54,6 +83,11 @@ function FeedCard({ it }: { it: FeedItem }) {
         <span className="mb-1.5 inline-block text-[11px] font-semibold tracking-[0.3px] text-[#8ab4f8]">
           {ai ? "AI News" : "Student News"}
         </span>
+        {isNew ? (
+          <span className="mb-1.5 ml-2 inline-block rounded-full bg-[#006a4e] px-2 py-0.5 align-middle text-[11px] font-bold text-white">
+            নতুন
+          </span>
+        ) : null}
         <a href={it.url} target="_blank" rel="noopener noreferrer">
           <h3 className="line-clamp-3 text-[16px] font-semibold leading-[1.45] text-[#f1f1f1]">
             {it.title}
@@ -68,7 +102,7 @@ function FeedCard({ it }: { it: FeedItem }) {
           </span>
           <span className="min-w-0 truncate font-medium text-[#bbb]">{it.source}</span>
           <span className="h-[3px] w-[3px] shrink-0 rounded-full bg-[#666]" />
-          <span className="shrink-0">{relativeTime(it.date)}</span>
+          <span className="shrink-0">{relativeTime(it)}</span>
           <span className="ml-auto flex shrink-0 items-center gap-[18px] text-[16px] text-[#888]">
             <button type="button" aria-label="লাইক" onClick={() => setLiked(!liked)} className="leading-none">
               {liked ? "❤️" : "♡"}
@@ -175,10 +209,14 @@ function parseLiveFeed(xml: string, meta: (typeof LIVE_FEEDS)[number]): FeedItem
 
     const dateRaw = xmlText(node, "pubDate") || xmlText(node, "published") || xmlText(node, "updated");
     const d = dateRaw ? new Date(dateRaw) : null;
-    const date = d && !Number.isNaN(d.getTime())
-      ? d.toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" })
+    const valid = d && !Number.isNaN(d.getTime()) ? d : null;
+    const date = valid
+      ? valid.toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" })
       : today;
-    out.push({ category: meta.category, title, summary: summary || title, source: meta.source, date, url: link, image });
+    out.push({
+      category: meta.category, title, summary: summary || title, source: meta.source, date,
+      ...(valid ? { datetime: valid.toISOString() } : {}), url: link, image,
+    });
   }
   return out;
 }
@@ -198,17 +236,21 @@ export default function FeedList() {
   const baseItems = useMemo(() => getAllFeedItems(), []);
   const [liveItems, setLiveItems] = useState<FeedItem[]>([]);
   const [newCount, setNewCount] = useState(0);
+  const [newUrls, setNewUrls] = useState<Set<string>>(new Set());
   const knownRef = useRef<Set<string> | null>(null);
   if (!knownRef.current) {
     knownRef.current = new Set(baseItems.flatMap((it) => [it.url, it.title.toLowerCase()]));
   }
   const items = useMemo(() => {
     const seen = new Set<string>();
-    return [...liveItems, ...baseItems].filter((it) => {
+    const merged = [...liveItems, ...baseItems].filter((it) => {
       if (seen.has(it.url)) return false;
       seen.add(it.url);
       return true;
     });
+    // সঠিক সময় অনুযায়ী — সবচেয়ে নতুন সবার উপরে (ব্রাউজারে আসা নতুন খবরও)
+    merged.sort((a, b) => sortTime(b) - sortTime(a));
+    return merged;
   }, [liveItems, baseItems]);
 
   // খবর প্রকাশ হলেই Feed-এ ঢুকবে — পেজ খোলার সাথে সাথে প্রথম চেক, তারপর
@@ -249,8 +291,9 @@ export default function FeedList() {
         );
         const found = checked.filter((it): it is FeedItem => it !== null);
         if (!stopped && found.length > 0) {
-          found.sort((a, b) => b.date.localeCompare(a.date));
+          found.sort((a, b) => sortTime(b) - sortTime(a));
           setLiveItems((prev) => [...found, ...prev]);
+          setNewUrls((prev) => new Set([...prev, ...found.map((it) => it.url)]));
           setNewCount((c) => c + found.length);
         }
       } finally {
@@ -388,7 +431,7 @@ export default function FeedList() {
                   </span>
                   <span className="min-w-0">
                     <span className="block truncate text-[15px] font-semibold text-[#f1f1f1]">{it.title}</span>
-                    <span className="block truncate text-[13px] text-[#9e9e9e]">{it.source} · {relativeTime(it.date)}</span>
+                    <span className="block truncate text-[13px] text-[#9e9e9e]">{it.source} · {relativeTime(it)}</span>
                   </span>
                 </a>
               )) : (
@@ -410,7 +453,7 @@ export default function FeedList() {
           <>
             <div className="grid gap-2.5 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
               {visible.map((it) => (
-                <FeedCard key={it.url + it.title} it={it} />
+                <FeedCard key={it.url + it.title} it={it} isNew={newUrls.has(it.url)} />
               ))}
             </div>
             {hasMore ? (
