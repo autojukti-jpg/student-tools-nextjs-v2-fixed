@@ -5,7 +5,7 @@ import Link from "next/link";
 import { getAllFeedItems, feedFetchedAt, type FeedItem } from "@/lib/feed";
 import { BASE_PATH } from "@/lib/config";
 
-const PAGE_SIZE = 10;
+const PAGE_SIZE = 200;
 
 const bnNum = (n: number) => n.toLocaleString("bn-BD", { useGrouping: false });
 
@@ -340,7 +340,6 @@ export default function FeedList() {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [count, setCount] = useState(PAGE_SIZE);
-  const sentinelRef = useRef<HTMLDivElement | null>(null);
   const boxRef = useRef<HTMLDivElement | null>(null);
 
   const q = query.trim().toLowerCase();
@@ -360,33 +359,6 @@ export default function FeedList() {
 
   useEffect(() => { setCount(PAGE_SIZE); }, [q]);
 
-  useEffect(() => {
-    const el = sentinelRef.current;
-    if (!el || !hasMore) return;
-    const loadMore = () =>
-      setCount((c) => Math.min(c + PAGE_SIZE, filtered.length));
-    const io = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((e) => e.isIntersecting)) loadMore();
-      },
-      { rootMargin: "800px 0px" },
-    );
-    io.observe(el);
-    // মোবাইল/in-app ব্রাউজারে IntersectionObserver মিস করলে scroll fallback —
-    // sentinel স্ক্রিনের কাছাকাছি এলেই আরও খবর লোড হবে
-    const onScroll = () => {
-      const r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight + 800) loadMore();
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
-    onScroll();
-    return () => {
-      io.disconnect();
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, [filtered.length, count, hasMore]);
 
   useEffect(() => {
     if (!open) return;
@@ -478,16 +450,16 @@ export default function FeedList() {
               ))}
             </div>
             {hasMore ? (
-              <div ref={sentinelRef} className="mt-8 text-center">
+              <div className="mt-8 text-center">
                 <button
                   type="button"
                   onClick={() => setCount((c) => Math.min(c + PAGE_SIZE, filtered.length))}
                   className="rounded-full border border-navy/20 bg-white/75 px-7 py-3 text-[15px] font-bold text-navy hover:bg-white"
                 >
-                  আরও পুরনো খবর দেখাও
+                  আরো দেখুন
                 </button>
                 <p className="mt-3 text-sm text-muted">
-                  নিচে স্ক্রল করলেও আগের দিনের খবর আসতে থাকবে
+                  আরও {bnNum(filtered.length - count)}টা খবর আছে
                 </p>
               </div>
             ) : (
