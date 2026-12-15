@@ -69,18 +69,18 @@ function FeedCard({ it, isNew }: { it: FeedItem; isNew?: boolean }) {
   };
   const ai = it.category === "ai";
   return (
-    <article className="overflow-hidden bg-[#1e1e1e] sm:rounded-lg">
+    <article className="glass overflow-hidden rounded-[20px]">
       <a href={it.url} target="_blank" rel="noopener noreferrer" className="block">
         {it.image && !imgFailed ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={it.image} alt={it.title} loading="lazy" referrerPolicy="no-referrer" onError={() => setImgFailed(true)} className="block h-[210px] w-full bg-[#2a2a2a] object-cover" />
+          <img src={it.image} alt={it.title} loading="lazy" referrerPolicy="no-referrer" onError={() => setImgFailed(true)} className="block h-[210px] w-full bg-lavender-2 object-cover" />
         ) : (
           // ছবি লোড না হলে শুধু রঙিন গ্রেডিয়েন্ট — কোনো আইকন/রোবট নয়
           <div aria-hidden className={`h-[210px] w-full ${ai ? "bg-gradient-to-br from-[#1b0645] via-[#321080] to-[#6418C8]" : "bg-gradient-to-br from-[#0a1f3d] via-[#173B70] to-[#2E6BFF]"}`} />
         )}
       </a>
       <div className="px-3.5 pb-2.5 pt-3">
-        <span className="mb-1.5 inline-block text-[11px] font-semibold tracking-[0.3px] text-[#8ab4f8]">
+        <span className="mb-1.5 inline-block text-[11px] font-bold tracking-[0.3px] text-accent">
           {ai ? "AI News" : "Student News"}
         </span>
         {isNew ? (
@@ -89,21 +89,21 @@ function FeedCard({ it, isNew }: { it: FeedItem; isNew?: boolean }) {
           </span>
         ) : null}
         <a href={it.url} target="_blank" rel="noopener noreferrer">
-          <h3 className="line-clamp-3 text-[16px] font-semibold leading-[1.45] text-[#f1f1f1]">
+          <h3 className="line-clamp-3 text-[16px] font-bold leading-[1.45] text-navy">
             {it.title}
           </h3>
         </a>
-        <div className="mt-2.5 flex items-center gap-2 text-[12.5px] text-[#9e9e9e]">
+        <div className="mt-2.5 flex items-center gap-2 text-[12.5px] text-muted">
           <span
             className="flex h-[18px] w-[18px] shrink-0 items-center justify-center rounded-full text-[10px] font-bold text-white"
             style={{ background: sourceColor(it.source) }}
           >
             {sourceInitial(it.source)}
           </span>
-          <span className="min-w-0 truncate font-medium text-[#bbb]">{it.source}</span>
-          <span className="h-[3px] w-[3px] shrink-0 rounded-full bg-[#666]" />
+          <span className="min-w-0 truncate font-semibold text-navy/80">{it.source}</span>
+          <span className="h-[3px] w-[3px] shrink-0 rounded-full bg-muted/50" />
           <span className="shrink-0">{relativeTime(it)}</span>
-          <span className="ml-auto flex shrink-0 items-center gap-[18px] text-[16px] text-[#888]">
+          <span className="ml-auto flex shrink-0 items-center gap-[18px] text-[16px] text-muted">
             <button type="button" aria-label="লাইক" onClick={() => setLiked(!liked)} className="leading-none">
               {liked ? "❤️" : "♡"}
             </button>
@@ -118,7 +118,7 @@ function FeedCard({ it, isNew }: { it: FeedItem; isNew?: boolean }) {
 }
 
 /**
- * ডার্ক Discover-স্টাইল Feed (Emon-এর ডেমো অনুযায়ী) — উপরে "News" হেডার +
+ * সাইটের হালকা ল্যাভেন্ডার গ্লাস থিমে Discover-স্টাইল Feed — উপরে "News" হেডার +
  * গোল সার্চ বার, সার্চে লিখলেই সাজেশন + খবর ফিল্টার। আজকের খবর আগে,
  * স্ক্রল করলে গতকাল, তার আগের দিন — আর্কাইভের শেষ পর্যন্ত। প্রতিদিন
  * নতুন খবর যোগ হয়, আর্কাইভ বাড়তেই থাকে; পুরনো খবর repeat হয় না।
@@ -398,28 +398,28 @@ export default function FeedList() {
   }, [open]);
 
   return (
-    <div className="-mx-4 bg-[#121212] pb-8 text-[#e8e8e8] sm:-mx-6 sm:rounded-2xl">
+    <div className="pb-8 text-ink">
       {/* Feed পেজে শুধু ব্যাক বাটন + Student Tools লোগো (বড় সাইট হেডার নেই) */}
-      <div className="flex items-center gap-3 bg-[#1a1a1a] px-4 pb-1 pt-3 sm:rounded-t-2xl">
+      <div className="flex items-center gap-3 px-1 pb-1 pt-1">
         <button
           type="button"
           aria-label="পিছনে যাও"
           onClick={() => (window.history.length > 1 ? window.history.back() : (window.location.href = BASE_PATH + "/"))}
-          className="flex h-9 w-9 items-center justify-center rounded-full bg-[#2a2a2a] text-[18px] leading-none text-white"
+          className="flex h-9 w-9 items-center justify-center rounded-full border border-white/90 bg-white/75 text-[18px] font-bold leading-none text-navy shadow-[0_6px_18px_rgba(23,59,112,0.10)]"
         >
           ←
         </button>
-        <Link href="/" className="flex items-center gap-2 text-[16px] font-extrabold text-white">
-          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-lg bg-[#173B70] text-[15px] text-white">S</span>
+        <Link href="/" className="flex items-center gap-2 text-[16px] font-extrabold text-navy">
+          <span className="flex h-[30px] w-[30px] items-center justify-center rounded-lg bg-navy text-[15px] text-white">S</span>
           Student Tools
         </Link>
       </div>
       {/* News হেডার + সার্চ (ডেমোর মতো sticky) */}
-      <div className="sticky top-0 z-40 border-b border-[#2a2a2a] bg-[#1a1a1a] px-4 pb-2.5 pt-2 sm:rounded-t-2xl">
-        <h1 className="mb-2 text-[17px] font-bold text-white">News{feedFetchedAt ? <span className="ml-2 align-middle text-[11px] font-semibold text-[#8ab4f8]">· auto</span> : null}{newCount > 0 ? <span className="ml-2 align-middle rounded-full bg-[#006a4e] px-2.5 py-0.5 text-[11px] font-bold text-white">{newCount.toLocaleString("bn-BD")}টা নতুন খবর এসেছে</span> : null}</h1>
+      <div className="sticky top-0 z-40 -mx-1 border-b border-white/70 bg-lavender-1/85 px-1 pb-2.5 pt-2 backdrop-blur-md">
+        <h1 className="mb-2 text-[17px] font-extrabold text-navy">News{feedFetchedAt ? <span className="ml-2 align-middle text-[11px] font-bold text-accent">· auto</span> : null}{newCount > 0 ? <span className="ml-2 align-middle rounded-full bg-[#006a4e] px-2.5 py-0.5 text-[11px] font-bold text-white">{newCount.toLocaleString("bn-BD")}টা নতুন খবর এসেছে</span> : null}</h1>
         <div ref={boxRef} className="relative">
-          <div className="flex items-center gap-2.5 rounded-full bg-[#2a2a2a] px-4 py-2">
-            <span className="text-[16px] text-[#888]">🔍</span>
+          <div className="flex items-center gap-2.5 rounded-full border border-white/90 bg-white/85 px-4 py-2 shadow-[0_10px_28px_rgba(23,59,112,0.10)] focus-within:ring-2 focus-within:ring-accent/40">
+            <span className="text-[16px] text-muted">🔍</span>
             <input
               type="search"
               value={query}
@@ -428,35 +428,35 @@ export default function FeedList() {
               onFocus={() => setOpen(true)}
               placeholder="খবর খুঁজুন..."
               aria-label="খবর খুঁজুন"
-              className="min-w-0 flex-1 bg-transparent text-[15px] text-white outline-none placeholder:text-[#888] [&::-webkit-search-cancel-button]:hidden"
+              className="min-w-0 flex-1 bg-transparent text-[15px] text-ink outline-none placeholder:text-muted [&::-webkit-search-cancel-button]:hidden"
             />
             {query && (
-              <button type="button" aria-label="মুছুন" onClick={() => setQuery("")} className="text-[18px] leading-none text-[#888]">
+              <button type="button" aria-label="মুছুন" onClick={() => setQuery("")} className="text-[18px] leading-none text-muted">
                 ✕
               </button>
             )}
           </div>
           {open && q && (
-            <div className="absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-2xl border border-[#333] bg-[#1e1e1e] shadow-[0_18px_44px_rgba(0,0,0,0.55)]">
+            <div className="animate-dropdown absolute inset-x-0 top-full z-50 mt-2 overflow-hidden rounded-[24px] border border-white/80 bg-white/95 shadow-[0_18px_44px_rgba(23,59,112,0.16)] backdrop-blur">
               {suggestions.length > 0 ? suggestions.map((it) => (
                 <a
                   key={it.url + it.title}
                   href={it.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-start gap-2.5 px-4 py-3 text-left hover:bg-[#2a2a2a]"
+                  className="flex items-start gap-2.5 px-4 py-3 text-left hover:bg-accent/5"
                   onClick={() => setOpen(false)}
                 >
-                  <span className="mt-0.5 shrink-0 rounded-full bg-[#2a2a2a] px-2.5 py-0.5 text-[12px] font-bold text-[#8ab4f8]">
+                  <span className="mt-0.5 shrink-0 rounded-full bg-accent/10 px-2.5 py-0.5 text-[12px] font-bold text-navy">
                     {it.category === "ai" ? "AI" : "Student"}
                   </span>
                   <span className="min-w-0">
-                    <span className="block truncate text-[15px] font-semibold text-[#f1f1f1]">{it.title}</span>
-                    <span className="block truncate text-[13px] text-[#9e9e9e]">{it.source} · {relativeTime(it)}</span>
+                    <span className="block truncate text-[15px] font-bold text-navy">{it.title}</span>
+                    <span className="block truncate text-[13px] text-muted">{it.source} · {relativeTime(it)}</span>
                   </span>
                 </a>
               )) : (
-                <p className="px-4 py-3 text-[14.5px] text-[#9e9e9e]">কোনো খবর মিলল না</p>
+                <p className="px-4 py-3 text-[14.5px] text-muted">কোনো খবর মিলল না</p>
               )}
             </div>
           )}
@@ -464,10 +464,10 @@ export default function FeedList() {
       </div>
 
       {/* Feed */}
-      <div className="px-0 pt-2 sm:px-4">
+      <div className="pt-3">
         {filtered.length === 0 ? (
-          <div className="px-5 py-16 text-center text-[#888]">
-            <h3 className="mb-2 text-[18px] font-semibold text-[#ccc]">কোনো খবর পাওয়া যায়নি</h3>
+          <div className="glass rounded-[20px] px-5 py-16 text-center text-muted">
+            <h3 className="mb-2 text-[18px] font-bold text-navy">কোনো খবর পাওয়া যায়নি</h3>
             <p>অন্য কিওয়ার্ড দিয়ে চেষ্টা করুন</p>
           </div>
         ) : (
@@ -482,16 +482,16 @@ export default function FeedList() {
                 <button
                   type="button"
                   onClick={() => setCount((c) => Math.min(c + PAGE_SIZE, filtered.length))}
-                  className="rounded-full bg-[#2a2a2a] px-7 py-3 text-[15px] font-bold text-white hover:bg-[#333]"
+                  className="rounded-full border border-navy/20 bg-white/75 px-7 py-3 text-[15px] font-bold text-navy hover:bg-white"
                 >
                   আরও পুরনো খবর দেখাও
                 </button>
-                <p className="mt-3 text-sm text-[#888]">
+                <p className="mt-3 text-sm text-muted">
                   নিচে স্ক্রল করলেও আগের দিনের খবর আসতে থাকবে
                 </p>
               </div>
             ) : (
-              <p className="mt-8 text-center text-[15px] font-semibold text-[#888]">
+              <p className="mt-8 text-center text-[15px] font-semibold text-muted">
                 আপাতত এই পর্যন্তই — প্রতিদিন নতুন খবর যোগ হচ্ছে, পুরনো খবরও থেকে যাবে।
               </p>
             )}
