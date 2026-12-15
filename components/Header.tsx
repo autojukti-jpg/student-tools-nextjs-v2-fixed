@@ -15,7 +15,7 @@ import {
   remoteDeshi,
   scholarships,
 } from "@/lib/site-data";
-import { feedItems } from "@/lib/feed-data";
+import { getAllFeedItems } from "@/lib/feed";
 
 // ---------------------------------------------------------------------------
 // সাইট-জুড়ে খোঁজা (search) — Header-এর লাইভ ড্রপডাউন আর /search পেজ,
@@ -234,7 +234,7 @@ export function searchSite(rawQuery: string): GroupedResults {
       external: true,
     }));
 
-  const newsHits: SearchHit[] = feedItems
+  const newsHits: SearchHit[] = getAllFeedItems()
     .filter((it) =>
       matches(q, it.title, it.summary, it.source, it.category === "ai" ? "ai news খবর" : "student news খবর"),
     )

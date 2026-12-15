@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { feedItems, type FeedItem } from "@/lib/feed-data";
+import { getAllFeedItems, feedFetchedAt, type FeedItem } from "@/lib/feed";
 
 const PAGE_SIZE = 10;
 
@@ -23,6 +23,7 @@ const sourceInitial = (name: string) =>
   name.replace(/[^A-Za-z\u0980-\u09FF]/g, "").slice(0, 2).toUpperCase() || "N";
 
 function FeedCard({ it }: { it: FeedItem }) {
+  const [imgFailed, setImgFailed] = useState(false);
   const [liked, setLiked] = useState(false);
   const [copied, setCopied] = useState(false);
   const share = async () => {
@@ -39,9 +40,9 @@ function FeedCard({ it }: { it: FeedItem }) {
   return (
     <article className="overflow-hidden bg-[#1e1e1e] sm:rounded-lg">
       <a href={it.url} target="_blank" rel="noopener noreferrer" className="block">
-        {it.image ? (
+        {it.image && !imgFailed ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={it.image} alt={it.title} loading="lazy" referrerPolicy="no-referrer" className="block h-[210px] w-full bg-[#2a2a2a] object-cover" />
+          <img src={it.image} alt={it.title} loading="lazy" referrerPolicy="no-referrer" onError={() => setImgFailed(true)} className="block h-[210px] w-full bg-[#2a2a2a] object-cover" />
         ) : (
           <div className={`flex h-[210px] w-full items-center justify-center text-[84px] leading-none ${ai ? "bg-gradient-to-br from-[#1b0645] via-[#321080] to-[#6418C8]" : "bg-gradient-to-br from-[#0a1f3d] via-[#173B70] to-[#2E6BFF]"}`}>
             {ai ? "🤖" : "🎓"}
@@ -88,10 +89,7 @@ function FeedCard({ it }: { it: FeedItem }) {
  * নতুন খবর যোগ হয়, আর্কাইভ বাড়তেই থাকে; পুরনো খবর repeat হয় না।
  */
 export default function FeedList() {
-  const items = useMemo(
-    () => [...feedItems].sort((a, b) => b.date.localeCompare(a.date)),
-    [],
-  );
+  const items = useMemo(() => getAllFeedItems(), []);
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const [count, setCount] = useState(PAGE_SIZE);
@@ -142,7 +140,7 @@ export default function FeedList() {
     <div className="-mx-4 bg-[#121212] pb-8 text-[#e8e8e8] sm:-mx-6 sm:rounded-2xl">
       {/* News হেডার + সার্চ (ডেমোর মতো sticky) */}
       <div className="sticky top-0 z-40 border-b border-[#2a2a2a] bg-[#1a1a1a] px-4 pb-3.5 pt-3 sm:rounded-t-2xl">
-        <h1 className="mb-3 text-[20px] font-bold text-white">News</h1>
+        <h1 className="mb-3 text-[20px] font-bold text-white">News{feedFetchedAt ? <span className="ml-2 align-middle text-[11px] font-semibold text-[#8ab4f8]">· auto</span> : null}</h1>
         <div ref={boxRef} className="relative">
           <div className="flex items-center gap-2.5 rounded-full bg-[#2a2a2a] px-4 py-2.5">
             <span className="text-[16px] text-[#888]">🔍</span>
