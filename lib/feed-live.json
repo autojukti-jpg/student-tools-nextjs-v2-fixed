@@ -1,7 +1,17 @@
 {
-  "fetchedAt": "2026-12-16T01:42:22.681Z",
+  "fetchedAt": "2026-12-16T02:27:55.346Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "বিজয় দিবসে জন্ম বীরশ্রেষ্ঠ মোস্তফা কামালের",
+      "summary": "কামরুন নাহার লাকী: বিজয়, গৌরব ও আত্মত্যাগের দিন ১৬ ডিসেম্বর। ১৯৭১ সালের এই দিনে দীর্ঘ নয় মাসের রক্তক্ষয়ী মুক্তিযুদ্ধের মধ্য দিয়ে স্বাধীনতা অর্জন করে বাংলাদেশ। মহান বিজয় দিবসের এই দিনেই জন্মগ্রহণ করেছিলেন সাত বীরশ্রেষ্ঠের অন্যতম শহীদ সিপাহী মোহাম্মদ মোস্তফা কামাল। ১৯৪৭ সালের ১৬ ডি",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T02:02:53.000Z",
+      "url": "https://shikshasangbad.com/others/29327/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/New-Project-13.webp"
+    },
     {
       "category": "student",
       "title": "জাতিগত সংখ্যালঘু অধ্যুষিত এলাকাগুলোতে শিক্ষার প্রসার আরও গভীর হচ্ছে।",
@@ -73,6 +83,16 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
+      "category": "student",
+      "title": "শিক্ষার্থীদের সহায়তা করার জন্য বৃত্তি হিসেবে ৫.৭ বিলিয়ন VND-এর বেশি প্রদান করা হয়েছে।",
+      "summary": "শিক্ষার্থীদের সহায়তা করার জন্য বৃত্তি হিসেবে ৫.৭ বিলিয়ন VND-এর বেশি প্রদান করা হয়েছে। Vietnam.vn",
+      "source": "Vietnam.vn",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T21:43:45.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDV5bmt6eXNnMmFsbnFRRmhsZjFrZEx1dlRkTmRrbjhVVjg0b0NFNmVsVmpfUnFxZUtGY3hYRFRoUEVEWEo1bmpOaC03WkJGYTZURTE4cGktcTQycmg3dU9wN1RIel9KdWJvMG5yNHdYYjA3S0s0Q1dna2JEeWo4WVlUaS0?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797347466100_1797340298590-7061457184177672402-7061457184177672402-641cd50d2329f954b7d119d090d2ae93-jpg.webp"
+    },
+    {
       "category": "ai",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
@@ -115,7 +135,7 @@
     {
       "category": "ai",
       "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "source": "TechCrunch · AI",
       "date": "2026-12-16",
       "datetime": "2026-12-15T20:49:47.000Z",
@@ -284,6 +304,16 @@
     },
     {
       "category": "student",
+      "title": "প্রথম শ্রেণির ভর্তি লটারির ফল প্রকাশ",
+      "summary": "প্রথম শ্রেণির ভর্তি লটারির ফল প্রকাশ The sangbad",
+      "source": "The sangbad",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:48:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nSlhVQ3cwSUNMZjFiaEVZQXhNMHpFWDBPbmFYMEZBVGdkYklIaUFyMmgzR25xcFFrS0lPTHZzakxIQmdsTnc?oc=5",
+      "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17973534497626_social.jpg"
+    },
+    {
+      "category": "student",
       "title": "প্রাথমিক শিক্ষায় নজরদারিতে আসছে এআই",
       "summary": "প্রাথমিক শিক্ষায় নজরদারিতে আসছে এআই bdnews24.com",
       "source": "bdnews24.com",
@@ -324,16 +354,6 @@
     },
     {
       "category": "student",
-      "title": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন",
-      "summary": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন Newszonebd",
-      "source": "Newszonebd",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T17:21:46.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxQZkNMbmViNmY4ZGJtTmtBZXVLaVo5S0s4T2VJWGk3QjJRaUFsVzVUVGZsTkxQZ1IxNndpWUJNME1BcnhKRVJheW50M0piOWd2YlFfU0Z0RHVueFBDMUtiNHNlejdpeGZSaE5KVDdkT2hWTlhhX2ZNOGIyMmdjSVlWTGl6eU1xaFlyS1dfUFNwMFNYZkkyZFFEcmNLUUQwWDNmblk1WjMzbWU1cGk0LVJ0SUhMdmJZOXQ2SnQ4SnE4Vk1BcTNjVDJHS0ZORmdFY2RvUVJiUk9DZ1AxdHVkYXBWOUcxRHNLUlh2N0NQdUNHaXFPWFJ2aDZrZGtHWnNHNFNvSEZqUEVLOXYxcDVvSHlvS3g2dnNkRTFpRnVMeW5jOGwwY3RSazJ5cXlGd0F3UWFVSzIzQzVVbDZCcFhpZi1zUVBrSk5vV05qbjBHRW5FTXBlZkhweURZQ0VHZW13eWNjdXFSTXRRRm1pMUlDNVlNZENGR0NvU2xocVZwdmN6dldEVW84R19KNVdWNkxZYzQxOVJ3QkY1Ump6cG91Z3RscTAxck8wYjlKd3VXQ2NJeWtzd09JYm1PRVgxT2k5QWNjTVBXTHpQbllvNTgxUkxta0ZKbmVXYmFhbnowWWJjbVdlMEJxUXpXUWlSemxwWFVaZmlJSjBGTmJod3laeUhCQ3RZdUdlSk5RSkgwNFN1dTdtbVN3a0ZEV1Noc2VwSXpob2hFTGJNT2l6M3RKd2JxWm5KaWJ5VHhjVEJLWVZUcXI1UVZXRkJ2ZjUyeTA1ejdydEFfNUR0d2I5OXUxX2o5QUdyRTJQYjBnZEV1N2cwaHVCb1VlNG15eFJvYlQ4THl6WUdKRG5NVXVoOE85TzFkMzRTaldibDFNYjRLbXF4NGlRd2xZcTlya3I3ZHlQY3VILWRrX2Y1a1FWd0liclRv0gG_BUFVX3lxTE52cGdPYjhpdjMzTHQyeXNlRlZtRll3Q19QUGtrOFRxb2xIaW9rM0FXdGwxY3RDU3JyeV9QWGc3ZUpGc0Q3RndIaFNaaXdyQlQxTXpWcjl2UlVmcU1TdE9uWFlZSUVqMHhZcDNBZ3pzcl9qT0tybmtYSkdjNGk4dXRlalBZQkFuY0JBWTRSUWtLUTREWGF5cWJFeVp0aTNZbWp3NUJPR2o5cWpMWmpXdWpwQnpXei1USlNkZTMwSWI2QVo4VFQxM3B0WGtRWUJiZi1vN0wwbGY2eFVleDZzVEFvZTUwTXhoa1dvaXFqbkhBZ3h5ODNoNGpIbzFBUDZodWVQZXYxYklCdFJJeTlhWERIa01oQnZxQnJEM2RaU19ZaldIQm5FbmYyRFJCWXNGUVJSWm5XY1FVbHZkVlNrdmRhXzNmMzl5UlhsZ2VEZkM2eGo5eTR2TV93cG9wRUJpTTdzS0VURFhxTWlndEVIUU53c05HQlpTSWRWSGhGSkxodnI2M1RSNmpqcHBFNUxSRlpOSXY2WDducENmUU80Y1R1b2lSTEdJNkpGS3JkVF9qVHdrbzFrVk1aMDVoRWZqNksxRmd4RWlCa19KT3Fxd00ybU9WdzJlOWlXdU14RW9LNHFBWmRFYkpOelhZd1ZwQXYxbGNQY2lxWE5ab2hYMXFlVmtFSWlhd1ltLUFvYVlkZmFVYTdpeTFKTWlKSklVTk03c1JvOTJ3eWtfalEySDRucDNUeW9YWmllbkNiXzB5dU1Sem91cWdYRjNaYktLcjMycmdDYVlEYUNVaFVvcU53ekpCN0Y3dDhMVDA4ZXBub1JrRzBockc4Y0puY0tLS012STlTa3V1Z0pFTS10Q2NFbThMbkpKSjhSZnowZ0ZnRXU1b3o3eFI0N1Rxak9fUjdrTlE4S0RZUUZsTUM4eTQ?oc=5",
-      "image": "https://www.newszonebd.com/public/images/news/resize%20(17)(1)-1797353752.jpg"
-    },
-    {
-      "category": "student",
       "title": "৫৫ বছরে বিজয়, ফিরে দেখা আত্মত্যাগের ইতিহাস",
       "summary": "শিক্ষা সংবাদ, ঢাকা: একটি লাল-সবুজ পতাকা, একটি স্বাধীন ভূখণ্ড, আর তার পেছনে লাখো মানুষের আত্মত্যাগ। ১৯৭১ সালের ১৬ ডিসেম্বর বাঙালি জাতি পেয়েছিল কাঙ্ক্ষিত বিজয়। দীর্ঘ নয় মাসের রক্তক্ষয়ী মুক্তিযুদ্ধের পর অর্জিত সেই স্বাধীনতা আজ ৫৫ বছরে পা দিয়েছে। সময়ের ব্যবধানে বদলেছে প্রজন্ম, বদলেছে",
       "source": "শিক্ষা সংবাদ",
@@ -351,16 +371,6 @@
       "datetime": "2026-12-15T16:46:04.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "student",
-      "title": "প্রথম শ্রেণীতে ভর্তির লটারির ড্র অনুষ্ঠিত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত)",
-      "summary": "প্রথম শ্রেণীতে ভর্তির লটারির ড্র অনুষ্ঠিত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
-      "source": "Daily Naya Diganta",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:33:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Rb251MmY2akctamR5eUIwUXIyR1FKdERVc0ZiTkFFV05NVnJiQkd4STBzSFlZTDNuakVrQjBSaEFLekJQSTliVlZCV2FiZ21kakNwSERadGxVWGs?oc=5",
-      "image": "https://file.dailynayadiganta.com/assets/img/default.png"
     },
     {
       "category": "ai",
@@ -471,16 +481,6 @@
       "datetime": "2026-12-15T14:58:49.000Z",
       "url": "https://shikshasangbad.com/university/public/29306/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Bogura-2.webp"
-    },
-    {
-      "category": "student",
-      "title": "এমপিও শিক্ষক বদলি: মন্ত্রণালয়ের সর্বশেষ অবস্থান জানতে চায় সংসদীয় কমিটি",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: এমপিওভুক্ত বেসরকারি শিক্ষাপ্রতিষ্ঠানের শিক্ষক-কর্মচারীদের সর্বজনীন বদলি কার্যক্রমের সর্বশেষ অবস্থা জানতে চেয়েছে শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটি। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকে এ বিষয়ে মন্ত্রণালয়কে অবহিত করার জন্য আলো",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T14:49:59.000Z",
-      "url": "https://shikshasangbad.com/secondary/29307/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-4-1.webp"
     },
     {
       "category": "ai",
