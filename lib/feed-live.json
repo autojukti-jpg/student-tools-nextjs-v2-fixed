@@ -1,16 +1,56 @@
 {
-  "fetchedAt": "2026-12-16T17:37:15.708Z",
+  "fetchedAt": "2026-12-16T18:15:57.168Z",
   "count": 80,
   "items": [
     {
       "category": "ai",
-      "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
-      "summary": "OpenAI demonstrates AI technique that adapts exploits during execution CSO Online",
-      "source": "CSO Online",
+      "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+      "summary": "It will also let parents and schools use its search engine without Gemini and overviews.",
+      "source": "Engadget",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T18:06:54.000Z",
+      "url": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+      "image": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T18:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
+    },
+    {
+      "category": "student",
+      "title": "আই কুওক কমিউনের সুবিধাবঞ্চিত শিশুদের বৃত্তি প্রদান করা হয়েছিল।",
+      "summary": "আই কুওক কমিউনের সুবিধাবঞ্চিত শিশুদের বৃত্তি প্রদান করা হয়েছিল। Vietnam.vn",
+      "source": "Vietnam.vn",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T17:33:21.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVJabUpZVGo1MWZXWHpMMjAwVTdDNkJTZVd1eDlLcWoyZkR3dm1mWFFYWTBGeGdZX3RadkRGWXcwRW0wV05hRnpNWHpqeFZKLXhHNlhiQTBsN3djUUdtNnk5djduajBjRVpNaVlpSC1jdWFDLU5oejFsUldXbnFocXpQY3E4RjNFWWZ1OFIzWWhqQmJoNFVTZW5JQkhMbmlWZkdrdWNVc1NPejVFQndxSDM1LVVycVBi?oc=5",
-      "image": "https://www.csoonline.com/wp-content/uploads/2026/11/4249653-0-79977100-1794919706-OpenAI-shutterstock_editorial_2797310785.jpg?quality=50&strip=all&w=1024"
+      "datetime": "2026-12-16T17:53:24.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNenlKTXNZM19TZEJnUkY1SmxCdmJ1UEpnMlZFZjRlcEh5VU95NDE2ZHRkQ3JWZjBSaXFkUlhsN3RqNnRrNnZ5SEpCSXlqZHhzNDJnRWxFcmNlWlFVWHF3VWpfR2xHYWRMU2oxYy1CTTRMTVI5VjgzdVBTYjFNVVpfN1Y5eDN0NV9ubVp3VkFVMG1KZw?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797427192827_140894_1_19441116.webp"
+    },
+    {
+      "category": "ai",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:39:53.000Z",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+    },
+    {
+      "category": "ai",
+      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:27:15.000Z",
+      "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
     },
     {
       "category": "ai",
@@ -41,6 +81,26 @@
       "datetime": "2026-12-16T17:10:53.000Z",
       "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
       "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg"
+    },
+    {
+      "category": "student",
+      "title": "[ভিডিও] ২০২৭ সাল থেকে বিশ্ববিদ্যালয়ে ভর্তির ক্ষেত্রে বোনাস পয়েন্ট ৩ থেকে কমে ০.৫ পয়েন্ট হবে",
+      "summary": "[ভিডিও] ২০২৭ সাল থেকে বিশ্ববিদ্যালয়ে ভর্তির ক্ষেত্রে বোনাস পয়েন্ট ৩ থেকে কমে ০.৫ পয়েন্ট হবে Vietnam.vn",
+      "source": "Vietnam.vn",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:08:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjFSNEoyaHZjRUFWM3hxcmJPOVh2V0JfdFBuNFctejhvRTdXdUdNN2ZOOHZacjRMWS1RV2xuVDRHLVlVTThFaHRnNURRY3JCVWxlOHNNSVhkYjdsUWpidXMxd21teWFoR0w3elJkS3hSbUlsUW1NRUY3WTRVZ3NiRTRHbzdNUzJtd0NVbTJNc2FSU1k1SlJ0aVRR?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797432675286_thu-tuong00-06-59-31still009-jpg.webp"
+    },
+    {
+      "category": "student",
+      "title": "বৃত্তি কান্ডে কেন্দ্রসচিব পদ থেকে প্র'ত্যা'হা'র হওয়া সেই অধ্যক্ষকে শিক্ষা অধিদপ্তরের তলব; ত'দ'ন্তে উপজেলা প্রশাসন",
+      "summary": "বৃত্তি কান্ডে কেন্দ্রসচিব পদ থেকে প্র'ত্যা'হা'র হওয়া সেই অধ্যক্ষকে শিক্ষা অধিদপ্তরের তলব; ত'দ'ন্তে উপজেলা প্রশাসন বাংলার আলো নিউজ",
+      "source": "বাংলার আলো নিউজ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:00:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZXo5aDZobHV6ZzhNOEpwYXpScFUwVWF2cU5KckUzdnBfVmZxTzAxdnVSZGVLZzNWRFR5Z3d3OWYtQnJRQ2lUUGtiX1hHRmhCMEMteA?oc=5",
+      "image": "https://res.cloudinary.com/pbtmxc9w/image/upload/v1797443633/files/file_bsxkkp.jpg"
     },
     {
       "category": "ai",
@@ -301,16 +361,6 @@
       "datetime": "2026-12-16T14:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
-    },
-    {
-      "category": "student",
-      "title": "কেনিয়ায় অ্যানথ্রাক্স আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, হাসপাতালে ভর্তি ২৩",
-      "summary": "কেনিয়ায় অ্যানথ্রাক্স আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, হাসপাতালে ভর্তি ২৩ The Business Standard",
-      "source": "The Business Standard",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T13:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcWE5aHc1cnY1bjZiNVRQejFjUG5ZTjYwNW5TWVl1VjE5Ymc3UllBZk5keUVBYU9iRVozZUR2Y1NwR2JsQnY0TURPRllGS252YldqdE1fV3B6MUNQWS1ucGRrbXMwRG9yZzl5dDA3OVNWUQ?oc=5",
-      "image": "https://www.tbsnews.net/bangla/sites/default/files/styles/social_share/public/images/2026/12/16/dims.apnews.jpg"
     },
     {
       "category": "ai",
@@ -751,56 +801,6 @@
       "datetime": "2026-12-15T00:46:47.000Z",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-      "summary": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T21:43:22.000Z",
-      "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T19:32:28.000Z",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Import your old S Note and Memo files to Samsung Notes while you still can – here’s how",
-      "summary": "Samsung is ending support for converting old files into Samsung Notes. Here’s how to transfer your files in minutes.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T19:05:23.000Z",
-      "url": "https://www.zdnet.com/tech/how-to-import-s-note-memo-scrapbook-files-to-samsung-notes/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/f12f0ef6-446d-41ac-b649-ac3ebb91955b.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "After its most expensive MacBook ever, Apple’s 2027 lineup will be more affordable",
-      "summary": "With budget-friendly devices coming at the top of the year and novel, premium devices unveiled later, 2027 could be a hallmark year for Apple product launches.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:56:49.000Z",
-      "url": "https://www.zdnet.com/tech/apple-2027-lineup-budget-devices-report/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09798.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Apple just launched a revamped Health app – here’s what’s new",
-      "summary": "Historically a rather bare-bones app, Health now has more actionable insights.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:40:41.000Z",
-      "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg"
     }
   ]
 }
