@@ -1,7 +1,17 @@
 {
-  "fetchedAt": "2026-12-16T02:27:55.346Z",
+  "fetchedAt": "2026-12-16T03:15:04.884Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "চীনে বাংলাদেশি শিক্ষার্থীদের স্নাতক পর্যায়ে পড়ার সুযোগ যেভাবে",
+      "summary": "বাংলাদেশি শিক্ষার্থীদের চীনে উচ্চশিক্ষার সুযোগ বৃদ্ধি পাচ্ছে, বিশেষ করে স্নাতক পর্যায়ে বিভিন্ন বৃত্তি ও বিষয়ের সুবিধা নিয়ে।",
+      "source": "প্রথম আলো",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T02:44:55.000Z",
+      "url": "https://www.prothomalo.com/education/higher-education/c9ovjua6bk",
+      "image": "https://media.prothomalo.com/prothomalo/import/media/2020/08/11/6401614c8e4c1723ffa7f937b9ff5cd9-5f32d77f6dc16.jpg"
+    },
     {
       "category": "student",
       "title": "বিজয় দিবসে জন্ম বীরশ্রেষ্ঠ মোস্তফা কামালের",
@@ -83,16 +93,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "category": "student",
-      "title": "শিক্ষার্থীদের সহায়তা করার জন্য বৃত্তি হিসেবে ৫.৭ বিলিয়ন VND-এর বেশি প্রদান করা হয়েছে।",
-      "summary": "শিক্ষার্থীদের সহায়তা করার জন্য বৃত্তি হিসেবে ৫.৭ বিলিয়ন VND-এর বেশি প্রদান করা হয়েছে। Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:43:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZDV5bmt6eXNnMmFsbnFRRmhsZjFrZEx1dlRkTmRrbjhVVjg0b0NFNmVsVmpfUnFxZUtGY3hYRFRoUEVEWEo1bmpOaC03WkJGYTZURTE4cGktcTQycmg3dU9wN1RIel9KdWJvMG5yNHdYYjA3S0s0Q1dna2JEeWo4WVlUaS0?oc=5",
-      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/15/1797347466100_1797340298590-7061457184177672402-7061457184177672402-641cd50d2329f954b7d119d090d2ae93-jpg.webp"
-    },
-    {
       "category": "ai",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
@@ -151,6 +151,16 @@
       "datetime": "2026-12-15T20:28:45.000Z",
       "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200"
+    },
+    {
+      "category": "student",
+      "title": "চতুর্থ ও ষষ্ঠ শ্রেণির নতুন বই: পাঠ্যবইয়েই শিক্ষার্থীরা পাবে জীবনদক্ষতা, সংস্কৃতি শিক্ষা",
+      "summary": "চতুর্থ ও ষষ্ঠ শ্রেণির নতুন বই: পাঠ্যবইয়েই শিক্ষার্থীরা পাবে জীবনদক্ষতা, সংস্কৃতি শিক্ষা Ajker Patrika",
+      "source": "Ajker Patrika",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T20:23:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHUFdmYXdqdW40OExsbVJZdmRzMEc1eUZEMzdtUTZWNS1HR2FsYUwyMVpLX29GdFhKdFJES0owcFF5YTFXY2k4cjJaMkx5Y0swUVhHOEwyYWVFUURJTm0zX9IBZkFVX3lxTE9NbzhEc2FWc1FpTmZwcDNETmFpdG9EZmhhbVZwT3ZSeE83ZFRJdk5qVi11RGtONU14WXJsbmhNSmdqRVdXSnlaYmVnSkkwUW1QWUltck1fdXhocFJIaWlhNHROSHV2dw?oc=5",
+      "image": "https://images.ajkerpatrika.com/og-images/Untitled-1-dd9bdf.og-image-overlay-1c52f4.jpg"
     },
     {
       "category": "student",
@@ -351,6 +361,16 @@
       "datetime": "2026-12-15T17:27:06.000Z",
       "url": "https://shikshasangbad.com/university/public/29333/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/jogo.webp"
+    },
+    {
+      "category": "student",
+      "title": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন",
+      "summary": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন Newszonebd",
+      "source": "Newszonebd",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:21:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxQZkNMbmViNmY4ZGJtTmtBZXVLaVo5S0s4T2VJWGk3QjJRaUFsVzVUVGZsTkxQZ1IxNndpWUJNME1BcnhKRVJheW50M0piOWd2YlFfU0Z0RHVueFBDMUtiNHNlejdpeGZSaE5KVDdkT2hWTlhhX2ZNOGIyMmdjSVlWTGl6eU1xaFlyS1dfUFNwMFNYZkkyZFFEcmNLUUQwWDNmblk1WjMzbWU1cGk0LVJ0SUhMdmJZOXQ2SnQ4SnE4Vk1BcTNjVDJHS0ZORmdFY2RvUVJiUk9DZ1AxdHVkYXBWOUcxRHNLUlh2N0NQdUNHaXFPWFJ2aDZrZGtHWnNHNFNvSEZqUEVLOXYxcDVvSHlvS3g2dnNkRTFpRnVMeW5jOGwwY3RSazJ5cXlGd0F3UWFVSzIzQzVVbDZCcFhpZi1zUVBrSk5vV05qbjBHRW5FTXBlZkhweURZQ0VHZW13eWNjdXFSTXRRRm1pMUlDNVlNZENGR0NvU2xocVZwdmN6dldEVW84R19KNVdWNkxZYzQxOVJ3QkY1Ump6cG91Z3RscTAxck8wYjlKd3VXQ2NJeWtzd09JYm1PRVgxT2k5QWNjTVBXTHpQbllvNTgxUkxta0ZKbmVXYmFhbnowWWJjbVdlMEJxUXpXUWlSemxwWFVaZmlJSjBGTmJod3laeUhCQ3RZdUdlSk5RSkgwNFN1dTdtbVN3a0ZEV1Noc2VwSXpob2hFTGJNT2l6M3RKd2JxWm5KaWJ5VHhjVEJLWVZUcXI1UVZXRkJ2ZjUyeTA1ejdydEFfNUR0d2I5OXUxX2o5QUdyRTJQYjBnZEV1N2cwaHVCb1VlNG15eFJvYlQ4THl6WUdKRG5NVXVoOE85TzFkMzRTaldibDFNYjRLbXF4NGlRd2xZcTlya3I3ZHlQY3VILWRrX2Y1a1FWd0liclRv0gG_BUFVX3lxTE52cGdPYjhpdjMzTHQyeXNlRlZtRll3Q19QUGtrOFRxb2xIaW9rM0FXdGwxY3RDU3JyeV9QWGc3ZUpGc0Q3RndIaFNaaXdyQlQxTXpWcjl2UlVmcU1TdE9uWFlZSUVqMHhZcDNBZ3pzcl9qT0tybmtYSkdjNGk4dXRlalBZQkFuY0JBWTRSUWtLUTREWGF5cWJFeVp0aTNZbWp3NUJPR2o5cWpMWmpXdWpwQnpXei1USlNkZTMwSWI2QVo4VFQxM3B0WGtRWUJiZi1vN0wwbGY2eFVleDZzVEFvZTUwTXhoa1dvaXFqbkhBZ3h5ODNoNGpIbzFBUDZodWVQZXYxYklCdFJJeTlhWERIa01oQnZxQnJEM2RaU19ZaldIQm5FbmYyRFJCWXNGUVJSWm5XY1FVbHZkVlNrdmRhXzNmMzl5UlhsZ2VEZkM2eGo5eTR2TV93cG9wRUJpTTdzS0VURFhxTWlndEVIUU53c05HQlpTSWRWSGhGSkxodnI2M1RSNmpqcHBFNUxSRlpOSXY2WDducENmUU80Y1R1b2lSTEdJNkpGS3JkVF9qVHdrbzFrVk1aMDVoRWZqNksxRmd4RWlCa19KT3Fxd00ybU9WdzJlOWlXdU14RW9LNHFBWmRFYkpOelhZd1ZwQXYxbGNQY2lxWE5ab2hYMXFlVmtFSWlhd1ltLUFvYVlkZmFVYTdpeTFKTWlKSklVTk03c1JvOTJ3eWtfalEySDRucDNUeW9YWmllbkNiXzB5dU1Sem91cWdYRjNaYktLcjMycmdDYVlEYUNVaFVvcU53ekpCN0Y3dDhMVDA4ZXBub1JrRzBockc4Y0puY0tLS012STlTa3V1Z0pFTS10Q2NFbThMbkpKSjhSZnowZ0ZnRXU1b3o3eFI0N1Rxak9fUjdrTlE4S0RZUUZsTUM4eTQ?oc=5",
+      "image": "https://www.newszonebd.com/public/images/news/resize%20(17)(1)-1797353752.jpg"
     },
     {
       "category": "student",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-14T11:30:00.000Z",
       "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
       "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-      "source": "WIRED · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T11:00:00.000Z",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-      "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/master/pass/JensenFeature-1214-v7.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
-      "source": "MIT Technology Review",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T10:00:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
     }
   ]
 }
