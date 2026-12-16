@@ -1,116 +1,166 @@
 {
-  "fetchedAt": "2026-12-16T09:26:40.733Z",
-  "count": 80,
+  "fetchedAt": "2026-12-16T10:23:55.480Z",
+  "count": 79,
   "items": [
     {
+      "category": "student",
+      "title": "আমরা SSC-র কাজে কেউ নাক গলাব না",
+      "summary": "আমরা SSC-র কাজে কেউ নাক গলাব না TV9 Bangla",
+      "source": "TV9 Bangla",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:16:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVTBOS1JiLXhsNUtEV2FjWV9HN29WMy02WGV5V2hQV0YtMkdDam9Jb3ZjcTlIUTFhUnBwS0FsOVhya291YllfRXlPcDdoNDlickRaWmZQTVFTajBFUzBaUDk0M1JkMmxfZTg2VVRvRThHLW4yekhLUVRFcGRXTTdBXzVaYUxCNGhGdVZUUkg5TVFXM1V5M3doVmk5cXg0MWl0TnNDYTVRSFRwbGFKeWUtNVkzaWg2UGdjZVN0LVhQQVlDUEtSZW1Yd0ZBd0xvRlE0eVVfWXJPRDBIVWhlYU9Mdg?oc=5",
+      "image": "https://images.tv9bangla.com/wp-content/uploads/2026/12/subhendu-look.jpg"
+    },
+    {
+      "category": "student",
+      "title": "২০২৭ সালে বিশ্ববিদ্যালয়ে ভর্তি: আরও কঠোর বোনাস পয়েন্ট পদ্ধতি এবং আবেদনের পছন্দের সংখ্যা ১৫টিতে সীমাবদ্ধ থাকার সম্ভাবনা রয়েছে।",
+      "summary": "২০২৭ সালে বিশ্ববিদ্যালয়ে ভর্তি: আরও কঠোর বোনাস পয়েন্ট পদ্ধতি এবং আবেদনের পছন্দের সংখ্যা ১৫টিতে সীমাবদ্ধ থাকার সম্ভাবনা রয়েছে। Vietnam.vn",
+      "source": "Vietnam.vn",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:15:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTEzV1BNVDhlZThGWG1TTEtCdmgyU1MyclZMMWJjaTQwcnJlU19DX0E1QXQ5akx1XzRROHJGc0UtSjNjTzlTWmJ1M0haMXVMSzUtUGJFaUtvTXczX3A0OHF6bXhoSGxBc3V5WXpaNmpNTmIySEloOGZKMXAwWUNpd1N5TnFTX19VeDF4VFdkQnAtNnJ0dzdSRUJadzdGWUlCV2tudVpWazA4MkxtTk1n?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797404318709_1797402691.webp"
+    },
+    {
+      "category": "student",
+      "title": "‘SSC-র ক্ষমতার পরিপন্থী’, কী বললেন মুখ্যমন্ত্রী?",
+      "summary": "‘SSC-র ক্ষমতার পরিপন্থী’, কী বললেন মুখ্যমন্ত্রী? TV9 Bangla",
+      "source": "TV9 Bangla",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:13:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTnJIcHZzOVpnb3hMcFVkV1RMU2lTX0NDdi1VTVlYc3V0RHdlT0hzMEVWN2s4VTB6WUE3M19ERDU4em51QzY3ZEtFWEVQR211SXY0Ujh4c3cxUmFJSGNZQTVNcHJKMjVldXBVblRnNFU1VWpBTlpQNnp0bnEtUGo2M01qcDd4WVQwQnEzeGU0bm1DUDhUTWxqUmlMd0RHYlJBMkwxWWF0d2pZQVFvQUdyaTdCeGNaVldHbzZDakg2QmxkY0tWSmZKS1J3dU9sUms?oc=5",
+      "image": "https://images.tv9bangla.com/wp-content/uploads/2026/12/subhendu-choshma.jpg"
+    },
+    {
       "category": "ai",
-      "title": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
-      "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar riffs, as a starting point. Lyria 4 is rollin",
-      "source": "The Decoder",
+      "title": "UVA goes all in on AI, providing universal ChatGPT access",
+      "summary": "UVA goes all in on AI, providing universal ChatGPT access C-VILLE Weekly",
+      "source": "C-VILLE Weekly",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T09:08:30.000Z",
-      "url": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg"
+      "datetime": "2026-12-16T10:02:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVEloZWdib082Slg1b080WERtOWJPdU5xaEpqcmxJYTl4eFVDa1pvOTdxSlRvdVJyaXplSEh1YjlGbmJaNFZsSTctLXZoYjBLYS1wQjcwWllyODc1LTdoOTRuTWlSMWp5aEJsVk1aMU9PbUpJcS13V2VCcGU5Y2FpZkNpbw?oc=5",
+      "image": "https://c-ville.com/wp-content/uploads/2026/12/Artboard-1.png"
+    },
+    {
+      "category": "ai",
+      "title": "Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers?",
+      "summary": "Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers? Business Insider",
+      "source": "Business Insider",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWZ1NUlTVUswdm80WVlrd002M2RiRDB4M0RGN1pWc1lJMWZrbHJWU1pwNGxUYVJSVkZTeVZZSHJIR3FiaXRWLXV6ZnFVUGZfcG05ZWhBcDZWdi1VeWxlcnNYMFZlY1EtelE5Z1pLeU8tWVg4cTBrYWxxdnFna0g3emxiRDhUTGZOc01uWEpGRjJLTU5wSmZLeg?oc=5",
+      "image": "https://i.insider.com/6b205ab04fa8f1b815ac271e?width=1200&format=jpeg"
     },
     {
       "category": "student",
-      "title": "কৃষি গুচ্ছ ভর্তি পরীক্ষা: আসনপ্রতি লড়বে ১৯ শিক্ষার্থী",
-      "summary": "কৃষি গুচ্ছ ভর্তি পরীক্ষা: আসনপ্রতি লড়বে ১৯ শিক্ষার্থী দৈনিক শ্যামল সিলেট",
-      "source": "দৈনিক শ্যামল সিলেট",
+      "title": "CM Suvendu Adhikari | '৫ টা SSC অফিস তুলে দেওয়া হয়েছিল' #shorts #Zee24Ghanta #cmsuvenduadhikari #ssc",
+      "summary": "CM Suvendu Adhikari | '৫ টা SSC অফিস তুলে দেওয়া হয়েছিল' #shorts #Zee24Ghanta #cmsuvenduadhikari #ssc Facebook",
+      "source": "Facebook",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T09:02:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMdzZ2dVNPLWFFWFVKVHhuZHg5alA5Sll1M2F0SEQtRXlNazFSUkZaRWFRanUtWkttWHl3RlBjR25uYnA4enBORXktUnZ0YnhqVF9Z?oc=5",
-      "image": "https://www.shyamalsylhet.net/images/news/149/148442.jpg?m=732"
+      "datetime": "2026-12-16T09:52:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPclJLQjFRZXhPZXlUMGhZdmNobUEwWlVFSHVhaGEybjgzcS1zTHBfdVU5Rkt2TFQ1amZwY3R3ckV6VGNtY0V4cDlSYlpNaUo0MldEYzFOQVhrRG1GbWI3cWtBMk9CcmRiVzd2Q19GRkQ3VW1jS3NON09TbnlIN2hYU0dXYWltZjVsSU9UZk9iUU53aWZ3UTJjSkc0WHc1UGJZSjkwRzlKdkhBZEdHZEczR2hmckZvdnB5bjNaVlhLLXVMd3lmY2gzbDZxUTYzNTBENG5EMDZHNkJVQ3Z5bU10eDFFYkFYVDJybDlzMDNha3hSdFhDOG0zaTg5eVdHUDhsdUhhbjZOcXVXd0VWVVhvSWhqTGg4cUhBRXN4dWRwc2ZORUh3cWw2c1N0YzBLcndXTTAtQ21TcXY1OXdqOU9mUTJiaUgwMGpQVXdidGwyVFNGWDBPWHNZU2c4UVRGMWRXQUctM0owZGZ1Ql9XeHVGbU1GNXE3N3pCX2RtNi1lQ2pTZVhfNXJtLXl4cjBXeVFXbUpyYWFjZ3dRenNSTGNNMll3dWdGcEhvS3dZUWdJem1TaFlqeVJxb01TRHdraXd0TlhkbA?oc=5",
+      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/961409705_1103968656004563_4761268394328903461_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=rN0tI82KVCgQ7kNvwFVMXfT&_nc_oc=Adp92akgfyfPUKZdLM9byBF9hWep_R18vNZXKpYDq59MRl_leCIqiv3YIq40sIotqe4&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Nh5H_S_aeuEWRpYSO8_2yg&_nc_ss=70389&oh=00_AQUqXzt7y221Pq17N1jtEReX3h_TL5XD3FB3iV5_kgtRLA&oe=6B284898"
+    },
+    {
+      "category": "ai",
+      "title": "Why one founder thinks the tech industry’s libertarian streak is ‘dangerous to the social contract’",
+      "summary": "Why one founder thinks the tech industry’s libertarian streak is ‘dangerous to the social contract’ Fortune",
+      "source": "Fortune",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T09:49:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQnY3dTNweXZPMlB2NXQ2TnV0TkZUTjFqNzlQSTdEMUJieWVnSkhGSTYzekxIS3J0WUtZWUUxbndKVmNBb0FXdXoxS3JqdWFHTUlHQUFZZjJqU2ZnZENHNURmV29wNkZUbFhKMHZNRHBaZUlCbl9lTVdWYUVoNTJPVW0ycERLQTdsODV4a1d5YlcxZ0NoeEJ6VmVTZWxpSGVEczZWZVlQdUJSNmRzX2NQZWN5MA?oc=5",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241646-e1797357195410.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War",
+      "summary": "OpenAI, Anthropic and Meta Expose Russian AI Network Recruiting Foreigners for War UNITED24 Media",
+      "source": "UNITED24 Media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T09:48:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0dKT1ctUVF1WVJ0ZFNfQVpqRXRzRWlETXZwMHhlX1FUR2NiVEJWeHNCdERvLUIwZzNaQ1VHblRxM3NXREE4N2tvOXhhZDJCRXp4aWdDdFpSM3FVNnNic0ttSjNRNEtGMjBUbG5lWFZaUHpPcHRUdF9vMHNqcHBuQWRGX01mbnpCa0xNMnJoTnpVQU53cGlrYUxxalIwVm1kLWZJdEZ4OFlSVWF4LTZiRTljajNlOEVPRTRHZUg0RDhmeWNNSWFB?oc=5",
+      "image": "https://storage.united24media.com/og/1/38/aac80f06658681ef5098df795dcd4381.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "summary": "How Deutsche Telekom turns conversation into connection OpenAI",
+      "source": "OpenAI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T09:41:06.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill"
     },
     {
       "category": "student",
-      "title": "রমজানের সময়সূচি প্রকাশ, প্রথম রোজা ৯ ফেব্রুয়ারি",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: পবিত্র রমজান মাসের ১৪৪৮ হিজরি ও ২০২৭ খ্রিষ্টাব্দের সাহ্‌রি ও ইফতারের সময়সূচি প্রকাশ করেছে ইসলামিক ফাউন্ডেশন। প্রকাশিত সময়সূচি অনুযায়ী, চাঁদ দেখা সাপেক্ষে আগামী ৯ ফেব্রুয়ারি থেকে পবিত্র রমজান মাস শুরু হতে পারে। সে হিসাবে প্রথম রমজানে ঢাকায় সাহ্‌রির শেষ সময় ",
-      "source": "শিক্ষা সংবাদ",
+      "title": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক",
+      "summary": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক এইমাত্র",
+      "source": "এইমাত্র",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T08:46:56.000Z",
-      "url": "https://shikshasangbad.com/others/29357/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-14.webp"
+      "datetime": "2026-12-16T09:38:31.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY0JiX2haUVJzYVlzSUM1Ny1DZGpBYmZ0bmdfT3NNa0JMTUoxR0NWOER4TTdfc3BGVVBsQU5Ccm9TVFFjbmtFRzZmVm9CMUVWeWxpXy1vcWt1Mi1TcGxOenVR?oc=5",
+      "image": "https://api.eimattro.com/uploads/2ff93518-8629-421f-96c2-9e6d093f3564.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Buying Anthropic At $129? Its Research Bill Comes First",
+      "summary": "Buying Anthropic At $129? Its Research Bill Comes First Trefis",
+      "source": "Trefis",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T09:38:30.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZEpadUItbEFCUmtza0tSRzhKbW0wZk94VS03QmlGMXBDTHNiaXpOd3VHZ214SlVVMHgteUdlX2NncHNNR3hvck5aeWl0SmJzRHU3NnRLOXBaU0M3ZHBzejQ3OWx2R2xRVWM1amREQnBHdlVKQVRpdzF2UzF4dXR6bHFGNExkYm9GeDlUXzR1UmoxMVVDcE1iMFJSM2t3XzcxVjA2RUhJek5jUFVsZjhyRGVqNA?oc=5",
+      "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/12/11083312/a-close-up-of-a-screen-stockpack-unsplash-scaled.jpg"
     },
     {
       "category": "student",
-      "title": "বিধি অমান্য করে হরিরামপুর উপজেলা শিক্ষা কর্মকর্তার কার্যালয়ে অর্ধনমিত জাতীয় পতাকা উত্তোলন",
-      "summary": "বিধি অমান্য করে হরিরামপুর উপজেলা শিক্ষা কর্মকর্তার কার্যালয়ে অর্ধনমিত জাতীয় পতাকা উত্তোলন ঢাকা ডায়েরি",
-      "source": "ঢাকা ডায়েরি",
+      "title": "হামের উপসর্গ নিয়ে হাসপাতালে ভর্তি ৯২৭",
+      "summary": "হামের উপসর্গ নিয়ে হাসপাতালে ভর্তি ৯২৭ Daily Times Of Bangladesh",
+      "source": "Daily Times Of Bangladesh",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T08:44:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzlsVzVmWlJGUmtXQzQxWE5pWUZlTzk1XzdhVUN5cDhycU92endibkhUUmN5VnlVdFpNOFlNVlhpUk51dnU4MjRMejdMU3lER3dMeTU0MDItaWFjMHNZREoxdGowN3duYVZuU1FJNFpZa2hPZ0tPVTRGMTRleE5ubUJLVE1MREt6dGVPbDhtZno2dEVTZ3UxbndNdXROQklseHQ2SlJBTGxfUWNaQ1JldnZlOFFSbVhYSzFkLUUtWHI?oc=5",
-      "image": "https://thedhakadiary.com/storage/combined/ALvbNZojU9viybrLThnvzH8E5zZsSwhrjaFJGpAG.jpg"
+      "datetime": "2026-12-16T09:21:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOLUdHZGtFRjFZUUI3NDVDekhFZTJ2Nkd1dWpLSHhzMS12aFd1QnB4YzBSYW94SzkxcHNiemdBZy02M2QxazFKVlB6ZEJQdGJVcjVweDZOZ0RwRGpGaURYUmZjb205MDhuVDhyWGs1dVBSaWJEMGppVDZpY3VwcXRFWUtoOWFPZWZuRjJ0YVR2aGxwSWp4LVJFMUpReERsWF9uMkpDNHdrUFRrR2xOYTlTeVlWcFBhR19WZ2YxYWQyWEtlSFVubEs1NzlSc25QN3R2NHEycVZGTEZMR0xPZ0JGQVJsSW5fNk1wdXJUbUxKRXJmZG1LZm1nbEZ6OHpncnFmVHptd213VHJxV2Q5Mko1eGptVklXdjJSQktSUEIxbWJiTVEtN0gxbGlwZGtJWGlUaDY1bC1vQzEzMGZXM3B4Tg?oc=5",
+      "image": "https://bangla.tob.news/wp-content/uploads/2026/12/measles-outbreak-dncc-hospital-1024x576.jpg"
     },
     {
       "category": "student",
-      "title": "বিজয় দিবসে শিক্ষার্থীদের ক্রীড়া সামগ্রী ও জাতীয় পতাকা দিল সেনাবাহিনী",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: মহান বিজয় দিবস উপলক্ষে ব্যতিক্রমী উদ্যোগ নিয়েছে বাংলাদেশ সেনাবাহিনীর খাগড়াছড়ি জোন। শিক্ষার্থীদের মধ্যে দেশপ্রেমের চেতনা জাগ্রত করা এবং পড়াশোনার পাশাপাশি খেলাধুলা ও সহশিক্ষা কার্যক্রমে উৎসাহিত করতে বিভিন্ন শিক্ষাপ্রতিষ্ঠানের শিক্ষার্থীদের মধ্যে ক্রীড়া সামগ্রী,",
-      "source": "শিক্ষা সংবাদ",
+      "title": "শিক্ষা ও প্রশিক্ষণ উপমন্ত্রী ২০২৭ সালের বিশ্ববিদ্যালয় ভর্তিতে আইইএলটিএস বোনাস পয়েন্ট নিয়ে কথা বলেছেন।",
+      "summary": "শিক্ষা ও প্রশিক্ষণ উপমন্ত্রী ২০২৭ সালের বিশ্ববিদ্যালয় ভর্তিতে আইইএলটিএস বোনাস পয়েন্ট নিয়ে কথা বলেছেন। Vietnam.vn",
+      "source": "Vietnam.vn",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T08:39:25.000Z",
-      "url": "https://shikshasangbad.com/primary/29355/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-13.webp"
+      "datetime": "2026-12-16T09:18:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMVhTVlgwZUpSMXd3OHplYmYxVnlKMzQxXzU0QWZUaXhLWWpZNmtRSElfclJ6Mk9GUnBmbFRDVE1NWEpXeHdEQzAzekNSaGdSR1ZWbGIzLWR6blNqVFFoa01OYTRyM2R3dTQyTHpRd1lFblNyTVRpbHl0NFRlVWVJbHhGWGZKMVd1NlVVR1hJa3lEUEVaRDlSYjJzZGVqdw?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797391953282_thu-truong-le-quan-cropped-1797389795534.jpeg"
     },
     {
-      "category": "student",
-      "title": "পে স্কেলের আওতাভুক্ত সবার ন্যায্য অধিকার নিশ্চিতের আহ্বান",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: মহান বিজয় দিবস উপলক্ষে পে স্কেলের আওতাভুক্ত সব শ্রেণি-পেশার মানুষের ন্যায্য অধিকার ও প্রাপ্যতা নিশ্চিত করতে সরকারের প্রতি আহ্বান জানিয়েছে বাংলাদেশ সরকারি কর্মকর্তা-কর্মচারী কল্যাণ সমিতি। একই সঙ্গে দীর্ঘ ১১ বছরের ন্যায্য অধিকার প্রতিষ্ঠায় সরকারের প্রতি ধন্যবাদ",
-      "source": "শিক্ষা সংবাদ",
+      "category": "ai",
+      "title": "OpenAI Skydive Explained: macOS 26 and a 10x Claim",
+      "summary": "OpenAI Skydive Explained: macOS 26 and a 10x Claim shattered.io",
+      "source": "shattered.io",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T08:34:47.000Z",
-      "url": "https://shikshasangbad.com/employment/29353/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-12.webp"
+      "datetime": "2026-12-16T09:16:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2ZaWVdlbVdHRm1PTEFMWGZ1aFYxN3RNbmEwSmZ2T0Vqa2syZGl0YzdqV1k4cWMxeWpPYXE0d0lPV3FuMmpoTktrckkxbkozTE5XUnFUM2Q1Q3B1UEpNektkcGY3em1XaGFzVHl3TmNRNW1kTFdHZFFoSHBxRE5CNlU4ZlJxZkFTRW85V0xDZ3hrX25pc053dDU1YlBSclE?oc=5",
+      "image": "https://shattered.io/wp-content/uploads/2026/12/openai-skydive-explained-macos-26-control-space-10x-claim-zero-prices-dec-16-img13.webp"
     },
     {
-      "category": "student",
-      "title": "ডিআইএ-এর ডিডি সাজ্জাদুর রহমানকে যুগ্মপরিচালক পদে পদায়ন",
-      "summary": "ডিআইএ-এর ডিডি সাজ্জাদুর রহমানকে যুগ্মপরিচালক পদে পদায়ন শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
+      "category": "ai",
+      "title": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems",
+      "summary": "Artificial Intelligence and Cybersecurity: From Protecting Data to Protecting Autonomous Systems Telefónica",
+      "source": "Telefónica",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T08:24:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YRi1kOGpoTlVPcFRfbjVRQ3oyRkdSYy1CZEVRNXM1Slo3Y2o4M056TXE4SVRIZzZ1MGRkeWVQRFpzajl1T29RX3FQczBKN3VvMjRiV2JB?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-11-1.webp"
+      "datetime": "2026-12-16T08:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMGxkMXJXajRiSVNpNF9fXzlTSlpjZWh4V28tU3Y5bGdGQVZ2TjlBaFh5VS1qWk9WUXdQanY5NnkxdWpFUmJQaDhaSlcyWDItYW5OWnp0SU51Wmg2dEFVRFAzWFdNOXlweVptcFRtaWR3WDQ2TDh1SEN5MGtUTU90Rk5lUkNoUGd0QnNQY19aU2xBN0FFMzVRMHBGOUE3akcxWERxeTFWUUVubHotMzNTaUxvbkZicDJ0VWoxLXFQNG5fUDRjRGFieWU0NE1Td2xOVkl1Vg?oc=5",
+      "image": "https://www.telefonica.com/en/wp-content/uploads/sites/5/2026/11/Candado-en-la-pantalla-de-un-portatil-Padlock-picture-on-laptop-screen--e1795432248909.jpeg"
     },
     {
-      "category": "student",
-      "title": "রাজশাহী শিক্ষা বোর্ডে নানা আয়োজনে বিজয় দিবস উদযাপন",
-      "summary": "রাজশাহী শিক্ষা বোর্ডে নানা আয়োজনে বিজয় দিবস উদযাপন agrajatrapratidin.com",
-      "source": "agrajatrapratidin.com",
+      "category": "ai",
+      "title": "‘Nobody wants to be that person’: OpenAI wants you to talk to your computer, while startups bet millions on silence",
+      "summary": "‘Nobody wants to be that person’: OpenAI wants you to talk to your computer, while startups bet millions on silence Fortune",
+      "source": "Fortune",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T08:21:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CMXdJQUYtUVpweFdDOTl0Y1pYV0dqaS1ENl9TVUNMQXFUdG9zM25YZVRtUjBhR1llaTNKQWVHSGNrVTNWYTItRVd2V25hYVozNF9YeG1YbEVqdTVEYVVMWnZ3?oc=5",
-      "image": "https://www.agrajatrapratidin.com/media/imgAll/2026December/WhatsApp-Image-2026-12-16-at-21523-PM-2612160821.jpeg"
-    },
-    {
-      "category": "student",
-      "title": "ডিআইএ-এর ডিডি সাজ্জাদুর রহমানকে যুগ্মপরিচালক পদে পদায়ন",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: পরিদর্শন ও নিরীক্ষা অধিদপ্তরের (ডিআইএ) উপপরিচালক (ডিডি) মো. সাজ্জাদুর রহমানকে একই অধিদপ্তরের যুগ্মপরিচালক পদে পদায়ন করা হয়েছে। তিনি অধ্যাপক (গণিত) হিসেবে বিসিএস (সাধারণ শিক্ষা) ক্যাডারে কর্মরত রয়েছেন। মঙ্গলবার (১৫ ডিসেম্বর) শিক্ষা মন্ত্রণালয়ের মাধ্যমিক ও উ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T08:20:43.000Z",
-      "url": "https://shikshasangbad.com/secondary/29350/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-11-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষা ও চিকিৎসায় বরাদ্দ বাড়ানোর পরিকল্পনা রয়েছে আসছে বাজেটে",
-      "summary": "শিক্ষা ও চিকিৎসায় বরাদ্দ বাড়ানোর পরিকল্পনা রয়েছে আসছে বাজেটে বাংলার আলো নিউজ",
-      "source": "বাংলার আলো নিউজ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T08:00:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uRlg0UzZvaVdOM3FSb1NmbnlERVlMUnVVczJTVDlQYmNQbDl6dEZWREhlb25VanVQMkZ5SlJBQzZnZWIzcTZRNlhrZ0FwTDA4cHEtMg?oc=5",
-      "image": "https://file.dailynayadiganta.com/assets/img/202612/1797346772_553c3045ef327bc5f09b.webp"
-    },
-    {
-      "category": "student",
-      "title": "ঢাবিতে খেলোয়াড় কোটায় ভর্তি আবেদন শুরু, লাগবে যেসব যোগ্যতা",
-      "summary": "ঢাবিতে খেলোয়াড় কোটায় ভর্তি আবেদন শুরু, লাগবে যেসব যোগ্যতা Janobani",
-      "source": "Janobani",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T07:47:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tTEFQRDRHYTUwNVdhNTF6dWxvT1A2NU1SMzUtVWZla05GQzA5NzZubVhYdThFOFRGeGlzX0U0QlFrQVg0TUZ5dk82dUg?oc=5",
-      "image": "https://api.janobani.com/uploads/og/38ubzpfs2lh.png"
+      "datetime": "2026-12-16T08:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbTlLcUNCdnZFQU55TGZYV0pYVjA3bVhxcGJrbkJtdnBfZm45bjdQcXZtTFp4MXktVDk0ZkJjeC05MHJOZ18wM0FIZ3d5eklMR3pTdU1HQTh0T2gxNHZTdHhlM2FKNFRMNVZUbHpuc0Z4eHo1N0hxRkRiYlJQNm4yVmpJcF9QMk0?oc=5",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/SubtleFoundingTeam.jpg?resize=1200,600"
     },
     {
       "category": "student",
@@ -121,16 +171,6 @@
       "datetime": "2026-12-16T07:11:03.000Z",
       "url": "https://www.prothomalo.com/bangladesh/district/02epckblif",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-11-21/lepnfseg/%E0%A7%A8.avif"
-    },
-    {
-      "category": "student",
-      "title": "বিজয় দিবসে শিক্ষা কর্মকর্তার কার্যালয়ে অর্ধনমিত জাতীয় পতাকা",
-      "summary": "বিজয় দিবসে শিক্ষা কর্মকর্তার কার্যালয়ে অর্ধনমিত জাতীয় পতাকা ঢাকা ডায়েরি",
-      "source": "ঢাকা ডায়েরি",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T07:06:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeC1vMml6ME9rNDZkY3hGd01IQzRfX3hrSzkxRUxVUWNpZHJJT3pZSGRpM1NqeWZOQ1VCWVJBNC1yV3U1MlowcTlwdnU1bng4ckIteElNMV9sNE5vcTdnLUlrWkp3SmUybWl4UHNMdjI3NVJ5dDNPU0FIZ2xUV21Xdy13NW5VUUt2ckRmSWRtWnZjQ0FtRGhuLWV3?oc=5",
-      "image": "https://thedhakadiary.com/storage/combined/BW7rGz4nEsIXFVTML8PRJdrMXBPdA7JvM3Az7KzM.jpg"
     },
     {
       "category": "student",
@@ -151,96 +191,6 @@
       "datetime": "2026-12-16T07:00:00.000Z",
       "url": "https://www.kishoralo.com/other/88n9uvevpb",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-10/fha3g8ii/Cover-lekha.jpg"
-    },
-    {
-      "category": "student",
-      "title": "স্কুলে প্রথম শ্রেণিতে ভর্তিতে লটারি আজ, ফল জানবেন যেভাবে",
-      "summary": "স্কুলে প্রথম শ্রেণিতে ভর্তিতে লটারি আজ, ফল জানবেন যেভাবে Apan Desh",
-      "source": "Apan Desh",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T06:59:58.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BcnVPbEhNakp4N2Fhd18tRllWakd6anJlY2ZhcW0zUTE3Z0gwaGxfS1lfLWxYWHlNUGJBMEtxem8yY0REYzA2c2Q2eGlIMUY1V3h4VjY0LVRfQk8xTFB3?oc=5",
-      "image": "https://www.dailyapandesh.com/media/imgAll/2026November/MPO-2612150318.jpg"
-    },
-    {
-      "category": "student",
-      "title": "প্রযুক্তি-গবেষণায় দক্ষ হতে শিশু-কিশোরদের প্রতি প্রধানমন্ত্রীর আহ্বান",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: শুধু পাঠ্যবইয়ের মধ্যে জ্ঞান সীমাবদ্ধ না রেখে আধুনিক প্রযুক্তি, গবেষণা ও উদ্ভাবনের জগতে নিজেদের মেধা ও সৃজনশীলতার পরিচয় দিতে শিশু-কিশোরদের প্রতি আহ্বান জানিয়েছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, জ্ঞান-বিজ্ঞানে দক্ষ হওয়ার পাশাপাশি প্রযুক্তিতে পারদর্শী",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T06:41:30.000Z",
-      "url": "https://shikshasangbad.com/others/29348/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-10-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "পাঠ্যবইয়ে আলেম মুক্তিযোদ্ধাদের অবদান অন্তর্ভুক্তির দাবি",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মহান মুক্তিযুদ্ধে আলেম সমাজের অবদান ও বীরত্বপূর্ণ ভূমিকা প্রাথমিক ও মাধ্যমিক পর্যায়ের পাঠ্যপুস্তকে যথাযথভাবে অন্তর্ভুক্ত করার দাবি জানিয়েছে ছাত্র জমিয়ত বাংলাদেশ। সংগঠনটির কেন্দ্রীয় সাধারণ সম্পাদক সাআদ বিন জাকির বলেছেন, স্বাধীনতার ৫৫ বছর পরও মুক্তিযুদ্ধের ই",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T06:35:25.000Z",
-      "url": "https://shikshasangbad.com/madrasa/29346/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-9-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "শুধু ভালো শিক্ষার্থী নয়, ভালো মানুষও হতে হবে: প্রধানমন্ত্রী",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: শুধু ভালো শিক্ষার্থী হলেই চলবে না, ভালো মানুষও হতে হবে বলে মন্তব্য করেছেন প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, দেশপ্রেম মানে শুধু বড় বড় কথা বলা কিংবা স্লোগান দেওয়া নয়। মা-বাবা ও শিক্ষকদের সম্মান করা, সত্য ও ন্যায়ের পথে চলা এবং মানুষের প্রতি সহানুভূতিশীল",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T06:09:19.000Z",
-      "url": "https://shikshasangbad.com/others/29344/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-8-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "কলেজ ক্রীড়ার নিয়ম বদলাতে মার্কিন প্রতিনিধি পরিষদে বিল পাস",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: যুক্তরাষ্ট্রের কলেজ ক্রীড়ার নিয়মে বড় পরিবর্তন আনতে ‘প্রোটেক্ট কলেজ স্পোর্টস অ্যাক্ট’-এর সংশোধিত সংস্করণ পাস করেছে দেশটির প্রতিনিধি পরিষদ। মঙ্গলবার (১৫ ডিসেম্বর) রাতে ২১৮-২০৫ ভোটে বিলটি পাস হয়। তবে আইনে পরিণত হতে হলে সংশোধিত সংস্করণটি এখন সিনেটে অনুমোদন পেতে হ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T06:02:31.000Z",
-      "url": "https://shikshasangbad.com/higher-education-abroad/29342/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-7-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "দেশের সবচেয়ে বড় শক্তি হবে তরুণদের মেধা ও দেশপ্রেম",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: আগামী দিনের বাংলাদেশের সবচেয়ে বড় শক্তি হবে তরুণ প্রজন্মের মেধা, জ্ঞান, দক্ষতা ও দেশপ্রেম। দেশের স্বাধীনতা ও সার্বভৌমত্ব রক্ষায় সামরিক সক্ষমতার পাশাপাশি জ্ঞানসমৃদ্ধ, দক্ষ, বিজ্ঞানমনস্ক ও দেশপ্রেমিক নাগরিক গড়ে তোলার ওপর গুরুত্ব দিয়েছেন প্রধানমন্ত্রী তারেক রহ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T05:52:46.000Z",
-      "url": "https://shikshasangbad.com/others/29340/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-6-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "আট জেলায় ১৩৩ প্লাটুন বিজিবি মোতায়েন",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণ, জননিরাপত্তা নিশ্চিতকরণ এবং যেকোনো অনাকাঙ্ক্ষিত পরিস্থিতি মোকাবিলায় দেশের আট জেলায় ১৩৩ প্লাটুন বর্ডার গার্ড বাংলাদেশ (বিজিবি) মোতায়েন করা হয়েছে। এর মধ্যে গোপালগঞ্জে সবচেয়ে বেশি ৮১ প্লাটুন বিজিবি সদস্য দায়িত্ব পালন করছেন। এ ছাড়া ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T05:36:39.000Z",
-      "url": "https://shikshasangbad.com/others/29339/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/11/bgb-2.webp"
-    },
-    {
-      "category": "student",
-      "title": "একই বিজয় দিবস, উদ্‌যাপনে ভিন্ন রং",
-      "summary": "শৈশবের সেই কাগজের পতাকা হয়তো আজ আর আগের মতো ঘরের ছাদে ঝুলে থাকে না। স্কুলের মাঠের প্রতিযোগিতা কিংবা পুরস্কার পাওয়ার উত্তেজনাও হয়তো এখন স্মৃতির পাতায়। সময়ের সঙ্গে বদলেছে জীবনের পরিসর, বদলেছে আনন্দ প্রকাশের ধরন। তবু ১৬ ডিসেম্বর এলেই মনের ভেতর জেগে ওঠে সেই চেনা অনুভূতি।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T05:30:00.000Z",
-      "url": "https://www.bondhushava.com/feature/wuoic7hyed",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2023-12/1adefc48-82ee-4ef8-a0bc-0bc14d19dcf7/8244fef1-a4ad-480b-b793-f25012064493.jpg"
-    },
-    {
-      "category": "student",
-      "title": "দায়িত্বশীল শিক্ষকের সচেতন ভূমিকা শিশু মনস্তত্ত্ব গঠনে সবচেয়ে বেশি দরকার",
-      "summary": "দায়িত্বশীল শিক্ষকের সচেতন ভূমিকা শিশু মনস্তত্ত্ব গঠনে সবচেয়ে বেশি দরকার",
-      "source": "প্রথম আলো",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T05:30:00.000Z",
-      "url": "https://trust.prothomalo.com/activities/drug-abuse/4nkm5kiz1a",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/7scrwzhb/4.jpg"
     },
     {
       "category": "ai",
@@ -344,16 +294,6 @@
     },
     {
       "category": "ai",
-      "title": "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
-      "summary": "Anthropic has twice refused to give the UK Parliament an unredacted copy of METR's safety report. The company declined even to let lawmakers review it in confidence, offering a meeting instead. METR says the redacted passages cover its most important findings about how much progr",
-      "source": "The Decoder",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T19:56:35.000Z",
-      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
-    },
-    {
-      "category": "ai",
       "title": "AI agents are running into a busywork problem",
       "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
       "source": "TechCrunch · AI",
@@ -374,26 +314,6 @@
     },
     {
       "category": "ai",
-      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 3",
-      "source": "The Decoder",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T19:27:47.000Z",
-      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png"
-    },
-    {
-      "category": "ai",
-      "title": "Google opens background Computer Use to free Gemini Mac users",
-      "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows mini-chat you can open with Alt+G, all a",
-      "source": "The Decoder",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T19:20:13.000Z",
-      "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"
-    },
-    {
-      "category": "ai",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
       "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
       "source": "The Verge · AI",
@@ -401,16 +321,6 @@
       "datetime": "2026-12-15T19:00:00.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Deepseek's newest model beat rivals on hacking performance and price",
-      "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the ranking. It didn't refuse a single request on s",
-      "source": "The Decoder",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T18:47:30.000Z",
-      "url": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png"
     },
     {
       "category": "ai",
@@ -451,16 +361,6 @@
       "datetime": "2026-12-15T18:09:13.000Z",
       "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-secon",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T17:31:38.000Z",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png"
     },
     {
       "category": "ai",
@@ -534,16 +434,6 @@
     },
     {
       "category": "ai",
-      "title": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "summary": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T13:13:57.000Z",
-      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png"
-    },
-    {
-      "category": "ai",
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
       "source": "TechCrunch · AI",
@@ -564,26 +454,6 @@
     },
     {
       "category": "ai",
-      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-      "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T12:11:59.000Z",
-      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png"
-    },
-    {
-      "category": "ai",
-      "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-      "summary": "Nvidia has halted shipments of several AI chips to China even though the chips comply with US export rules. The article Nvidia halts shipments of four US-compliant AI chips to China appeared first on The Decoder .",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T12:10:55.000Z",
-      "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/nvidia_logo_glitch.png"
-    },
-    {
-      "category": "ai",
       "title": "In 2026, AI entertainment was still too sloppy for its own good",
       "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is cap",
       "source": "The Verge · AI",
@@ -601,16 +471,6 @@
       "datetime": "2026-12-15T12:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2263017594.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
-      "summary": "AI startups like Squint can turn footage of experienced factory workers into interactive training guides in minutes, solving a problem manufacturers struggled with for years. At ventilation equipment maker Nailor Industries, AI-guided changes to the production process alone raise",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T11:55:06.000Z",
-      "url": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_training_at_factory-scaled.jpg"
     },
     {
       "category": "ai",
@@ -801,6 +661,136 @@
       "datetime": "2026-12-14T12:00:00.000Z",
       "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
       "image": "https://media.wired.com/photos/6af635e6b8aa964918e79895/master/pass/111226-magatard-forbidden-studios-memes.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "source": "WIRED · AI",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T11:30:00.000Z",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
+      "source": "WIRED · AI",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T11:00:00.000Z",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/master/pass/JensenFeature-1214-v7.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of th",
+      "source": "MIT Technology Review",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T10:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-14",
+      "datetime": "2026-12-13T21:51:05.000Z",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "source": "WIRED · AI",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T11:30:00.000Z",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "image": "https://media.wired.com/photos/6b1fc85bef0f3fc0902b80ec/191:100/w_1280,c_limit/nano-banana____live-text-editing__silver-soda-can-text-3840x2160.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "source": "WIRED · AI",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T13:00:00.000Z",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "source": "WIRED · AI",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T10:30:00.000Z",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "This open-source Facebook alternative signed up 98K users in just 3 days – here’s why",
+      "summary": "But can Americans ever really kick their Meta addiction?",
+      "source": "ZDNet · AI",
+      "date": "2026-12-12",
+      "datetime": "2026-12-11T22:35:08.000Z",
+      "url": "https://www.zdnet.com/business/open-source-facebook-alternative-98k-users-3-days/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2278853705.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "YouTube audiobooks are here, and many are free – how to listen today",
+      "summary": "The audiobook market is booming, and everyone wants in, including YouTube.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-12",
+      "datetime": "2026-12-11T21:59:23.000Z",
+      "url": "https://www.zdnet.com/home-and-office/youtube-audiobooks-book-hub-free/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1_c35ee6.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Rocket Money agrees to $27.5m settlement over its own deceptive subscription tactics",
+      "summary": "A federal judge must approve the settlement before customer refunds can be issued.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-12",
+      "datetime": "2026-12-11T19:07:26.000Z",
+      "url": "https://www.zdnet.com/tech/rocket-money-ftc-settlement-deceptive-tactics-subscriptions/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/65e12395-fb07-415b-915f-798ea57e3665.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxur",
+      "source": "MIT Technology Review",
+      "date": "2026-12-12",
+      "datetime": "2026-12-11T18:23:07.000Z",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/iStock-1026914886.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
+      "title": "iPhone Duo just survived 1 million folds – and it’s back in stock with 400K apps",
+      "summary": "Your chances of getting an iPhone Duo before Christmas don’t look as bleak anymore.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-12",
+      "datetime": "2026-12-11T18:06:41.000Z",
+      "url": "https://www.zdnet.com/tech/iphone-duo-inventory-folds-app-optimization/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_110517.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
+      "summary": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T16:27:12.000Z",
+      "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/0db8769d-f77b-40a2-b1a4-a5ec1b33a583.jpg"
     }
   ]
 }
