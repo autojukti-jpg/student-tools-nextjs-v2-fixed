@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-16T19:05:57.625Z",
+  "fetchedAt": "2026-12-16T19:45:45.354Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027",
+      "summary": "NMSU launches BS in artificial intelligence, AI faculty cohort begins, MS to come in 2027 New Mexico State University",
+      "source": "New Mexico State University",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T19:19:47.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUXdoSDZaTDhVLWRacmJldEFQUjdKU25MV2NVTC10N3Fjbi16aDRPaHhJbW95cXlLOHN3RHk5cXVxdnNsUWM3WEJXcHJpOUJZVGlOZ2t1eFRBbXl6a3lwdXJHcUU2OU9FNkRqSTJnLXlQZ2hLRklNcm8zYnJkTGRCeDBpQXA2NUcyUUtRYUo4dzE1bFNQblhYVmt0dVpvallKNXhUbjFkOEpDRUlHUERtOFdXaHVYc21peG9vaXFTVHIxMGJyQUpiV2pQS2pwc1NlMy1GR2FrQXRoSW5OangybS10clc4Y2tfbmtxWjFCeEk?oc=5",
+      "image": "https://preview.thenewsmarket.com/Previews/NMSU/StillAssets/960x540/741635.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T19:13:34.000Z",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+    },
     {
       "category": "ai",
       "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
@@ -14,13 +34,13 @@
     },
     {
       "category": "ai",
-      "title": "ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns",
-      "summary": "ChatGPT’s new Skydive computer-control agent raises cost and privacy concerns Computerworld",
-      "source": "Computerworld",
+      "title": "A massive trade just happened in Anthropic. Watch Options Action live",
+      "summary": "A massive trade just happened in Anthropic. Watch Options Action live CNBC",
+      "source": "CNBC",
       "date": "2026-12-17",
-      "datetime": "2026-12-16T18:57:42.000Z",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVnYzRjJwamVTSDhDNnlsR0J0T2cwVC1ST2t2b3NnZldtMVVxaUxxSUlJbzNjb0otZjRwNm9qZXd5bjJYRzh1MzRZYzN5NU04a20xVFI2X290Y05VM004TkxxV0NaM3hTTzJiUU5RUVdRU181TlRkN1BTbHM1akhTMFFuVkJTbWNSZS1wZWd4Vi1ISnRSSlh5OUpHaGRleUpYaFBaSVdENl9SblRqMWdCc0JBZ1BtNUwtWi1xLVBFVGg0c1FYOVE?oc=5",
-      "image": "https://www.computerworld.com/wp-content/uploads/2026/12/4261810-0-28415900-1797447438-OpenAI-Skydive-ChatGPT.webp?w=1024"
+      "datetime": "2026-12-16T19:00:05.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWxkUjBWbkRFZkl6RFRTU0dYVE52TkU3M1AtaEwtc0dFODhJeTYwb1hDdG1EdHhMS0NWQnJlcHdUWnZKZnFMOVFnRW9TRmozNzJRS3RmTC1HU3RnOFdnWTJrbmRLV3A1VzRwYWlrbmFQRHR4TTREZm02YXo2NjI1VEZSanV4ZnNsem10X0s0VTl6Nl8zNzN6Q1dRd3V3aEdpMmVWNDJESHfSAa4BQVVfeXFMTktwV0V3RUh2YXlTU09uSUlSRkNXeHMxUlJPdVd1WXNsNFVLTDJFakVYaEZjblR6MkE0YjVQS2RFYlpEbkxGWElOX3NQZDQwWmJ3dTlLMzNwZmZOZGs1X3Q1ak5vY0ExRnA5al9aUS1kU2RzeEF2aGhMcnJPNHA5NDFwTWszX2xoOW9RRlk5SXN5YTZsMmdqc19BbjM0YTFwbHVEZnFsNEk0dFBSN2hR?oc=5",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560931-17960640772026-11-30t174026z_2087520605_rc29loadm4kt_rtrmadp_0_usa-anthropic-cryptography.jpeg?v=1796064101&w=1920&h=1080"
     },
     {
       "category": "ai",
@@ -143,16 +163,6 @@
       "image": "https://images.tv9bangla.com/wp-content/uploads/2026/11/Supreme-Court-seeks-response-from-Centre-on-protests-at-Ramlila-Maidan.jpg"
     },
     {
-      "category": "ai",
-      "title": "What Happens To Anthropic In 2027: TheTechTalk Podcast Episode 4 (NASDAQ:ANT)",
-      "summary": "What Happens To Anthropic In 2027: TheTechTalk Podcast Episode 4 (NASDAQ:ANT) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T17:57:29.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWJXRFA5bGZkLUIzVlk4MmtmdW5Cb1BxdklZM29maUhFUjNoLVRZYnIzZmE3STExeVhHN1ZXZzM4ZmNGYzNrS1kzMXByNl8tY1BVLW8zemRCamNqRXdRZFFPaHNCWU8yUTJ3cGE4ZFZuYzlxUFVST1lUcmtOWjd1WXRDRTJpcFVkMFJjVTRaSmxUdG5GZEc0MEdOdWdKSk9mRGthWlVWYw?oc=5",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2305894185/image_2305894185.jpg?io=getty-c-og"
-    },
-    {
       "category": "student",
       "title": "আই কুওক কমিউনের সুবিধাবঞ্চিত শিশুদের বৃত্তি প্রদান করা হয়েছিল।",
       "summary": "আই কুওক কমিউনের সুবিধাবঞ্চিত শিশুদের বৃত্তি প্রদান করা হয়েছিল। Vietnam.vn",
@@ -181,6 +191,16 @@
       "datetime": "2026-12-16T17:39:53.000Z",
       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters (update)",
+      "summary": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters (update) Seeking Alpha",
+      "source": "Seeking Alpha",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:36:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1pjNFM2ZGtQY3A1ak5VZGpZSWt0Z0t5UWhtTkZjLVZmWFVCRGpuSzFqdk1EMDBOSEZtUlQzLXBMcExEeUZONU0tdHJwTWtTNWYxZXdCazRzdGVsNV8zdXVFeEhvMFFxVzVXWWNfdm92aldIZUdJNURDb0Y2N0pIMnBKYXM0emZQcVdiaFViOER1YmNoZDN2YXZqVzVSQVNKaXgwOWNSYnJtZmpIT055b1BZcw?oc=5",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2270277028/image_2270277028.jpg?io=getty-c-og"
     },
     {
       "category": "student",
@@ -341,16 +361,6 @@
       "datetime": "2026-12-16T15:45:27.000Z",
       "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=14.571%2C0%2C83.658%2C100&w=1200"
-    },
-    {
-      "category": "student",
-      "title": "ব্রুনাই সরকারি বৃত্তি: মাসিক ৬৫০ ব্রুনাই ডলার ভাতা | চ্যানেল আই অনলাইন",
-      "summary": "ব্রুনাই সরকারি বৃত্তি: মাসিক ৬৫০ ব্রুনাই ডলার ভাতা | চ্যানেল আই অনলাইন Channel i Online",
-      "source": "Channel i Online",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T15:41:59.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaFhVTTdZcTNDNnFGdXdxX2pXcGhwMkI1azZzdWJ1Rjh3NDJfNm40X3J2OEV4Q0ZJS1YtRFkwOVlqSzJIc0NacDAzRmxfa1d3clB6T0ZVcDBFSFlzQ1pFNDBIa0dmd1RrcWM0eTlaUXZaaFQ0VUNqaGJ3OHFBMTYyOTRUemFQaHhYVF80?oc=5",
-      "image": "https://media.channelionline.com/2026/12/brunei-government-scholarship-ubd.jpg?w=1200"
     },
     {
       "category": "ai",
@@ -525,7 +535,7 @@
     {
       "category": "ai",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "summary": "Muse app will be available only on iOS in India at launch",
+      "summary": "The Muse app will be available only on iOS in India at launch.",
       "source": "TechCrunch · AI",
       "date": "2026-12-16",
       "datetime": "2026-12-16T03:42:00.000Z",
@@ -791,16 +801,6 @@
       "datetime": "2026-12-15T00:46:47.000Z",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
-      "summary": "Apple’s controversial always-listening AI features won’t make it out this year after all.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T21:43:22.000Z",
-      "url": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/7453F6F3-EA53-49E7-B4EB-6129ABB83684_1_201_a.jpeg"
     }
   ]
 }
