@@ -1,7 +1,57 @@
 {
-  "fetchedAt": "2026-12-16T16:59:55.148Z",
+  "fetchedAt": "2026-12-16T17:37:15.708Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "OpenAI demonstrates AI technique that adapts exploits during execution",
+      "summary": "OpenAI demonstrates AI technique that adapts exploits during execution CSO Online",
+      "source": "CSO Online",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:33:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVJabUpZVGo1MWZXWHpMMjAwVTdDNkJTZVd1eDlLcWoyZkR3dm1mWFFYWTBGeGdZX3RadkRGWXcwRW0wV05hRnpNWHpqeFZKLXhHNlhiQTBsN3djUUdtNnk5djduajBjRVpNaVlpSC1jdWFDLU5oejFsUldXbnFocXpQY3E4RjNFWWZ1OFIzWWhqQmJoNFVTZW5JQkhMbmlWZkdrdWNVc1NPejVFQndxSDM1LVVycVBi?oc=5",
+      "image": "https://www.csoonline.com/wp-content/uploads/2026/11/4249653-0-79977100-1794919706-OpenAI-shutterstock_editorial_2797310785.jpg?quality=50&strip=all&w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "AI isn't killing US jobs yet, Anthropic says",
+      "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring ",
+      "source": "The Decoder",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:18:58.000Z",
+      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers.png"
+    },
+    {
+      "category": "student",
+      "title": "যে বাংলাদেশের স্বপ্নে যুদ্ধ করেছিলেন, এখনো সেই স্বপ্নের খোঁজে",
+      "summary": "এখনো কাঁধে মুক্তিযুদ্ধের স্মৃতি নিয়ে ছুটে চলেন শিক্ষাপ্রতিষ্ঠান থেকে তরুণদের আড্ডায়। কখনো ৫০ কিলোমিটার, কখনো ৩০০ কিলোমিটার পথ হাঁটেন নতুন প্রজন্মের কাছে মুক্তিযুদ্ধের ইতিহাস ও অসাম্প্রদায়িকতার বার্তা পৌঁছে দিতে। তরুণদের কাছে তিনি ‘মুক্তিযুদ্ধের গল্পের ফেরিওয়ালা’। তিনি বীর মুক্তিয",
+      "source": "প্রথম আলো",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:17:59.000Z",
+      "url": "https://www.bondhushava.com/writings/ids2qk0ppj",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/tsgpytmy/Bangladesh-Liberation-Tribute-Poster.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+      "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+      "source": "Engadget",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:10:53.000Z",
+      "url": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+      "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
+      "summary": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:57:43.000Z",
+      "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg"
+    },
     {
       "category": "student",
       "title": "আকাশ যোগাযোগে আঞ্চলিক হাব হওয়ার সক্ষমতা রাখে বাংলাদেশ: রাষ্ট্রপতি",
@@ -31,16 +81,6 @@
       "datetime": "2026-12-16T16:33:19.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters",
-      "summary": "OpenAI seeing resistance from banks for expanded credit ahead of IPO - Reuters Seeking Alpha",
-      "source": "Seeking Alpha",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T16:27:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY1pjNFM2ZGtQY3A1ak5VZGpZSWt0Z0t5UWhtTkZjLVZmWFVCRGpuSzFqdk1EMDBOSEZtUlQzLXBMcExEeUZONU0tdHJwTWtTNWYxZXdCazRzdGVsNV8zdXVFeEhvMFFxVzVXWWNfdm92aldIZUdJNURDb0Y2N0pIMnBKYXM0emZQcVdiaFViOER1YmNoZDN2YXZqVzVSQVNKaXgwOWNSYnJtZmpIT055b1BZcw?oc=5",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2270277028/image_2270277028.jpg?io=getty-c-og"
     },
     {
       "category": "student",
@@ -104,7 +144,7 @@
     },
     {
       "category": "ai",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
       "source": "TechCrunch · AI",
       "date": "2026-12-16",
@@ -244,6 +284,16 @@
     },
     {
       "category": "ai",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
       "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
       "source": "TechCrunch · AI",
@@ -261,6 +311,16 @@
       "datetime": "2026-12-16T13:30:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcWE5aHc1cnY1bjZiNVRQejFjUG5ZTjYwNW5TWVl1VjE5Ymc3UllBZk5keUVBYU9iRVozZUR2Y1NwR2JsQnY0TURPRllGS252YldqdE1fV3B6MUNQWS1ucGRrbXMwRG9yZzl5dDA3OVNWUQ?oc=5",
       "image": "https://www.tbsnews.net/bangla/sites/default/files/styles/social_share/public/images/2026/12/16/dims.apnews.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:30:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600"
     },
     {
       "category": "student",
@@ -283,16 +343,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
-      "category": "student",
-      "title": "সিলেটের ৫ সরকারি স্কুলে ভর্তি পরীক্ষা শুক্রবার, থাকছে ৩ কেন্দ্র",
-      "summary": "সিলেটের ৫ সরকারি স্কুলে ভর্তি পরীক্ষা শুক্রবার, থাকছে ৩ কেন্দ্র সিলেট ভয়েস",
-      "source": "সিলেট ভয়েস",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T13:09:07.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9OaXdyYjNIRFBqTVZ0eHkxQzhjX3RlcU1rZkdsYjgxcldhTURwc1dCUUJOME1wTVBqdWEwczdDN2RkaW1TOEpfdi1CNGt6eUs4UkE?oc=5",
-      "image": "https://sylhetvoice24.com/storage/18002/01M9ZFK61T94VJEARQXRA6NE9A.webp"
-    },
-    {
       "category": "ai",
       "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is",
@@ -301,6 +351,16 @@
       "datetime": "2026-12-16T13:00:00.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600"
     },
     {
       "category": "student",
@@ -604,16 +664,6 @@
     },
     {
       "category": "ai",
-      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-secon",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T17:31:38.000Z",
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png"
-    },
-    {
-      "category": "ai",
       "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
       "summary": "Your next phone may contain refurbished memory, and you’ll never know.",
       "source": "ZDNet · AI",
@@ -684,6 +734,16 @@
     },
     {
       "category": "ai",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s",
+      "source": "MIT Technology Review",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T08:24:23.000Z",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "source": "TechCrunch · AI",
@@ -741,66 +801,6 @@
       "datetime": "2026-12-14T18:40:41.000Z",
       "url": "https://www.zdnet.com/tech/apple-revamped-health-app-whats-new/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/115C3C3C-D7B0-4FE1-8A07-304257FAB5C3_1_201_a.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "If your latest Windows 11 update failed, here’s why – and what to do next",
-      "summary": "Microsoft says the installation error has been seen only on PCs that previously installed the October 2026 preview, but user forum reports suggest otherwise.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:14:25.000Z",
-      "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/windowslogo7GettyImages-2239565494.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Linus Torvalds’ advice for US devs: ‘Ignore that LLM noise’ until at least 2027",
-      "summary": "Linux 7.4-rc7 is a whopper, and it’s still on track for Christmas, according to the head penguin.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-14T18:03:24.000Z",
-      "url": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/torvalds-shrug.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Google Takes on Meta’s Muse With Gemini Agent",
-      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-      "source": "WIRED · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T17:01:57.000Z",
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T17:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
-    },
-    {
-      "category": "ai",
-      "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability – what we know",
-      "summary": "Security firms suspect hackers used an open source AI tool to get credentials from several agencies including NASA in just 13 hours.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T16:36:36.000Z",
-      "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aicapitol-GettyImages-2292320621.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "62% of AI leaders are afraid to reveal ROI numbers to investors – here’s why",
-      "summary": "AI boosted productivity in 2026, but many businesses don’t know what their agents are up to or what they cost.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T15:41:05.000Z",
-      "url": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2269736968.jpg"
     }
   ]
 }
