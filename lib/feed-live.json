@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-15T23:11:20.235Z",
-  "count": 75,
+  "fetchedAt": "2026-12-16T00:27:12.321Z",
+  "count": 66,
   "items": [
+    {
+      "category": "ai",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T23:48:41.000Z",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628"
+    },
+    {
+      "category": "ai",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T23:35:00.000Z",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
+    },
     {
       "category": "ai",
       "title": "Artificial intelligence shifts college computer science options",
@@ -74,16 +94,6 @@
     },
     {
       "category": "ai",
-      "title": "Can Elon Musk Push Dogecoin to $1 in 2027? We Asked Grok AI",
-      "summary": "Can Elon Musk Push Dogecoin to $1 in 2027? We Asked Grok AI 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:37:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUzZjWVNoWnJETGwwNDJDSXFIY2JIT1pMd1pnOTJzLXFTXzRlRDZtUHo5UHRFQ3JVR2IybGVsczJjcDhqajNJZ1RKR0dxbkRFUXRVbDRkU0V1ZndSb3NsT1dpcXJDOGp5S3p0RUxMVF9FaVdDWWg5c1NsZ2FjVlhBa3VMWlFLSzg1UFBlM3ZNcE1mTkczeS1tOG1BQ1hDbVozbEZuaHM3QURZY0hhcFM3cHFyaEVkVTA?oc=5",
-      "image": "https://247wallst.com/wp-content/uploads/2024/04/shutterstock-2029638434-huge-licensed-scaled.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
       "source": "TechCrunch · AI",
@@ -94,16 +104,6 @@
     },
     {
       "category": "ai",
-      "title": "Anthropic's Jack Clark: AI singularity began in 2026",
-      "summary": "Anthropic's Jack Clark: AI singularity began in 2026 Ticker News",
-      "source": "Ticker News",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:31:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEQyMWd6WVhzSnhVaEFtczItM0xxNDZONVZ3X2htbzFlWTBWMGE0SE9pWnVXdmtPbnQyd296dzhUMC1Db3Z4akREaEpPSzJBV1V2dU1OU1NObWJ0dGVlbm1TTGJLNlNQcnZ2QnNsM2NzN0hodkttbXMtMzlhNEVqWg?oc=5",
-      "image": "https://tickernews.co/wp-content/uploads/2026/12/ai-singularity-thumb-1.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
       "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
       "source": "ZDNet · AI",
@@ -111,16 +111,6 @@
       "datetime": "2026-12-15T21:23:38.000Z",
       "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic Stock Climbs As First IPO Lockup Period Expires",
-      "summary": "Anthropic Stock Climbs As First IPO Lockup Period Expires Investor's Business Daily",
-      "source": "Investor's Business Daily",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:11:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDNfbm1iNXotVmRtcmtKb21ZOVY3MjNYbXdXdVBTSm5XX051TDdfelh2Y1dBbGU2b21FTjNNMmFIcXl6X0tFUGt5Uk5UMGRDc1lKUlVlU0R0eEFnUGZ0RTdFaWlsU0Z2VlNoOVlNRkFLaWVCQWtOdDd6Tno1ZUQxWTc4blh4bzhq?oc=5",
-      "image": "https://www.investors.com/wp-content/uploads/2026/11/Stock-Anthropic-OrangeC-shut.jpg"
     },
     {
       "category": "ai",
@@ -201,16 +191,6 @@
       "datetime": "2026-12-15T19:20:13.000Z",
       "url": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"
-    },
-    {
-      "category": "student",
-      "title": "পশ্চিমবঙ্গে বাংলাদেশি তরুণীকে দলবদ্ধ ধর্ষণের অভিযোগ, বিচারের দাবিতে ঢাকা বিশ্ববিদ্যালয়ে মশালমিছিল",
-      "summary": "মঙ্গলবার রাত নয়টার দিকে ঢাকা বিশ্ববিদ্যালয়ের জগন্নাথ হল থেকে মিছিলটি বের হয়। এরপর সন্ত্রাসবিরোধী রাজু ভাস্কর্যের পাদদেশে গিয়ে শেষ হয়। পরে সেখানে সংক্ষিপ্ত সমাবেশ করেন শিক্ষার্থীরা।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T19:15:50.000Z",
-      "url": "https://www.prothomalo.com/bangladesh/4414k1foov",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-15/lf1ssebw/DU.jpg"
     },
     {
       "category": "ai",
@@ -363,16 +343,6 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/10/anthropic_claude-2.png"
     },
     {
-      "category": "student",
-      "title": "Aalborg Seminar Explores Bangladesh’s Circular Economy Transition",
-      "summary": "Aalborg Seminar Explores Bangladesh’s Circular Economy Transition www.businesstimes-bd.com",
-      "source": "www.businesstimes-bd.com",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T13:02:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNWdQeWpkcHNUSUcyZG9zaTJadjNTOEwtSE53cDNLVjFWdWh1SU1hZTdiUUJ2Vy1RejVKR1hOS1VLdV9JbHVYYTc5N1BDZU0tNmROVGNTZERmS0ZrYW53cXNKbXFRdw?oc=5",
-      "image": "https://www.businesstimes-bd.com/cache-images/news_photos/2026/12/15/resize-600x315x0x0-image_13227_1797339363.webp"
-    },
-    {
       "category": "ai",
       "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
       "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
@@ -483,16 +453,6 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600"
     },
     {
-      "category": "student",
-      "title": "Our approach to funding public universities deserves a rethink",
-      "summary": "Our approach to funding public universities deserves a rethink The Daily Star",
-      "source": "The Daily Star",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T03:00:49.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObGRFWW92ZHpYRkcwQXpOWHVMMTlFYjl2NEJySEtLRi10RVJPWEVTLXh6UERyQkNTVlFoYTVlZl9qZ1F5VVBQZXoyUlFuUTM3NkFRUTNMQjRvdEp5SDJ6MDJDSEVab1ZBM2Jxd3F0dE5RanU2MnJLY01hbXpURzY2U05ueXZrcE9aQkdhQ0RvcTNfeWlkN09hdEsyMlN4Mk1Pd1U0U0J1RURoYUZjOHVYM2F3TQ?oc=5",
-      "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-12/OP_1_Public_university_subsidy.jpg"
-    },
-    {
       "category": "ai",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
@@ -593,16 +553,6 @@
       "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg"
     },
     {
-      "category": "student",
-      "title": "Bangladesh Catholic Education Board refuses to enforce Kalema Tayyeba order in 1,200 Christian schools",
-      "summary": "Bangladesh Catholic Education Board refuses to enforce Kalema Tayyeba order in 1,200 Christian schools EdexLive",
-      "source": "EdexLive",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T17:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZlN2X1h0V0dsNTNYRHFja2luTncwWU5LMnZXdDRvVTE4ZTMtQVloU2NuWDJPb1NFb1NPaHdua0JOZ01GbWVkbFVzWTg1XzVEWDAyLW55Mnh0UmtGZjNpSnVIck1hS19EMHc4WDVxMUpLbjhmSnNTMHVxcVhwUzVuUjRKdTNKZ3lvMkRma3d4bk82cC1ZazhiWTY3cEw5bU9IVXJucGZaRV9kVEp6ZzdZX1dod3F4MEI1dGhPUlJUaTF4NEs5UEhUNWlTRdIB2AFBVV95cUxORjF1eGtXUV9NUF9qSkxNUWJ1cEtIZ3F5OWw5YWhDV3VwN0tFLUFxbUFXSHMtWjhVUEZReHljR256anUzWjVyXzhVS3V3SjI3Mnd6eEw4M2M2aUlCM1UyVEEtY1lzZXh3S1pEUXVRYUx0NXljQklGSkwzTVRyX05HajZUR0xQWXZzOEg2Y0JaR2dBblpIS3ZYaDRieTF2XzNXZEVLWVZMbFllVV9IanY4VEdtbVpSR3FndnYxZ2lObEdJQ2J3em5tb2c0SUtBd2lCc3RpalVUUHE?oc=5",
-      "image": "https://cf-images.assettype.com/edexlive%2F2026-12-14%2Fid69izy4%2Fac32cb0453a1f99d611c407858691172.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
-    },
-    {
       "category": "ai",
       "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
       "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
@@ -673,26 +623,6 @@
       "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg"
     },
     {
-      "category": "student",
-      "title": "upay partners with Mojaru to expand digital financial services in education",
-      "summary": "upay partners with Mojaru to expand digital financial services in education The Business Standard",
-      "source": "The Business Standard",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T11:00:07.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTA0RUxNNG5YUlFVTTBOc3VtRTktVnc1bUZMNGFCMUZNVm9KUWlxWXdXYTcwLTBhSlBLX0c0c3R1TDR6TGVCdXpjMDVuNlMzUGlzRE1ZMFFLOGhlN2V5ZnZzZDdJc1lfRWlqQlZmaF82Qy1jWUZFZGd3ejU4WlZLZG5ZVVBRSjI5YU9iQnBldkJTcG1sdDBXNmdQQktPdVdkTFcybzBPY3hmUWpKcEJLeWtJM2o3UQ?oc=5",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/14/14th_dec_pr_19.jpg"
-    },
-    {
-      "category": "student",
-      "title": "Banglalink upgrades network capacity at over 2,000 sites across Bangladesh",
-      "summary": "Banglalink upgrades network capacity at over 2,000 sites across Bangladesh The Business Standard",
-      "source": "The Business Standard",
-      "date": "2026-12-14",
-      "datetime": "2026-12-14T11:00:07.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWk9KR0V5bjFDTWNZT2xtWVUtNWM2X1ZJY3k4MlVaUFRLUlRmbzJDRms0OTNrNFNtbl8tQXVKZFdfc3h3UjMtWlJVcGppR2lCUnNfdjRmTkxXdEpGbWw5bldDR0d4UHR0R2V3aWdhOVlzYzNldGJYaWc1ZFJjZncySlJPZEZvaV92ZlFWeXk4TXdXNm1HWTZ6N1lVZ3VRNkVMeTBxYjdGSmJnVUphbU1yWWM0SElhdnFIMU5zVzdn?oc=5",
-      "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/14/14th_dec_pr.jpg"
-    },
-    {
       "category": "ai",
       "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
       "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
@@ -731,26 +661,6 @@
       "datetime": "2026-12-13T16:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T15:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900"
-    },
-    {
-      "category": "ai",
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
-      "source": "WIRED · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T11:30:00.000Z",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "image": "https://media.wired.com/photos/6b1fc85bef0f3fc0902b80ec/191:100/w_1280,c_limit/nano-banana____live-text-editing__silver-soda-can-text-3840x2160.jpg"
     }
   ]
 }
