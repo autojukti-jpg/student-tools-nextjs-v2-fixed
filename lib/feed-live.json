@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-16T21:49:20.258Z",
+  "fetchedAt": "2026-12-16T22:22:36.730Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T22:01:11.000Z",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+      "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+      "source": "Engadget",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T21:43:25.000Z",
+      "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+      "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
+    },
     {
       "category": "ai",
       "title": "The risks of giving ChatGPT access to your computer",
@@ -34,7 +54,7 @@
     },
     {
       "category": "ai",
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "source": "WIRED · AI",
       "date": "2026-12-17",
@@ -348,7 +368,7 @@
       "summary": "শিক্ষা ও চিকিৎসায় ২৭ লাখ টাকা সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ শিক্ষা সংবাদ",
       "source": "শিক্ষা সংবাদ",
       "date": "2026-12-16",
-      "datetime": "2026-12-16T16:05:14.000Z",
+      "datetime": "2026-12-16T16:05:07.000Z",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jMXRlTU9PTU9udEdBb2VCck9HWkFxMWw2WlQ1WjZ0T1RvRW5hTldiWVBUQ0N2SHJOTGlXOFNYeEl5RFVnSjMyMXJfcDRLOFIxZVE?oc=5",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/chittagong-shikshasangbad.webp"
     },
@@ -781,26 +801,6 @@
       "datetime": "2026-12-15T18:30:20.000Z",
       "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Verizon just added iPhone Handoff support – here’s how to use it",
-      "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
-      "source": "ZDNet · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T18:09:13.000Z",
-      "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
-      "summary": "Your next phone may contain refurbished memory, and you’ll never know.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:09:14.000Z",
-      "url": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg"
     }
   ]
 }
