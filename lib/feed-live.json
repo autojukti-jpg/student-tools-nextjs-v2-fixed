@@ -1,7 +1,57 @@
 {
-  "fetchedAt": "2026-12-16T14:48:38.131Z",
+  "fetchedAt": "2026-12-16T15:28:55.013Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Anthropic says Claude agents outnumbered staff 8 to 1",
+      "summary": "Anthropic says Claude agents outnumbered staff 8 to 1 The Rundown AI",
+      "source": "The Rundown AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T15:07:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtMEVsWHpraWw4NEtmZ3d1bVNLdU9COXVmUG43SzF0UzlhRlRvQTZJblpQUEVuR1cxbjgzNmJFM044cEs2OXRGVExLb3hyV0tiY3B4Vmh2eEhfc0tvclFHUk9tWHVCbFBUUGNZekdxYUlIYjdNbjlvdW5n?oc=5",
+      "image": "https://www.therundown.ai/news/images/ba7e3b735e2337399b54c9037fadd91c937fe47827270d4d3753fee8ad92ca69.webp"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI data shows a widening gap in business AI use",
+      "summary": "OpenAI data shows a widening gap in business AI use The Rundown AI",
+      "source": "The Rundown AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T15:07:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TWmJVYjZheWZxWkVwRjh3SkFYWEIyNHl3S2JJbmpqNGdEQnNDUWpINjBfelBqcXpwdTZIY1oyeWFsTm1UYVQ2emVsYWlsSUhZeXQyNVI1VE1yR2ZaNk1kaFJMb2pOWlJrdzhj?oc=5",
+      "image": "https://www.therundown.ai/news/images/cb15006e6c61952c020b61a0b9f472d5ba93166d72108624328a1d5b7e806909.webp"
+    },
+    {
+      "category": "ai",
+      "title": "Blacklight Science uses AI to flag 500 research papers with random-number-generator data presented as real measurements",
+      "summary": "Blacklight Science used AI to identify more than 500 research papers that presented data from random number generators as actual measurements, including a Nature study by Nobel laureate David Baker. The startup estimates that more than one percent of all empirical studies are aff",
+      "source": "The Decoder",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T15:03:16.000Z",
+      "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+      "image": "https://the-decoder.com/wp-content/uploads/2025/03/AI-scientist-2-title.png"
+    },
+    {
+      "category": "student",
+      "title": "শিক্ষার ১০ দফা দাবি বিধানসভায় তুলতে একমাত্র বাম বিধায়কের দ্বারস্থ এসএফআই",
+      "summary": "শিক্ষার ১০ দফা দাবি বিধানসভায় তুলতে একমাত্র বাম বিধায়কের দ্বারস্থ এসএফআই Aaro Ananda",
+      "source": "Aaro Ananda",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T15:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV3I5WDctZkRzX2IzUGVBZXpDb3RxdWxqN051ZUFDQ2ZxektyUTJqMEd6TlJZU2xNQ05JWkVhNEcwNDZNdU9YTy1HZDVjTEVKQ0xaNS1KOUJPUGljeFB6MmRWWnFFZVdkbWc2TThjWnhJN090YzJnZk5Xc1ljQkU4MS03R25iY1lUb2JyN2VxSktxV1NKeW1xbFhfb21tMDVieENSUnM0RkdwQWNWSk1yVzBvdUk?oc=5",
+      "image": "https://www.aaroananda.com/cdn-cgi/image/width=1200,height=630,fit=cover,gravity=face,quality=80,format=jpeg/https://restapis.aaroananda.com/getImageStream/80638/1797433248741.jpeg"
+    },
+    {
+      "category": "student",
+      "title": "২৪ ঘণ্টায় ডেঙ্গু আক্রান্ত হয়ে হাসপাতালে ভর্তি ৩০১",
+      "summary": "২৪ ঘণ্টায় ডেঙ্গু আক্রান্ত হয়ে হাসপাতালে ভর্তি ৩০১ NewsNow24",
+      "source": "NewsNow24",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:47:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Pelg1dlNIYTZ4dUtJTlE2ODdCNmwxdUU4Um5JRWlCNGlULUxKdHhDNWR6UW9KTFZMaDg3NGVkVlBzMDZEWGRwMV9nend0Tnli?oc=5",
+      "image": "https://backend.newsnow24.com/storage/photos/shares/news/2026/12/16/file_1797432455_fjqianq4.webp"
+    },
     {
       "category": "student",
       "title": "আলিম সাপ্লিমেন্টারি ও বৃত্তি পরীক্ষার উপকরণ জমার সময়সূচি প্রকাশ",
@@ -71,26 +121,6 @@
       "datetime": "2026-12-16T14:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
-    },
-    {
-      "category": "student",
-      "title": "'৪৪,২০৩ জন শিক্ষক-শিক্ষাকর্মী! সক্রিয় নিয়োগ প্রক্রিয়া চলছে' #shorts #SuvenduAdhikari #Zee24Ghanta #latestnews",
-      "summary": "'৪৪,২০৩ জন শিক্ষক-শিক্ষাকর্মী! সক্রিয় নিয়োগ প্রক্রিয়া চলছে' #shorts #SuvenduAdhikari #Zee24Ghanta #latestnews Facebook",
-      "source": "Facebook",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T13:31:32.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxQWV9wejZwdkpJVmtVOVV2NWZaSlhyd0phUGRDME1ObFdZNDg2bEJOUmNmM09TdVdMZE1SNkN3YS1Ral9FUFFYQ3VoMTZyVnVyS25JZTNXVlZ3VUZpc21nc194QXdLNHkwVEQ2NkVwOUw0ZFMtOFlsV2pnZGFTcmFMMjBPd3o1X0xyWlVvQWlrRkI3aEZZUUpqNmdWYkh2eTVnNDRISkVKSWhTQWdyYTBnVmJPWWFyOUFoNTFDaDBfOWV2dXhuQnFuLUVHeFVRVWlYdlhZbS1aQkVuQTdlZkk3RWxZdmhOM3AyZXl5N0FzaVZhclBlYlc4eVJWb3FaYTVsbTY4ZXdZTFA4UDRHQWlET1dhbTJNV05QRUtXRUUyNU1xdDRLU1M4SUFYQVhIbF9zX1BwOHdkU3diUVRTeS1FdlIxV2lpY1h2dDNrX1BBblkxeGNuNE9Bd0htVjVPVzhVY2ItRWZacVJWUEc0a295dWlWMkJGN1BITHhzY3FTT0UxRU84OFREcE80S0IzQ0V3dVdwQ3hUSkxiOVRpWUtWRlFLTjl2S1A2WmZkV3NWemVmUE4wTFkwck5ub1IyZTZOX3BiYW1VNTRfM0NKb3lMODFzamx5QjRrd05HTXladXg4Q1BlTmtndUtyV2p6WGRZWmQ2eG02cllET3hyd0dxVFJ2ZkZjd1VBR3RkWUdieGxObUdfU2NrXzBWdWRzQ2JYMl9rcVRuaUVMVHB3QjJZWHNtLTNWeU9wdy1SZHUzQUp6bC1EOG9BQjAwNXFvQk9UVmZZdkZWTjNMdXBBd1hCUldhNVA0T3Y5YWVpLVdoeTZoYUs4QUJhYVU3d2xoVjNLNzhlT2N5NUFja2FLY09ON0xQdmFsY0V5ZG1ZS2Y4Skk1UUVfcVYwd0xNYm5GbTlxVTZtRVR3TXBrWTB5cWlfb1hJX1o4NjRieE03STJNQzZmVXVPeUE5TmdR?oc=5",
-      "image": "https://scontent-ord5-2.xx.fbcdn.net/v/t15.5256-10/970460314_1169838089093452_6263707165762392964_n.jpg?_nc_cat=109&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=kLC1c4H8D44Q7kNvwHseqPT&_nc_oc=AdqHgKIBeL0K1BrYsmQHLG70UjIyXmQfMBOZ2kjh-56h7XtUtkrfkD8dP_DHgPgDsKg&_nc_zt=23&_nc_ht=scontent-ord5-2.xx&_nc_gid=VrwdQAGtVv4rTHTst7Rylg&_nc_ss=70389&oh=00_AQVifgHicXOYaqx8ROao7YDFiEas3_DevyV6s2uRzeq3gw&oe=6B28683E"
-    },
-    {
-      "category": "student",
-      "title": "২৪ ঘণ্টায় ডেঙ্গু আক্রান্ত হয়ে হাসপাতালে ভর্তি ৩০১",
-      "summary": "২৪ ঘণ্টায় ডেঙ্গু আক্রান্ত হয়ে হাসপাতালে ভর্তি ৩০১ Channel 24",
-      "source": "Channel 24",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T13:30:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxOUVR5WmdjbGVFRXhiU2hyQUtnanBJcUZnWXZjb1I5bV84VV96LXltamc5c3NZWTNCaHVIcm9zQ1dnWGJoZzhLclFTNmVkenE5aFdoeHJsY0R2TGZBMGljZWgzbFZDa2NUMVg0RzIwTXBkdWFwMU56cEdxTVpvak9rTWJ0cldYYmgtbFhNOTFBdk4zRlNRYk4wOHZlajFrSGdfckJGc3RiVXcwd1FUcmRNeDd2b2RQakNuakJyZlNvZHNPNndlUG9sWFcxU2trWThvdlBrYlQyeENzazVuV2U3SFhPcDFlU2JLSS1KeVFiY3BXRnNjYVlLYmhqV2tld1NtNWM5NW51OUhndllodFZoM3dTRXFQOXBFd0ROTnFZUUxKUURSYlV2aWtOdkp0cG13cFMzMm9EamE3LWtHbTcybXVGdS1zMEs4bzljWmNkYlI1elB6cWNyMm9LbXZ5UTBtTTJrRVMtZ3BCd05FcjJzb2tRSDY5YkJqanFKM1RrbkZKNHhCY1FQa1dOQmVEdEl2bHlKYU9heldMVVZ5bVZSZ040WEhjS0hyalM3eU1RQjlsTWlSLVdzQ1hyMERlUHhPdlNPaXhCZTVZSXVqa2NmTlZIR3ZQU2xlbndEYk96SXAxWXZwWmV0MnIzcnBPcEJrVW1zZHBuYmZ4elNtRnMwZ2gxbUFNbFh6NDZWS2N4TWRnblVZQi1pdW5hRTBNazVWdmM4WkI2a0F6SFNIYkUyOV9BbHdqSk01QUV5M3FjQm9VckM4M3RPQkdvR29ENHNiWENlWkZ3RGRTYzNzVVRoQVpkNzZvTDZVdjZPMmNR?oc=5",
-      "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/120-1797427826.jpg"
     },
     {
       "category": "student",
@@ -263,16 +293,6 @@
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-shikshasangbad-2-2.webp"
     },
     {
-      "category": "student",
-      "title": "বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য অধ্যাপক জাকির হোসেন",
-      "summary": "মঙ্গলবার শিক্ষা মন্ত্রণালয়ের মাধ্যমিক ও উচ্চশিক্ষা বিভাগ এ-সংক্রান্ত প্রজ্ঞাপন জারি করেছে।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T11:01:11.000Z",
-      "url": "https://www.prothomalo.com/bangladesh/district/d2xl3blxpu",
-      "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-16%2F4dan40sj%2Fbogra_VC.jpg?rect=0%2C28%2C225%2C127&w=1200&ar=16%3A9&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2024-08-31%2F1m4oa2xi%2FBanner_7814X143.jpg&overlay_position=bottom&overlay_width_pct=1"
-    },
-    {
       "category": "ai",
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
       "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
@@ -291,16 +311,6 @@
       "datetime": "2026-12-16T10:57:02.000Z",
       "url": "https://shikshasangbad.com/others/29362/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-shikshasangbad-1-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "পলাশে মানবতার আলোর বৃত্তি পরীক্ষায় অংশ নিল ৯৫ শিক্ষার্থী",
-      "summary": "পলাশে মানবতার আলোর বৃত্তি পরীক্ষায় অংশ নিল ৯৫ শিক্ষার্থী The sangbad",
-      "source": "The sangbad",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T10:49:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80Q3VWT2o3MFRKTGFtUEU2MDVpRWtrSWE4Mkt4dUEyWEpBNUVvMHBjR2p0Rmt2NXVPbjRUTVU4R0dPekpZX2c?oc=5",
-      "image": "https://sangbad.net/uploads/2026/12/Techtaranga.com_1200x630_17974182102050_social.jpg"
     },
     {
       "category": "student",
@@ -651,16 +661,6 @@
       "datetime": "2026-12-15T12:24:20.000Z",
       "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024"
-    },
-    {
-      "category": "ai",
-      "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
-      "summary": "Anthropic's Claude app can now turn a text prompt into a custom home screen widget for iPhone, iPad, or Android. The article Claude's new widgets hint at a future where you prompt your own phone OS appeared first on The Decoder .",
-      "source": "The Decoder",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T12:11:59.000Z",
-      "url": "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png"
     },
     {
       "category": "ai",
