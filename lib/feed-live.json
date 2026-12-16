@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-16T00:27:12.321Z",
-  "count": 66,
+  "fetchedAt": "2026-12-16T01:42:22.681Z",
+  "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "জাতিগত সংখ্যালঘু অধ্যুষিত এলাকাগুলোতে শিক্ষার প্রসার আরও গভীর হচ্ছে।",
+      "summary": "জাতিগত সংখ্যালঘু অধ্যুষিত এলাকাগুলোতে শিক্ষার প্রসার আরও গভীর হচ্ছে। Vietnam.vn",
+      "source": "Vietnam.vn",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T01:19:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV3NDRnJ1Y3ZsZWhsSlVNZWJIUWwtaVRSUFM0TTBGQUoyY1ZqTUxfNTVnaVFYZGxDQ1RGZEVpTmpkMlo2cFVUZ0pJZjlyOGRGRzA3blBVUTFlWWJ3MUgwRFpJRU05c0xoSTRKcXh1YTUxWUlpWGpYdlJFXy04LW55UTdWcklyYjBWdzdicQ?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797371237712_1234.jpeg"
+    },
+    {
+      "category": "student",
+      "title": "Aalborg Seminar Explores Bangladesh’s Circular Economy Transition",
+      "summary": "Aalborg Seminar Explores Bangladesh’s Circular Economy Transition https://www.businesstimes-bd.com/",
+      "source": "https://www.businesstimes-bd.com/",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T00:56:15.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xNWdQeWpkcHNUSUcyZG9zaTJadjNTOEwtSE53cDNLVjFWdWh1SU1hZTdiUUJ2Vy1RejVKR1hOS1VLdV9JbHVYYTc5N1BDZU0tNmROVGNTZERmS0ZrYW53cXNKbXFRdw?oc=5",
+      "image": "https://www.businesstimes-bd.com/cache-images/news_photos/2026/12/15/resize-600x315x0x0-image_13227_1797339363.webp"
+    },
     {
       "category": "ai",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
@@ -23,44 +43,14 @@
       "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701"
     },
     {
-      "category": "ai",
-      "title": "Artificial intelligence shifts college computer science options",
-      "summary": "Artificial intelligence shifts college computer science options VTDigger",
-      "source": "VTDigger",
+      "category": "student",
+      "title": "যুদ্ধের প্রভাবে বিপর্যস্ত ইরানের শিক্ষা ব্যবস্থা, মানসিক চাপে পড়ুয়ারা",
+      "summary": "যুদ্ধের প্রভাবে বিপর্যস্ত ইরানের শিক্ষা ব্যবস্থা, মানসিক চাপে পড়ুয়ারা Aaro Ananda",
+      "source": "Aaro Ananda",
       "date": "2026-12-16",
-      "datetime": "2026-12-15T23:00:27.000Z",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzN0Um1jWTBZU01DMzRndFI4aEJjdUVLc1Q3X29EV1FneFp1dlNJQ1N0ZFNCNzRnREVhUFdGdlBhSlBId05lTTk5cU5BWmpzaUFOdHlWR3JjUHMwZHZjX2U3aW5oS0ZaRFVVMzVNMk5XN3hwMzJTQXlOT0k2UGgweVhBVGdNV0ZTNnlhWGJlTFRqMDZQLWlUR2ZCWlY?oc=5",
-      "image": "https://vtdigger.org/wp-content/uploads/2023/04/Typing-Laptop-Computer-scaled.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI proposes federal AI regulatory agency, with international companion",
-      "summary": "OpenAI proposes federal AI regulatory agency, with international companion FedScoop",
-      "source": "FedScoop",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T22:40:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmc1MnV4QWNUNTNtTTBZdjN2VHRwaEd5dEZPQktmWUtEQUYwQWhFZ204akJLb2Z6dHBUSHZKUDF3ODd5cmVwS1dSVlBDX0lMOTdROGVydlhOeXdDQ25fNUVWZWJSQVlITmUtNUIzUkRsQUlqZU0xNS1HRkRTdlptZjBaY3pvdjlmZ0s3ODZQQXlIU0dQNWJDV2VqYw?oc=5",
-      "image": "https://fedscoop.com/wp-content/uploads/sites/5/2025/08/GettyImages-2225599389.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency",
-      "summary": "President Trump opens door to AI regulation as OpenAI pushes for new federal agency WESH",
-      "source": "WESH",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T22:40:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUzZQMTh2X3B5SWpGeThhWUpVaF9NZ1JQX3pBZ2h6WGlhczBzWlA0eElLYzF2TXFvR05GUmJkWGMyeEctem9KRV9fR1JYU3dZUzRtZmFQc3Awd3lENEtjWkd5RXRTM2NMXzNhd2tRYXBHYVZtejQ1WWtIOVFEYm5ldUJHUDh1THVHLUNHUjM3WXREMHhG?oc=5",
-      "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/gettyimages-1470683913-6554ff141fc64.jpg?crop=1xw%3A0.84375xh%3Bcenter%2Ctop&resize=1200%3A*"
-    },
-    {
-      "category": "ai",
-      "title": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded",
-      "summary": "It Turns Out the NSA Has Been Pulling Strings at OpenAI and Anthropic as This Whole Encryption Debacle Has Unfolded Futurism",
-      "source": "Futurism",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T22:01:51.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVnlFeUlYbUpNdk10Wlh1cDlCbmpuZWhyNnF4NE55Nlg4b0g4ZWpPQmhIb1dxclM5enY5bVhoUVFNYXFUVzlXc19td1hTR3Y0SUdUZWw0TXE3RTdVdHFBaHo3RTRfdVI1eW1CWThtZGNaTld4RVNrRWU5T1ZKMkk2X1pFV3RlUnB2NmFWamd3R1FoVkRsdlE?oc=5",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/nsa-pulling-strings-openai-anthropic.jpg?w=1200"
+      "datetime": "2026-12-15T22:47:07.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXN5RXU4WnJTWVpoUmc2aUltaWUtVHpSVWc2R2poYTBLR3cxdldNZl9xMHRQdjM0UFJuVXc1c2pnRUU0cV90ZWQtaDkydkdNdk1GbWhfRnlnakc0bFdpbjNLSk5GelNFRnF4cDc1M3FnM25CeHFMdnhMampmdEl1UDVia09UeEhPbDVEODVCbG9CaWxfX000Y3BKNGNia0pTcUhiU0Z1UTQtUko1bzVTb2h6QQ?oc=5",
+      "image": "https://www.aaroananda.com/cdn-cgi/image/width=1200,height=630,fit=cover,gravity=face,quality=80,format=jpeg/https://restapis.aaroananda.com/getImageStream/73335/1793002661062.jfif"
     },
     {
       "category": "student",
@@ -84,16 +74,6 @@
     },
     {
       "category": "ai",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "summary": "Policy principles for embedding independent evaluators in frontier AI companies Anthropic",
-      "source": "Anthropic",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:42:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
-      "image": "https://assets.claude.com/8b97bc734afd803d127c621680d270f04e9a56f6.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
       "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
       "source": "TechCrunch · AI",
@@ -111,6 +91,16 @@
       "datetime": "2026-12-15T21:23:38.000Z",
       "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg"
+    },
+    {
+      "category": "student",
+      "title": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক",
+      "summary": "স্কুলে নিবন্ধনের নামে ২ লাখ আত্মসাৎ, ৪ বছরেও ভর্তি করেনি শিক্ষক এইমাত্র",
+      "source": "এইমাত্র",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T21:13:35.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MY0JiX2haUVJzYVlzSUM1Ny1DZGpBYmZ0bmdfT3NNa0JMTUoxR0NWOER4TTdfc3BGVVBsQU5Ccm9TVFFjbmtFRzZmVm9CMUVWeWxpXy1vcWt1Mi1TcGxOenVR?oc=5",
+      "image": "https://api.eimattro.com/uploads/2ff93518-8629-421f-96c2-9e6d093f3564.jpg"
     },
     {
       "category": "ai",
@@ -141,6 +131,16 @@
       "datetime": "2026-12-15T20:28:45.000Z",
       "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_2412-rotated.jpg?resize=900,1200"
+    },
+    {
+      "category": "student",
+      "title": "আজ সরকারি-বেসরকারি স্কুলে প্রথম শ্রেণিতে ভর্তির লটারি, ফল জানার উপায়",
+      "summary": "আজ সরকারি-বেসরকারি স্কুলে প্রথম শ্রেণিতে ভর্তির লটারি, ফল জানার উপায় বাংলার আলো নিউজ",
+      "source": "বাংলার আলো নিউজ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T20:22:04.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xX1I1cHpvNEVVY1BqcVNBc2dhd2F4aF9ZZHVOSXJaUm1WX1RYam1Jc2NsSF9jdzBRSFp5a2RER3l3SGRvcjctODF6bmUyTFFjeWNtSg?oc=5",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-14/4gvpoays/120.jpg?w=1200&h=675&auto=format%2Ccompress&fit=max"
     },
     {
       "category": "ai",
@@ -243,6 +243,16 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0.3474609375%2C0%2C99.305078125%2C100&w=1200"
     },
     {
+      "category": "student",
+      "title": "‘আমার ইউনিয়ন দরগাপাশা’র বৃত্তি পরীক্ষা অনুষ্ঠিত",
+      "summary": "‘আমার ইউনিয়ন দরগাপাশা’র বৃত্তি পরীক্ষা অনুষ্ঠিত সুনামগঞ্জের খবর",
+      "source": "সুনামগঞ্জের খবর",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:12:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvb2YwN19nMXdkTnBrdV94OFhoQS1xVTYxU2xGeTI4ZUkwZk9wX2lReFAzNUE5b3NsYmFlZ2FPb2Z6QlNMN2FJa1YweUxFZzFvd3FkbXBnWTdwY2c?oc=5",
+      "image": "https://www.sunamganjerkhobor.com/images/news/56/55642.jpg?newst=1797358320"
+    },
+    {
       "category": "ai",
       "title": "Verizon just added iPhone Handoff support – here’s how to use it",
       "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
@@ -251,6 +261,46 @@
       "datetime": "2026-12-15T18:09:13.000Z",
       "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg"
+    },
+    {
+      "category": "student",
+      "title": "রক্তস্নাত অর্জনের ৫৫ বছর, আজ মহান বিজয় দিবস",
+      "summary": "কামরুন নাহার লাকী: বাঙালি জাতির হাজার বছরের ইতিহাসে সবচেয়ে গৌরবোজ্জ্বল, ত্যাগময় ও অবিস্মরণীয় দিন ১৬ ডিসেম্বর। ১৯৭১ সালের এই দিনে দীর্ঘ নয় মাসের রক্তক্ষয়ী সশস্ত্র মুক্তিযুদ্ধের পর তৎকালীন ঢাকার রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) পাকিস্তানি বাহিনীর আনুষ্ঠানিক আত্মসমর্পণে",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:02:42.000Z",
+      "url": "https://shikshasangbad.com/others/29331/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/%E0%A7%A7%E0%A7%AC-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0.webp"
+    },
+    {
+      "category": "student",
+      "title": "সিদ্ধান্ত থেকে সরে এলো জাবি সমান জিপিএ নিয়ে সুযোগ ভর্তি পাচ্ছেন মাদরাসা শিক্ষার্থীরা",
+      "summary": "সিদ্ধান্ত থেকে সরে এলো জাবি সমান জিপিএ নিয়ে সুযোগ ভর্তি পাচ্ছেন মাদরাসা শিক্ষার্থীরা Daily Naya Diganta",
+      "source": "Daily Naya Diganta",
+      "date": "2026-12-16",
+      "datetime": "2026-12-15T18:01:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96UGtGUTh0VUdzT1VOUmdiSVNRNnVsQzZQdGFHUnk2dGZFYy04OHNKTnItWmcxZlNYamZTZFRYcmFJeWhobkp2R3F3YjUwUXNNZzk5RTF6ZjJ0aEk?oc=5",
+      "image": "https://file.dailynayadiganta.com/assets/img/default.png"
+    },
+    {
+      "category": "student",
+      "title": "প্রাথমিক শিক্ষায় নজরদারিতে আসছে এআই",
+      "summary": "প্রাথমিক শিক্ষায় নজরদারিতে আসছে এআই bdnews24.com",
+      "source": "bdnews24.com",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:40:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TUVR5V2tYdDRoMTZDaWZnaVV4TnZRRWZvbEVrdUp5YXZtSzF4eFd0U2V2RkZmUlFvR3BRV2FsdElGN011R2lQMDFJSjU1SVF4bUJFTUluT3phVldrSkE?oc=5",
+      "image": "https://media.assettype.com/bdnews24/2026-12-15/1kmvd80y/ai-primary-education-151226-01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
+    },
+    {
+      "category": "student",
+      "title": "গাউছুল আজম মাইজভাণ্ডারী বৃত্তি পেল ৩০০ শিক্ষার্থী",
+      "summary": "গাউছুল আজম মাইজভাণ্ডারী বৃত্তি পেল ৩০০ শিক্ষার্থী bdnews24.com",
+      "source": "bdnews24.com",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:35:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMUWtjZEpRVmR5dDBNVjZFNXdvZllvenFCN3E0NnhFbU9WVEUteVFkeUZZT3owMDlFN0dSS1RKT3hrMThfM0VuYTRnSFpQdE91SWhJbw?oc=5",
+      "image": "https://media.assettype.com/bdnews24/2026-12-15/vlq3752t/GAUSUL-AZAM-SCHOLARSHIP-151226-01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
     },
     {
       "category": "ai",
@@ -263,6 +313,36 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png"
     },
     {
+      "category": "student",
+      "title": "জবির হলে প্রথমবারের মতো বিজয় ফিস্ট",
+      "summary": "শিক্ষা সংবাদ, ডেস্ক: মহান বিজয় দিবস উপলক্ষে প্রথমবারের মতো জগন্নাথ বিশ্ববিদ্যালয়ের (জবি) কোনো আবাসিক হলে আয়োজন করা হয়েছে ‘বিজয় ফিস্ট’। বিশ্ববিদ্যালয়ের নওয়াব ফয়জুন্নেসা চৌধুরানী হলের শিক্ষার্থীদের অংশগ্রহণে আয়োজিত এ প্রীতিভোজে প্রায় ১ হাজার ১০০ জনের খাবারের ব্যবস্থা করা হয়। আলোকসজ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:27:06.000Z",
+      "url": "https://shikshasangbad.com/university/public/29333/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/jogo.webp"
+    },
+    {
+      "category": "student",
+      "title": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন",
+      "summary": "সরকারি স্কুলে প্রথম শ্রেণির ভর্তি লটারিতে নির্বাচিত ২০৯৭ জন Newszonebd",
+      "source": "Newszonebd",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:21:46.000Z",
+      "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxQZkNMbmViNmY4ZGJtTmtBZXVLaVo5S0s4T2VJWGk3QjJRaUFsVzVUVGZsTkxQZ1IxNndpWUJNME1BcnhKRVJheW50M0piOWd2YlFfU0Z0RHVueFBDMUtiNHNlejdpeGZSaE5KVDdkT2hWTlhhX2ZNOGIyMmdjSVlWTGl6eU1xaFlyS1dfUFNwMFNYZkkyZFFEcmNLUUQwWDNmblk1WjMzbWU1cGk0LVJ0SUhMdmJZOXQ2SnQ4SnE4Vk1BcTNjVDJHS0ZORmdFY2RvUVJiUk9DZ1AxdHVkYXBWOUcxRHNLUlh2N0NQdUNHaXFPWFJ2aDZrZGtHWnNHNFNvSEZqUEVLOXYxcDVvSHlvS3g2dnNkRTFpRnVMeW5jOGwwY3RSazJ5cXlGd0F3UWFVSzIzQzVVbDZCcFhpZi1zUVBrSk5vV05qbjBHRW5FTXBlZkhweURZQ0VHZW13eWNjdXFSTXRRRm1pMUlDNVlNZENGR0NvU2xocVZwdmN6dldEVW84R19KNVdWNkxZYzQxOVJ3QkY1Ump6cG91Z3RscTAxck8wYjlKd3VXQ2NJeWtzd09JYm1PRVgxT2k5QWNjTVBXTHpQbllvNTgxUkxta0ZKbmVXYmFhbnowWWJjbVdlMEJxUXpXUWlSemxwWFVaZmlJSjBGTmJod3laeUhCQ3RZdUdlSk5RSkgwNFN1dTdtbVN3a0ZEV1Noc2VwSXpob2hFTGJNT2l6M3RKd2JxWm5KaWJ5VHhjVEJLWVZUcXI1UVZXRkJ2ZjUyeTA1ejdydEFfNUR0d2I5OXUxX2o5QUdyRTJQYjBnZEV1N2cwaHVCb1VlNG15eFJvYlQ4THl6WUdKRG5NVXVoOE85TzFkMzRTaldibDFNYjRLbXF4NGlRd2xZcTlya3I3ZHlQY3VILWRrX2Y1a1FWd0liclRv0gG_BUFVX3lxTE52cGdPYjhpdjMzTHQyeXNlRlZtRll3Q19QUGtrOFRxb2xIaW9rM0FXdGwxY3RDU3JyeV9QWGc3ZUpGc0Q3RndIaFNaaXdyQlQxTXpWcjl2UlVmcU1TdE9uWFlZSUVqMHhZcDNBZ3pzcl9qT0tybmtYSkdjNGk4dXRlalBZQkFuY0JBWTRSUWtLUTREWGF5cWJFeVp0aTNZbWp3NUJPR2o5cWpMWmpXdWpwQnpXei1USlNkZTMwSWI2QVo4VFQxM3B0WGtRWUJiZi1vN0wwbGY2eFVleDZzVEFvZTUwTXhoa1dvaXFqbkhBZ3h5ODNoNGpIbzFBUDZodWVQZXYxYklCdFJJeTlhWERIa01oQnZxQnJEM2RaU19ZaldIQm5FbmYyRFJCWXNGUVJSWm5XY1FVbHZkVlNrdmRhXzNmMzl5UlhsZ2VEZkM2eGo5eTR2TV93cG9wRUJpTTdzS0VURFhxTWlndEVIUU53c05HQlpTSWRWSGhGSkxodnI2M1RSNmpqcHBFNUxSRlpOSXY2WDducENmUU80Y1R1b2lSTEdJNkpGS3JkVF9qVHdrbzFrVk1aMDVoRWZqNksxRmd4RWlCa19KT3Fxd00ybU9WdzJlOWlXdU14RW9LNHFBWmRFYkpOelhZd1ZwQXYxbGNQY2lxWE5ab2hYMXFlVmtFSWlhd1ltLUFvYVlkZmFVYTdpeTFKTWlKSklVTk03c1JvOTJ3eWtfalEySDRucDNUeW9YWmllbkNiXzB5dU1Sem91cWdYRjNaYktLcjMycmdDYVlEYUNVaFVvcU53ekpCN0Y3dDhMVDA4ZXBub1JrRzBockc4Y0puY0tLS012STlTa3V1Z0pFTS10Q2NFbThMbkpKSjhSZnowZ0ZnRXU1b3o3eFI0N1Rxak9fUjdrTlE4S0RZUUZsTUM4eTQ?oc=5",
+      "image": "https://www.newszonebd.com/public/images/news/resize%20(17)(1)-1797353752.jpg"
+    },
+    {
+      "category": "student",
+      "title": "৫৫ বছরে বিজয়, ফিরে দেখা আত্মত্যাগের ইতিহাস",
+      "summary": "শিক্ষা সংবাদ, ঢাকা: একটি লাল-সবুজ পতাকা, একটি স্বাধীন ভূখণ্ড, আর তার পেছনে লাখো মানুষের আত্মত্যাগ। ১৯৭১ সালের ১৬ ডিসেম্বর বাঙালি জাতি পেয়েছিল কাঙ্ক্ষিত বিজয়। দীর্ঘ নয় মাসের রক্তক্ষয়ী মুক্তিযুদ্ধের পর অর্জিত সেই স্বাধীনতা আজ ৫৫ বছরে পা দিয়েছে। সময়ের ব্যবধানে বদলেছে প্রজন্ম, বদলেছে",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T17:01:28.000Z",
+      "url": "https://shikshasangbad.com/others/29328/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Freedom.webp"
+    },
+    {
       "category": "ai",
       "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
       "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 mill",
@@ -273,6 +353,16 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
+      "category": "student",
+      "title": "প্রথম শ্রেণীতে ভর্তির লটারির ড্র অনুষ্ঠিত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত)",
+      "summary": "প্রথম শ্রেণীতে ভর্তির লটারির ড্র অনুষ্ঠিত: Daily Naya Diganta (দৈনিক নয়া দিগন্ত) Daily Naya Diganta",
+      "source": "Daily Naya Diganta",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T16:33:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Rb251MmY2akctamR5eUIwUXIyR1FKdERVc0ZiTkFFV05NVnJiQkd4STBzSFlZTDNuakVrQjBSaEFLekJQSTliVlZCV2FiZ21kakNwSERadGxVWGs?oc=5",
+      "image": "https://file.dailynayadiganta.com/assets/img/default.png"
+    },
+    {
       "category": "ai",
       "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
       "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, c",
@@ -281,6 +371,26 @@
       "datetime": "2026-12-15T16:30:00.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0%2C0%2C100%2C93.077370564282&w=1200"
+    },
+    {
+      "category": "student",
+      "title": "জনগণের আস্থা ধরে রাখাই বিএনপির প্রধান শপথ: প্রধানমন্ত্রী",
+      "summary": "শিক্ষা সংবাদ, ঢাকা: দেশের মানুষের আস্থা ধরে রাখাই বিএনপির নেতাকর্মীদের প্রধান দায়িত্ব হওয়া উচিত মন্তব্য করে বিএনপি চেয়ারম্যান ও প্রধানমন্ত্রী তারেক রহমান বলেছেন, ‘বিজয় দিবসে আমাদের শপথ বা প্রতিজ্ঞা হোক, আমরা যে কোনো মূল্যে দেশের মানুষের আস্থা ধরে রাখার চেষ্টা করবো।’ মঙ্গলবার (১৫ ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T16:25:51.000Z",
+      "url": "https://shikshasangbad.com/others/29325/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-6.webp"
+    },
+    {
+      "category": "student",
+      "title": "বিজয় দিবসে নায়েমের প্রশিক্ষণার্থীদের নিয়ে বিশেষ আয়োজন",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মহান বিজয় দিবস উপলক্ষে আলোচনা সভা, দোয়া মাহফিল ও জাতীয় পতাকা উত্তোলনসহ বিভিন্ন কর্মসূচি গ্রহণ করেছে জাতীয় শিক্ষা ব্যবস্থাপনা একাডেমি (নায়েম)। আগামী ১৬ ডিসেম্বর এসব কর্মসূচি পালন করা হবে। মঙ্গলবার (১৫ ডিসেম্বর) জাতীয় শিক্ষা ব্যবস্থাপনা একাডেমির উপপরিচালক (প",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T16:19:08.000Z",
+      "url": "https://shikshasangbad.com/secondary/29324/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/11/NAEM.png"
     },
     {
       "category": "ai",
@@ -313,6 +423,26 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PublicPro_Press_Image_2.png?quality=90&strip=all&crop=0%2C3.4815841800901%2C100%2C93.03683163982&w=1200"
     },
     {
+      "category": "student",
+      "title": "৪৪তম বিসিএসের ৭২১ প্রার্থীর নিয়োগ নিয়ে আলোচনা সংসদীয় কমিটির",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ৪৪তম বিসিএসের নন-ক্যাডার থেকে সরকারি মাধ্যমিক বিদ্যালয়ে সহকারী শিক্ষক পদে নিয়োগের জন্য ৭২১ জন প্রার্থীর বিষয়ে আলোচনা করবে শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটি। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকের আলোচ্যসূচিতে বিষয়টি অন্তর্ভুক",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T15:45:46.000Z",
+      "url": "https://shikshasangbad.com/employment/bcs/29322/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/1212.webp"
+    },
+    {
+      "category": "student",
+      "title": "বিভাজন-হিংসা ভুলে মানুষের পাশে দাঁড়ানোর আহ্বান প্রধানমন্ত্রীর",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মহান বিজয় দিবসে সব ধরনের বিভাজন ও হিংসা ভুলে মানুষের কল্যাণে একে অপরের পাশে দাঁড়ানোর আহ্বান জানিয়েছেন বিএনপির চেয়ারম্যান ও প্রধানমন্ত্রী তারেক রহমান। তিনি বলেছেন, একটি বৈষম্যহীন বাংলাদেশ গড়তে বিজয়ের দিনে সবার অঙ্গীকার হওয়া উচিত—মানুষ হিসেবে মানুষের পাশে থা",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T15:18:02.000Z",
+      "url": "https://shikshasangbad.com/others/29319/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/PM-Shikshasangbad.jpg"
+    },
+    {
       "category": "ai",
       "title": "Nvidia reportedly pauses AI chip shipments to China",
       "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
@@ -321,6 +451,36 @@
       "datetime": "2026-12-15T15:11:14.000Z",
       "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
       "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
+    },
+    {
+      "category": "student",
+      "title": "জাতীয় বিশ্ববিদ্যালয়ের নিয়োগ প্রক্রিয়া সংক্রান্ত তথ্য চায় সংসদীয় কমিটি",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: জাতীয় বিশ্ববিদ্যালয়ের অনলাইন নিয়োগ প্রক্রিয়া এবং গত ২৬ বছরে বিভিন্ন পদে জনবল নিয়োগের তথ্য জানতে চায় শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটি। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকে বিষয়টি আলোচনার জন্য রাখা হয়েছে। সোমবার (১৪ ডিসেম্বর)",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T14:59:24.000Z",
+      "url": "https://shikshasangbad.com/university/national/29308/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Songsodio-isthai-comitte-Shikshasangbad-1.webp"
+    },
+    {
+      "category": "student",
+      "title": "বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য জাকির হোসেন",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: বগুড়া বিশ্ববিদ্যালয়ের নতুন উপাচার্য হিসেবে নিয়োগ পেয়েছেন ঢাকা বিশ্ববিদ্যালয়ের প্রাণরসায়ন ও অণুপ্রাণ বিজ্ঞান বিভাগের অধ্যাপক ড. মো. জাকির হোসেন হাওলাদার। আগামী চার বছর অথবা অবসরে যাওয়ার আগ পর্যন্ত, এর মধ্যে যেটি আগে ঘটে, তিনি এ দায়িত্ব পালন করবেন। মঙ্গলবার ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T14:58:49.000Z",
+      "url": "https://shikshasangbad.com/university/public/29306/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Bogura-2.webp"
+    },
+    {
+      "category": "student",
+      "title": "এমপিও শিক্ষক বদলি: মন্ত্রণালয়ের সর্বশেষ অবস্থান জানতে চায় সংসদীয় কমিটি",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: এমপিওভুক্ত বেসরকারি শিক্ষাপ্রতিষ্ঠানের শিক্ষক-কর্মচারীদের সর্বজনীন বদলি কার্যক্রমের সর্বশেষ অবস্থা জানতে চেয়েছে শিক্ষা মন্ত্রণালয়-সম্পর্কিত জাতীয় সংসদের স্থায়ী কমিটি। আগামী ২২ ডিসেম্বর অনুষ্ঠিতব্য কমিটির তৃতীয় বৈঠকে এ বিষয়ে মন্ত্রণালয়কে অবহিত করার জন্য আলো",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T14:49:59.000Z",
+      "url": "https://shikshasangbad.com/secondary/29307/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-4-1.webp"
     },
     {
       "category": "ai",
@@ -641,26 +801,6 @@
       "datetime": "2026-12-14T10:00:00.000Z",
       "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600"
-    },
-    {
-      "category": "ai",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-14",
-      "datetime": "2026-12-13T21:51:05.000Z",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024"
-    },
-    {
-      "category": "ai",
-      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-13",
-      "datetime": "2026-12-13T16:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800"
     }
   ]
 }
