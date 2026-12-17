@@ -1,7 +1,57 @@
 {
-  "fetchedAt": "2026-12-17T18:43:07.819Z",
+  "fetchedAt": "2026-12-17T19:29:14.156Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
+      "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Depa",
+      "source": "The Decoder",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:25:53.000Z",
+      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/10/cybersecurity_kraken-1.png"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic adds live translation and more voice controls to its AI chatbot",
+      "summary": "Chat with Claude in more languages or quickly dictate text in this update.",
+      "source": "Engadget",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:05:41.000Z",
+      "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
+      "image": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
+      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:56:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "ai",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explo",
+      "source": "The Verge · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:53:08.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,14.979948757937,100,70.040102484126"
+    },
+    {
+      "category": "ai",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "source": "WIRED · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:42:51.000Z",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
+    },
     {
       "category": "ai",
       "title": "Anthropic publishes hundreds of AI-generated biology hypotheses",
@@ -54,13 +104,23 @@
     },
     {
       "category": "student",
-      "title": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে",
-      "summary": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে প্রথম আলো",
-      "source": "প্রথম আলো",
+      "title": "কেনিয়ায় অ্যানথ্রাক্সে আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, ভর্তি ২০",
+      "summary": "কেনিয়ায় অ্যানথ্রাক্সে আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, ভর্তি ২০ https://www.dailysakalbela.com/",
+      "source": "https://www.dailysakalbela.com/",
       "date": "2026-12-18",
-      "datetime": "2026-12-17T18:06:56.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RjRkTzQ1MkxIcHJLNFJtTDNua21wNWZTaFoybkVlOFFzcEpKVnhBTTVSZWhjSElYSlpzdmxEeXQ0NzdFSG1sYmh3bjNzV2pTeDdyVWRVNi1oMGlEWFZkcmRJQU51OW5z0gF2QVVfeXFMUDl6VWlnZ2o3YVBONENxczVsLVdDNHBwdkZpWGhZdEhWTUo4b3BfTGlONXNGUHRMOWtKYUdQY2pyOTFKWXVZZHM1N0t4elpkX3N4TWhraWZaMUlNWXdNVlNDYnVNazJ2ZzZaN2xEclJQNzNmMXgtUQ?oc=5",
-      "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2F6jdlai1s%2F2.%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%8F%E0%A6%86%E0%A6%87-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8-%E0%A6%87%E0%A6%A8%E0%A6%AB%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%95-2.png?rect=0%2C80%2C1536%2C864&w=1200&ar=16%3A9&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1"
+      "datetime": "2026-12-17T18:08:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmlLNDFieXM0bjh6QnZMVW5qYmFBNjFOZjhuN2NxdFlEUjhpZmhiWmRrTUgwMEJpRUFwQWxteGg0ano3dHZaaUxFdzV0Rk03QWFrU2xnLTlkckxPUjI4RzlOVGlyZ1ZJMVFkVTFndEZKWG02SS1DWVFNNGVFUEQ4MjNiNXFvR01XaV9idENGQWpfWW45OGd3VWtXT3ZYZExnR3MxSDI2LUlnSXl2YzZXVU1LS0tCdGtmOWxR?oc=5",
+      "image": "https://www.dailysakalbela.com/assets/images/post/1797496810Qj13btJb.webp"
+    },
+    {
+      "category": "student",
+      "title": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’",
+      "summary": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’ bdnews24.com",
+      "source": "bdnews24.com",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:06:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeTNhbTZFbjNSc0FOT0lmWk1UOV9ZVHBFSFlYWjBxVHR4VXVfRk4zSEFBeXNlRlNnT0I5MzhPM0hFaXFESHlVUVdDVEhLMDM4dmRsNUxR?oc=5",
+      "image": "https://media.assettype.com/bdnews24/2026-12-17/vya1t9ja/Komol-dadar-pathshalathumb17122026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
     },
     {
       "category": "ai",
@@ -143,16 +203,6 @@
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/dnk9jqx3/Teachers-Network.jpg"
     },
     {
-      "category": "student",
-      "title": "Leveraging families as assets in promoting secondary school success in Bangladesh",
-      "summary": "Leveraging families as assets in promoting secondary school success in Bangladesh Brookings",
-      "source": "Brookings",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:47:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjY1LUREU0NqVkVLd2hJZmNjYmlQOEFvRHNnM1VBdHRWUWF5WXRZRFk2RlFhUHc4WHhqeXRiYmRPZmZaR01LQjlKMmZOcVFXOHJVZ21yc1dUdHFNRXA0Y0xpU1BLZ2hMSlpLN2RQay1xRU9vWHV4S1B5WkhTckhNdFhmTU5BTXhJcHhQcFNmdUYwN205bmZiS0RpM1ZETWRDblROd0h2UnNSME9odE9yaFg1ajFvMFEz?oc=5",
-      "image": "https://www.brookings.edu/wp-content/uploads/2026/12/change-sprints-family-engagement-vid-bangladesh.jpg"
-    },
-    {
       "category": "ai",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
@@ -191,16 +241,6 @@
       "datetime": "2026-12-17T17:27:29.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hUW1NT2w4NzVHbmtmQ1Jtc0JfSEpyNXFrSFRuT1V0cTZVdkRwRkI2UlhBRmc1RkE0T0J4c2Y1MWNIc3pZNHd2VkRVd0dnaVZ4Z0tfOXR1a3pjVEVHcHRCMg?oc=5",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/13.webp"
-    },
-    {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
-      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:26:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
     },
     {
       "category": "student",
@@ -363,6 +403,16 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg"
     },
     {
+      "category": "student",
+      "title": "ইউরোপে পড়ুন বিনা খরচে: রোমানিয়া সরকারি বৃত্তি ২০২৬",
+      "summary": "ইউরোপে পড়ুন বিনা খরচে: রোমানিয়া সরকারি বৃত্তি ২০২৬ ঢাকা ডায়েরি",
+      "source": "ঢাকা ডায়েরি",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:55:22.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdV9Ua0lXNkE0bWJkQzBtUkJCSmR5SHBQMDRmQk02bS1JX19DQmNBaUZBYVFhZ3R3cHktWWVGVTJyU3ZwQ1pKY2R1aDl5bXZQUEZBRE1PVGV5TEswcDYxaWs4VEVOcDhFRG45WXBBRlBKQ3Vwb193RGVXMHBLZHJnSmhBdGxOb0JLQWd4c0F5aFZxUFBTNzNQcQ?oc=5",
+      "image": "https://thedhakadiary.com/storage/combined/combined_1790294975_6ab5bbbf43dae.jpg"
+    },
+    {
       "category": "ai",
       "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
       "summary": "Because gamers really need AI tips on demand.",
@@ -381,16 +431,6 @@
       "datetime": "2026-12-17T15:43:11.000Z",
       "url": "https://shikshasangbad.com/university/public/29481/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/BOU.webp"
-    },
-    {
-      "category": "student",
-      "title": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় বন্ধ থাকবে সিসি ক্যামেরা",
-      "summary": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় বন্ধ থাকবে সিসি ক্যামেরা ডক্টর টিভি",
-      "source": "ডক্টর টিভি",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:22:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVFnYnJNTUx5RDQ0bmNiM3RacEdLYlpaNDNOZUFHQVdHVnNUYVl1TzNoWlJEeG9TaHJwZjJSYnpMUjl3SkF2R0I0UG4ybnBXMHVlcmJKX0F6Ul9xM3V4WGpmQ2txNWJFRjc1eXFWNjdWX0xkLW05RjgxbWpWZGgwWXJEZUgwSkx4TXVF?oc=5",
-      "image": "https://doctortv.net/storage/media/news/featured/n0ZZS6bHyBZBSI7QKghvNThIrC4ZzAiHhQolMZR3.jpg"
     },
     {
       "category": "ai",
@@ -461,16 +501,6 @@
       "datetime": "2026-12-17T14:30:22.000Z",
       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষা, কৃষি, পানি ও রেলসেবায় প্রায় ৮০ কোটি ডলার দিচ্ছে এডিবি",
-      "summary": "আজ বৃহস্পতিবার ঢাকায় বাংলাদেশ সরকার ও এডিবির মধ্যে এ বিষয়ে চারটি ঋণচুক্তি সই হয়েছে।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:30:00.000Z",
-      "url": "https://www.prothomalo.com/business/economics/cf79ouspgd",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-03-27/w04xwr7m/a654548d2b1d82967c865be8df3dd270_5cfbe2ca82565.jpg"
     },
     {
       "category": "ai",
@@ -561,16 +591,6 @@
       "datetime": "2026-12-17T11:45:00.000Z",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
-      "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatb",
-      "source": "The Decoder",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T10:49:51.000Z",
-      "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png"
     },
     {
       "category": "ai",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-16T17:39:53.000Z",
       "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
-      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T17:27:15.000Z",
-      "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Gmail won’t let you ‘Send as’ another email address anymore – but there’s a workaround",
-      "summary": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T16:57:43.000Z",
-      "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg"
     }
   ]
 }
