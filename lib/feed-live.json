@@ -1,7 +1,17 @@
 {
-  "fetchedAt": "2026-12-17T22:41:23.973Z",
+  "fetchedAt": "2026-12-17T23:14:41.059Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "এক দিনে হামে আরও ৩ মৃত্যু, হাসপাতালে ভর্তি হলো ৮৮৫ শিশু",
+      "summary": "এক দিনে হামে আরও ৩ মৃত্যু, হাসপাতালে ভর্তি হলো ৮৮৫ শিশু Eimattro",
+      "source": "Eimattro",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T22:41:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RM09oRktlRzMxbkEyVHBQSHJRY3RVRXMwenFoUUo1d2VTTkVLVFFqX3dlQXVCQXFYR1hMeENqWTd1bW90enpuZmlIYzZrc3B2RmdyMllpdjhIWlYwZzhuZ21n?oc=5",
+      "image": "https://api.eimattro.com/uploads/030a4807-2358-4bda-a1b3-69096e7cce91.jpg"
+    },
     {
       "category": "student",
       "title": "শিক্ষা, কৃষি, রেল ও পানিতে এডিবির ৭৯৫ মিলিয়ন ডলারের ঋণচুক্তি সই হলো",
@@ -171,16 +181,6 @@
       "datetime": "2026-12-17T19:55:52.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CNWluU01NTmxlbWtSYUtHZnFHOU8xNnJxV0JNTFUxRjQzelh6bGE2UUI2X2UyU3BXTkNWNkx2bmtkNVpScHV0VklFRDBObWUzMmhWWXY2bDBLMlBuZUxKWk13?oc=5",
       "image": "https://api.eimattro.com/uploads/dda07bb5-d63b-4110-a27d-98bbfba01fe3.jpg"
-    },
-    {
-      "category": "student",
-      "title": "কাল মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা, ৯৩ হাজার ৫১৯ পরীক্ষার্থীর লড়াই আসনপ্রতি সাতজনের",
-      "summary": "কাল মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা, ৯৩ হাজার ৫১৯ পরীক্ষার্থীর লড়াই আসনপ্রতি সাতজনের Eimattro",
-      "source": "Eimattro",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T19:55:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKV1JhZ2ZfemlYY3BVVVRhWlhsaFBEUEJyMnlVTXVWbkJJVlY0ay14X0pvblMtdklYWTk5R2Vzbjh5dVpzQ19fcTg0Wm53a3lxbll3WkFWSDJCam81QUlkdnVB?oc=5",
-      "image": "https://api.eimattro.com/uploads/47ab1cf2-4bb0-4fff-9cf2-6f2e0a848685.jpg"
     },
     {
       "category": "ai",
@@ -363,16 +363,6 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2207848015.jpg"
     },
     {
-      "category": "student",
-      "title": "পুনঃভর্তি ফি ও সহায়ক বইয়ের বিরুদ্ধে কুমিল্লায় অনশন",
-      "summary": "পুনঃভর্তি ফি ও সহায়ক বইয়ের বিরুদ্ধে কুমিল্লায় অনশন শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:52:29.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04d0k1U1BZZmp0ZDlLMVB6MEJIbDVvNllCeFZNSDFjanlvT1gwV1RabnRRX2JrS2llSFJWLVhDLWhRTW5RZXVxWTFGUmw4WWxOV05iMkd3?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/cumilla.webp"
-    },
-    {
       "category": "ai",
       "title": "Your favorite Android launchers just lost Google Discover – possibly for good",
       "summary": "Lawnchair, Smart Launcher, Nova Launcher, and Hyperion Launcher all appear affected. Here’s how you can still access Discover on Android.",
@@ -403,16 +393,6 @@
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Jahangirnagar-UNI.webp"
     },
     {
-      "category": "student",
-      "title": "Leveraging families as assets in promoting secondary school success in Bangladesh",
-      "summary": "Leveraging families as assets in promoting secondary school success in Bangladesh Brookings",
-      "source": "Brookings",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:47:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjY1LUREU0NqVkVLd2hJZmNjYmlQOEFvRHNnM1VBdHRWUWF5WXRZRFk2RlFhUHc4WHhqeXRiYmRPZmZaR01LQjlKMmZOcVFXOHJVZ21yc1dUdHFNRXA0Y0xpU1BLZ2hMSlpLN2RQay1xRU9vWHV4S1B5WkhTckhNdFhmTU5BTXhJcHhQcFNmdUYwN205bmZiS0RpM1ZETWRDblROd0h2UnNSME9odE9yaFg1ajFvMFEz?oc=5",
-      "image": "https://www.brookings.edu/wp-content/uploads/2026/12/change-sprints-family-engagement-vid-bangladesh.jpg"
-    },
-    {
       "category": "ai",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
@@ -431,26 +411,6 @@
       "datetime": "2026-12-17T17:41:20.000Z",
       "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png"
-    },
-    {
-      "category": "student",
-      "title": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, প্রতি আসনের বিপরীতে লড়বেন ১৬ জন",
-      "summary": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, প্রতি আসনের বিপরীতে লড়বেন ১৬ জন শিক্ষাবার্তা ডট কম",
-      "source": "শিক্ষাবার্তা ডট কম",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:36:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Mdm5aWnZ4ck9SZmRtajJmRlNTamhPMzM5Z294THhnc3dkSGNIOHN2MTBHSzUyS01NNWlsQ0NrRjZDVHMyM0cw?oc=5",
-      "image": "https://shikshabarta.com/wp-content/uploads/2024/12/stude.jpg"
-    },
-    {
-      "category": "student",
-      "title": "বিশ্ববিদ্যালয়ে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠা করবে ইউজিসি",
-      "summary": "বিশ্ববিদ্যালয়ে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠা করবে ইউজিসি শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:27:29.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hUW1NT2w4NzVHbmtmQ1Jtc0JfSEpyNXFrSFRuT1V0cTZVdkRwRkI2UlhBRmc1RkE0T0J4c2Y1MWNIc3pZNHd2VkRVd0dnaVZ4Z0tfOXR1a3pjVEVHcHRCMg?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/13.webp"
     },
     {
       "category": "student",
@@ -801,6 +761,46 @@
       "datetime": "2026-12-16T22:01:11.000Z",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:48:54.000Z",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+    },
+    {
+      "category": "ai",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "source": "WIRED · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:45:00.000Z",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:40:00.000Z",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:38:07.000Z",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
     }
   ]
 }
