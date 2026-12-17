@@ -12,6 +12,8 @@ import { supabase } from "@/lib/supabase";
 import { safeUrl } from "@/lib/content";
 import { courses } from "@/lib/site-data";
 import { track } from "@/lib/track";
+import Leaderboard from "@/components/Leaderboard";
+import { pointsForActivity } from "@/lib/points";
 
 const BN = ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"];
 function toBn(n: number | string): string {
@@ -301,6 +303,13 @@ export default function AccountPage() {
         return;
       }
       setUser(u);
+      try {
+        const today = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
+        if (localStorage.getItem("st_login_points_day") !== today) {
+          localStorage.setItem("st_login_points_day", today);
+          track("login", { provider: u.app_metadata?.provider || "email" });
+        }
+      } catch { /* পয়েন্ট না গেলেও পেজ চলবে */ }
       load(u)
         .then(() => {
           if (alive) setStatus("ready");
@@ -418,6 +427,10 @@ export default function AccountPage() {
   }
   const doneCount = courses.filter((_, ci) => !!mergedCourseProg["c" + ci]).length;
   const shownRows = filterRows(rows, filter);
+  const myPoints = rows.reduce(
+    (sum, r) => sum + pointsForActivity(r.action, r.detail || {}),
+    0,
+  );
 
   return (
     <section className="mx-auto max-w-[1080px] py-10">
@@ -430,6 +443,8 @@ export default function AccountPage() {
       {status === "loading" && (
         <p className="py-10 text-center text-muted">লোড হচ্ছে…</p>
       )}
+
+      {status !== "loading" && <Leaderboard myId={user?.id ?? null} />}
 
       {status === "signed-out" && (
         <div className="glass rounded-[20px] p-8 text-center">
@@ -487,7 +502,7 @@ export default function AccountPage() {
           </div>
 
           {/* পরিসংখ্যান */}
-          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+          <div className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
             <div className="glass rounded-[16px] px-4 py-3.5">
               <div className="text-[13px] text-muted">মোট কাজ</div>
               <div className="mt-0.5 text-[28px] font-extrabold">{toBn(rows.length)}</div>
@@ -503,6 +518,10 @@ export default function AccountPage() {
             <div className="glass rounded-[16px] px-4 py-3.5">
               <div className="text-[13px] text-muted">ডাউনলোড</div>
               <div className="mt-0.5 text-[28px] font-extrabold">{toBn(nDl)}</div>
+            </div>
+            <div className="glass rounded-[16px] px-4 py-3.5">
+              <div className="text-[13px] text-muted">⭐ রেটিং পয়েন্ট</div>
+              <div className="mt-0.5 text-[28px] font-extrabold">{toBn(myPoints)}</div>
             </div>
             <div className="glass rounded-[16px] px-4 py-3.5">
               <div className="text-[13px] text-muted">পরীক্ষা জমা</div>
@@ -777,7 +796,12 @@ export default function AccountPage() {
                         <span className="text-[13px] text-muted">{L.s}</span>
                       ) : null}
                     </div>
-                    <span className="whitespace-nowrap text-[12px] text-muted">
+                    <span className="whitespace-nowrap text-right text-[12px] text-muted">
+                      {pointsForActivity(r.action, r.detail || {}) > 0 ? (
+                        <b className="block text-[13px] text-amber-700">
+                          ⭐ +{toBn(pointsForActivity(r.action, r.detail || {}))}
+                        </b>
+                      ) : null}
                       {timeAgo(r.created_at)}
                     </span>
                   </div>
