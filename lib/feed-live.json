@@ -1,7 +1,97 @@
 {
-  "fetchedAt": "2026-12-17T15:16:20.601Z",
+  "fetchedAt": "2026-12-17T15:59:01.144Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
+      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:56:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "ai",
+      "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
+      "summary": "Because gamers really need AI tips on demand.",
+      "source": "Engadget",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:52:20.000Z",
+      "url": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
+      "image": "https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ঢাকার সরকারি স্কুলে ভর্তি পরীক্ষা শুরু, তিন দিনে তিন গ্রুপে পরীক্ষা",
+      "summary": "ঢাকার সরকারি স্কুলে ভর্তি পরীক্ষা শুরু, তিন দিনে তিন গ্রুপে পরীক্ষা Eimattro",
+      "source": "Eimattro",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:51:11.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5KVzMyTWJBZm9TaWkxbFF1OGJxQzFQNE9meTIteHNmTjNPdTlMcmpCdUhXR0Nyd1EyWTkyZUI4dDBQVXJwdE13QlJ1T1ktZXZ0azlmeTAyWkhybmdDSVM1c3p3?oc=5",
+      "image": "https://api.eimattro.com/uploads/f99c7259-35c0-44fe-8073-0791b29c4588.jpg"
+    },
+    {
+      "category": "student",
+      "title": "নতুন উপাচার্যকে ঘিরে বাউবিতে পরিচিতি সভা",
+      "summary": "শিক্ষা সংবাদ, ঢাকা: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের (বাউবি) নবনিযুক্ত উপাচার্য অধ্যাপক ড. মুহাম্মদ মেজবাহ্-উল-ইসলামের সাথে বিশ্ববিদ্যালয়ের শিক্ষক, কর্মকর্তা ও কর্মচারীদের এক পরিচিতি ও মতবিনিময় সভা অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বাউবি কেন্দ্রীয় সম্মেলন ও প্রশিক্ষণ কেন",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:43:11.000Z",
+      "url": "https://shikshasangbad.com/university/public/29481/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/BOU.webp"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষায় প্রতি আসনের বিপরীতে লড়বেন ১৬ জন",
+      "summary": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষায় প্রতি আসনের বিপরীতে লড়বেন ১৬ জন এখন টিভি",
+      "source": "এখন টিভি",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:37:27.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BZHh5cnpQS19WUzE4eWFwNU41aXdSZTlxWlVYTUROV0xUMnVJRHdnZHhXRHFhTTZYX0JWWlJMUS1BSUFLQWlzY2R2Sk4ydm12OExhQVVpUjZUMFlTT3BnNQ?oc=5",
+      "image": "https://images.ekhon.tv/Medical%20Exam-1-1200x630.webp"
+    },
+    {
+      "category": "ai",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:21:16.000Z",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
+    },
+    {
+      "category": "student",
+      "title": "শিক্ষায় আগ্রহ বাড়াতে শিশুদের হাতে স্কুল ব্যাগ তুলে দিল ওয়ার্ল্ড ভিশন",
+      "summary": "শিক্ষা সংবাদ, ঢাকা: শিশুদের লেখাপড়ায় উদ্বুদ্ধ করা ও শিক্ষাপ্রতিষ্ঠানে অংশগ্রহণ বৃদ্ধির লক্ষ্যে ওয়ার্ল্ড ভিশন বাংলাদেশ’র আয়োজনে ৯ শতাধিক শিশুর মাঝে স্কুল ব্যাগ বিতরণ কার্যক্রমের উদ্বোধন করা হয়েছে। প্রথম দিন ১০০ শিশুর হাতে ব্যাগ তুলে দেওয়া হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টা",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:21:05.000Z",
+      "url": "https://shikshasangbad.com/others/29478/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/bag.webp"
+    },
+    {
+      "category": "ai",
+      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searche",
+      "source": "The Decoder",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:19:58.000Z",
+      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় সিসি ক্যামেরা বন্ধ রাখার নির্দেশ",
+      "summary": "মেডিকেল ও ডেন্টাল ভর্তি পরীক্ষায় সিসি ক্যামেরা বন্ধ রাখার নির্দেশ karatoa.com.bd",
+      "source": "karatoa.com.bd",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:13:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YV2Z2M1lySWVGakZvb1pqWVZkdkRQTVB5V1FJS1NOSkhiczlHU01UV19TX0ZmSTFmekNSVDZMSWk5UzRuY0o1N1NmbW5Zb0FNbk93TWtB?oc=5",
+      "image": "https://www.dailykaratoa.com/watermarked?source=images/2026-12/medi_1797520401.jpg"
+    },
     {
       "category": "student",
       "title": "উৎসবমুখর পরিবেশে কুড়িগ্রামে কিন্ডারগার্টেন বৃত্তি পরীক্ষা",
@@ -21,6 +111,16 @@
       "datetime": "2026-12-17T15:06:45.000Z",
       "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/Pi-1-Robot-Cutting.png"
+    },
+    {
+      "category": "ai",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte",
+      "source": "The Verge · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:00:00.000Z",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
     },
     {
       "category": "student",
@@ -63,6 +163,16 @@
       "image": "https://shikshabarta.com/wp-content/uploads/2024/11/ssc.jpg"
     },
     {
+      "category": "student",
+      "title": "শিক্ষার্থীরা পাস না করলে শিক্ষকদের বেতন নিয়ে প্রশ্ন শিক্ষামন্ত্রীর",
+      "summary": "শিক্ষা সংবাদ, ডেস্ক: কোনো শিক্ষাপ্রতিষ্ঠানে একজন শিক্ষার্থীও পরীক্ষায় পাস না করলে সেখানে কর্মরত শিক্ষক-কর্মচারীদের বেতন নেওয়ার যৌক্তিকতা নিয়ে প্রশ্ন তুলেছেন শিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন। দায়িত্ব পালন না করে বেতন নেওয়া নৈতিকতার বিষয় উল্লেখ করে তিনি প্রশ্ন করেছেন, কোনো প্",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T14:35:37.000Z",
+      "url": "https://shikshasangbad.com/university/national/29469/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/edu-pm-1-1.webp"
+    },
+    {
       "category": "ai",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
@@ -81,16 +191,6 @@
       "datetime": "2026-12-17T14:30:00.000Z",
       "url": "https://www.prothomalo.com/business/economics/cf79ouspgd",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-03-27/w04xwr7m/a654548d2b1d82967c865be8df3dd270_5cfbe2ca82565.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
-      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:26:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
     },
     {
       "category": "student",
@@ -115,6 +215,16 @@
     {
       "category": "student",
       "title": "এমবিবিএস-বিডিএস ভর্তি পরীক্ষা আগামীকাল, মানতে হবে যেসব নির্দেশনা",
+      "summary": "এমবিবিএস-বিডিএস ভর্তি পরীক্ষা আগামীকাল, মানতে হবে যেসব নির্দেশনা শিক্ষা সংবাদ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T14:11:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EeVJxV096NXJOaVZ1enc2MTN5Sk5LSTVUcTN6Z0pxZEtRd0syNGNDUndlX1BRVG9WZWdrZGRnX3dMYlBkWlNNWHRjcDNmOW1oUTdHelhnU2tNSEp2VlhIbHM0UnZyVmhhZFlNQXZyaHBFVmZ5?oc=5",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/medical-1.webp"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল ভর্তি পরীক্ষা শুক্রবার, পরীক্ষার্থীদের জন্য ৫ নির্দেশনা",
       "summary": "শিক্ষা সংবাদ, ঢাকা: ২০২৬-২৭ শিক্ষাবর্ষের এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা অনুষ্ঠিত হবে শুক্রবার (১৮ ডিসেম্বর)। এদিন সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত চলবে এ পরীক্ষা। সুষ্ঠু ও শান্তিপূর্ণ পরিবেশে পরীক্ষা সম্পন্ন করতে পরীক্ষার্থী ও অভিভাবকদের জন্য পাঁচটি নির্দেশনা দিয়েছে স্ব",
       "source": "শিক্ষা সংবাদ",
       "date": "2026-12-17",
@@ -174,26 +284,6 @@
     },
     {
       "category": "student",
-      "title": "একযোগে ২২ জেলা প্রাথমিক শিক্ষা কর্মকর্তাকে বদলি",
-      "summary": "একযোগে ২২ জেলা প্রাথমিক শিক্ষা কর্মকর্তাকে বদলি Daily Naya Diganta",
-      "source": "Daily Naya Diganta",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:35:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VMktLbjk4ZjJUSl9WanFmZXcxYUh2MnRnNTFKUF9JRUZkcVRHQzNGMXcySFVxUWl5cFpEVXl3cjZma19KX2dqS1VPZEtEMEJ0VkY0MHBkTnBNQWdjOEFJ?oc=5",
-      "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1797514524_12783a21ae9e50b07c99.webp"
-    },
-    {
-      "category": "student",
-      "title": "এবার ২২ জেলা প্রাথমিক শিক্ষা কর্মকর্তাকে বদলি",
-      "summary": "এবার ২২ জেলা প্রাথমিক শিক্ষা কর্মকর্তাকে বদলি Ekushey TV",
-      "source": "Ekushey TV",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:32:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YTWUtS3JYYjd6Y0hXdDVGNDRTMmEyenYxbGNod1J5U1J1VDBDelhtVjNRVVE1ZFZwUGxubFNfemZIRHBQREdSMTVNbDN2X1lScFRDQkhhZWItTWd5SVNrb0ZhX1REdw?oc=5",
-      "image": "https://www.ekushey-tv.com/media/imgAll/2020June/11-2612171332.jpg"
-    },
-    {
-      "category": "student",
       "title": "বিজয় দিবস উপলক্ষে স্কুলশিক্ষার্থীদের নিয়ে কুইজ প্রতিযোগিতা",
       "summary": "প্রতিযোগিতায় বিদ্যালয়ের নার্সারি থেকে চতুর্থ শ্রেণি পর্যন্ত শিক্ষার্থীরা অংশগ্রহণ করে। বিভিন্ন প্রশ্নের মাধ্যমে শিক্ষার্থীদের বাংলাদেশের স্বাধীনতা, মহান মুক্তিযুদ্ধ, জাতীয় ইতিহাস ও বিজয় দিবস সম্পর্কে জ্ঞান যাচাইয়ের সুযোগ তৈরি করা হয়। ছোট ছোট শিক্ষার্থীদের স্বতঃস্ফূর্ত অংশগ্",
       "source": "প্রথম আলো",
@@ -211,26 +301,6 @@
       "datetime": "2026-12-17T13:30:00.000Z",
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "student",
-      "title": "ADB, Bangladesh sign $795.19m loan deals for education, agriculture",
-      "summary": "ADB, Bangladesh sign $795.19m loan deals for education, agriculture Bangladesh Post",
-      "source": "Bangladesh Post",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:28:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3hCQVdTRjB2cXNpYlgyN2FOMlY0LWRIaFZlRWQ3M09qOWZtbW9jYUx1M2RQOElzTUREUFoxOFlYWEdrNXY1bkRaME91NE1sZjJKYVhZQlJIZ0RtNGl5RUdndFh6Y1U2NkFLYjVnTFA5RWxzLUg5SzJRUzRyUGx2WEg2UF9rd1dJTmVhbW5FbVpPWnkyYVRFcU8xbkJyckdTSi1xZXF0SQ?oc=5",
-      "image": "https://bangladeshpost.net/webroot/uploads/featureimage/2026-12/6b23b1af184b6.jpg"
-    },
-    {
-      "category": "student",
-      "title": "দুই বিসিএসে প্রশাসন ক্যাডারে সুপারিশ, শিক্ষা ক্যাডারে ১০ম বানিয়াচংয়ের বাঁধন",
-      "summary": "দুই বিসিএসে প্রশাসন ক্যাডারে সুপারিশ, শিক্ষা ক্যাডারে ১০ম বানিয়াচংয়ের বাঁধন সিলেট ভয়েস",
-      "source": "সিলেট ভয়েস",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:22:42.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQd09qVHJWaEhocmVrNVoyMWx5SzNCb0s3RU9HWjFFbDE0eHpmZ1ViVFktNDF0QW84THJ3cU5ycEJJRWhlMmpJQy0waTA4ek9KcFE?oc=5",
-      "image": "https://sylhetvoice24.com/storage/18180/IMG_20261217_190324_19.webp"
     },
     {
       "category": "student",
@@ -323,26 +393,6 @@
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Asian-Development-Bank-Shikshasangbad.jpg"
     },
     {
-      "category": "student",
-      "title": "জাবি শিক্ষার্থী পিয়াস হত্যা, আদালতে স্বীকারোক্তি রুমমেটের",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: রাজধানীর মোহাম্মদপুরে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের শিক্ষার্থী আবদুল্লাহ আল এহতাশিমুল হক পিয়াস (২৮) হত্যার ঘটনায় তার রুমমেট সাজ্জাদ (২৮) আদালতে স্বীকারোক্তিমূলক জবানবন্দি দিয়েছেন। হত্যাকাণ্ডের পর মরদেহ ফ্ল্যাটে রেখেই তিন দিন সেখানে অবস্থান করেন তিনি। বৃহস্পতিব",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T12:16:54.000Z",
-      "url": "https://shikshasangbad.com/university/public/29458/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/jabi.webp"
-    },
-    {
-      "category": "student",
-      "title": "৩১ ডিসেম্বরের মধ্যে বদলি ও শিক্ষক নিয়োগের বিজ্ঞপ্তির পরিকল্পনা",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: বেসরকারি শিক্ষাপ্রতিষ্ঠানে কর্মরত শিক্ষকদের বদলির দাবিতে আন্দোলন ও অনশন প্রসঙ্গে শিক্ষামন্ত্রী আ ন ম এহছানুল হক মিলন বলেছেন, বদলি শিক্ষকদের অধিকার নয়। এনটিআরসিএতে আবেদনের সময় প্রার্থীদের দেওয়া পাঁচটি পছন্দের ভিত্তিতেই তাঁদের নিয়োগ দেওয়া হয়েছে। তবে দূরবর্তী",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T12:11:00.000Z",
-      "url": "https://shikshasangbad.com/secondary/29459/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/10/milon.webp"
-    },
-    {
       "category": "ai",
       "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
       "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script faile",
@@ -394,7 +444,7 @@
     },
     {
       "category": "ai",
-      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
       "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
       "source": "WIRED · AI",
       "date": "2026-12-17",
@@ -654,16 +704,6 @@
     },
     {
       "category": "ai",
-      "title": "AI isn't killing US jobs yet, Anthropic says",
-      "summary": "Four years after large language models broke through, a new economic analysis from Anthropic paints a mixed picture. Productivity is growing faster in industries with high exposure to AI, while unemployment and wages show little change. But beneath the surface, job roles, hiring ",
-      "source": "The Decoder",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T17:18:58.000Z",
-      "url": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_head_workers.png"
-    },
-    {
-      "category": "ai",
       "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
       "summary": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
       "source": "Engadget",
@@ -751,46 +791,6 @@
       "datetime": "2026-12-16T14:00:00.000Z",
       "url": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2184591236.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "How a ChatGPT trend sparked 2026’s biggest internet traffic spike – and exposed a darker shift",
-      "summary": "Are you talking to ChatGPT about your personal life?",
-      "source": "ZDNet · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T14:00:00.000Z",
-      "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
-      "source": "MIT Technology Review",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T14:00:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600"
-    },
-    {
-      "category": "ai",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T14:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
-    },
-    {
-      "category": "ai",
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
-      "source": "MIT Technology Review",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T13:30:00.000Z",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600"
     },
     {
       "category": "student",
