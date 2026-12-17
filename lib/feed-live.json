@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-17T23:14:41.059Z",
+  "fetchedAt": "2026-12-17T23:49:58.920Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
+      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T23:26:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "student",
+      "title": "এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা আজ",
+      "summary": "এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা আজ দৈনিক আজাদী",
+      "source": "দৈনিক আজাদী",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T23:20:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPNDVrR0JYNkpjZEVPdVR1MUduT0hLZmVfRWtqbVNXRXpFblV6Q0NmQWVFaDBpUl9QLXFpVzVwTWxENDhydmRqMlNzY2dVZnJzM2QtYzZuOGRZZFVidl9tQzJlSzJ2Z0xsalhBem9YVXlzd19yOXN2dVRsUHFPNEdXR05zd2JnWkcwOF93WERhd0NmU2ZwT1NQWkFCcDRCWkpCa3ZvdmJ2YWoyckpoVXlldXZLVDlic1FWSHAtVVN1cTVEY3A5Ulg3RE4yeTByYks2dTFKRUlVaWgyVW5nUmdfQ0YxQnc5NWR5dWV6MzBhMFN3UTU5UnZFY2ZLMk9iRHJRZkg5T04wWG9BTlJfVnVyRDQ2NjQ3eTYzNkhpeWxZczMtQzVKVEpkU2lRbmZpeV9FRXd5SDRHNm9FdDROVl9fMHpn?oc=5",
+      "image": "https://dainikazadi.net/wp-content/uploads/2026/12/MBBS-exam.jpg"
+    },
     {
       "category": "student",
       "title": "এক দিনে হামে আরও ৩ মৃত্যু, হাসপাতালে ভর্তি হলো ৮৮৫ শিশু",
@@ -41,16 +61,6 @@
       "datetime": "2026-12-17T21:56:52.000Z",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWdmWFMwZDVGWE9MNjhKZ1EzbHJ2WFA2Z2NkNmREZWU1OWx6SDI5ODNnQU5mVm9ISE1xSnVZWnBzOHlTWmhqdENvdzFyU3BpUm5lbWJpbG4wOXk1Uy1vdHhHT0JuNERZMkNrcnlnSTE2NUhrZWZCTGtodEF4TW95WFhnRDI1WnFoNlhzRTBJQWM0YUFxeUlmWlZ4Y0VYWS05bGZZNXlEai1Zb1FFZ004cHRJLUI0cGQx?oc=5",
       "image": "https://newyorkvoicebangla.com/uploads/news/5583-6b245aa48a051.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
-      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T21:56:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
     },
     {
       "category": "ai",
@@ -721,16 +731,6 @@
       "datetime": "2026-12-17T04:53:24.000Z",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760"
-    },
-    {
-      "category": "ai",
-      "title": "The Justice Department was targeted in an AI-powered cyberattack",
-      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
-      "source": "Engadget",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T01:39:32.000Z",
-      "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
-      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg"
     },
     {
       "category": "ai",
