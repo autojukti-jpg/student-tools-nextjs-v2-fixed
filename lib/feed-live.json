@@ -1,7 +1,57 @@
 {
-  "fetchedAt": "2026-12-17T17:20:49.881Z",
+  "fetchedAt": "2026-12-17T17:58:41.418Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:42:57.000Z",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal R",
+      "source": "The Decoder",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:41:20.000Z",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic Launches Claude Conjectures with Grants for Lab Testing",
+      "summary": "Anthropic Launches Claude Conjectures with Grants for Lab Testing Unite.AI",
+      "source": "Unite.AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:37:21.000Z",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT19NVFdFZC1Wd2pVVUNDR0I3bjZNSWdXVU1wX0lFaV9EclVnTi1Lcm5FTC1Hb0prU0ZrajcyLUo5SDZWUHQ0UkdSNl8yNWFvZ3haMXF0Vkp1UTkyaS1JTmV1NlcxRm5zUXZUMW4yR3QtZmtqbUpTeXBHdkdidDFsbGJZTzdVRmtLY3hLNG1BNEE?oc=5",
+      "image": "https://www.unite.ai/wp-content/uploads/2026/12/anthropic-launches-claude-conjectures-with-grants-for-lab-testing.webp"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, প্রতি আসনের বিপরীতে লড়বেন ১৬ জন",
+      "summary": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, প্রতি আসনের বিপরীতে লড়বেন ১৬ জন শিক্ষাবার্তা ডট কম",
+      "source": "শিক্ষাবার্তা ডট কম",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:36:15.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5Mdm5aWnZ4ck9SZmRtajJmRlNTamhPMzM5Z294THhnc3dkSGNIOHN2MTBHSzUyS01NNWlsQ0NrRjZDVHMyM0cw?oc=5",
+      "image": "https://shikshabarta.com/wp-content/uploads/2024/12/stude.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
+      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:26:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
     {
       "category": "student",
       "title": "মেডিকেলে ভর্তির পরীক্ষায় প্রতি আসনে লড়বেন ১৬ জন",
@@ -13,14 +63,34 @@
       "image": "https://media.assettype.com/bdnews24/2026-11-25/amlqhyf5/medical_examination_test_090224_01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
     },
     {
-      "category": "student",
-      "title": "ফেনীর মহিপালে চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা : চালক নিহত",
-      "summary": "ফেনীর মহিপালে চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা : চালক নিহত Daily Chandpur Khobor",
-      "source": "Daily Chandpur Khobor",
+      "category": "ai",
+      "title": "Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry",
+      "summary": "Newsweek Sues OpenAI on Behalf of Publishers, Citing ‘Existential Threat’ to News Industry TheWrap",
+      "source": "TheWrap",
       "date": "2026-12-17",
-      "datetime": "2026-12-17T17:13:58.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQVFpkWDNkYmNuV3ctRHhfMkctczdzZVN0WmFEVWdhUDZIMm9INENtM3NTZTBCZnM5NnR0SnA5M0dldk9oZFlaTktEWG0xLXd1X1JWcVlLZEFKMVNVdjRSWjZEekhVanVXSkpBT1BDVHluTVpacVF4QThqOEFKdmlIWElvQ0hBdGxlY1ZZeExQUGZtaDdUVmZySWV3LS1wV3pjTGNTSC1QbF9KLW9OWEdac1E0N0V3N0x3NmhyZl94TkNqZnh1RlIxOE1PVEhadVVSaHhpYVB6cV85OElFZ096N2R0Rzdnb2xmNmRMdTN0U3IzcVF4S2FkLTlfd09KUGRzeWgzbWt6SWRNSVJDaHFqVkZKTmZfeVJsS1ZkNHc1Vzg0R2pJcDlwcU1WOEZsdVlCam9pMzlTY0I4a19ETWxCTmxreFlIdjU0d2NV?oc=5",
-      "image": "https://chandpurkhobor.com/wp-content/uploads/2026/12/durgotona.jpg"
+      "datetime": "2026-12-17T17:13:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanJNc25wMzFBSE9fd20tdFpWaXYyLVUzd1R2NW9kN1NFaHlqS3Q5NktHak0zTHFRdnZDX1ZSWDRvc2EzZi1vdFRuYWdxcjJEMGJrRnkxMEl0QTdNS1l2QldSbTN0WUJ2cGlhb2MwQ3dhUU9VNVZSTkdNbUo3VzVYQmJSZk9JQ0s0ZG4yYmRFalh3TDJNY1MyMEIxLWZ0dmo1Y1UxZ2syOFVLZ2ROLTJicmViVQ?oc=5",
+      "image": "https://www.thewrap.com/wp-content/uploads/2026/12/GettyImages-2305717997.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "summary": "OpenAI eyes retail investors in new job posting ahead of expected IPO CNBC",
+      "source": "CNBC",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:08:26.000Z",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVA5aHltMVEzMV96M19oY2RDUm9fU0RtcDZrODRzRGJUWEU5SUhKNnc4aVJIOU1ZNE9xYTNCTlpKbHlYd3o1NTQ1bGVpY0dWRGFqY2xQVXYyYmxDdDVDQWJXWU1tSDNLZHl0NEJxQnlyWmhKVDgwR0hGMWdTU1cxdGtUa9IBiAFBVV95cUxPU0NRZnZ6NDhiR1BmS1FpV1E2WmJxbEtXUUxwQS1YcXRMdkQ4MEo3TVVXU0ZhOHotNF82NFVzWVk4WExkSlQ3VmpERG43a3ozT0xZWVduNnQ5a2Juc1N4QjNlRWd1bUlqVFV5V0lZN2lsLWpTMW5jejVxWVRhZU5GOUdCYWVfVUFP?oc=5",
+      "image": "https://image.cnbcfm.com/api/v1/image/108571195-1797362571202-gettyimages-2310049516-kbd10411_ycuc7oss.jpeg?v=1797362628&w=1920&h=1080"
+    },
+    {
+      "category": "ai",
+      "title": "Introducing Claude Conjectures",
+      "summary": "Introducing Claude Conjectures Anthropic",
+      "source": "Anthropic",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:02:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+      "image": "https://assets.claude.com/cf14c0d1a64956bd9e98ebce5e1789946ed4b72b.jpg"
     },
     {
       "category": "ai",
@@ -54,6 +124,26 @@
     },
     {
       "category": "ai",
+      "title": "Anthropic's AI agents make tens of thousands of possible breakthroughs in biology",
+      "summary": "Anthropic's AI agents make tens of thousands of possible breakthroughs in biology Fortune",
+      "source": "Fortune",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPemdRaGplTUFPU1B5eFktY3hDSUdZNmlFbmE0SmhtdmFWbGstMFBlV0k4MVFhSzlnM1lTencxX2psM2trM1ZiRUZ0TWFRSXl3UFBETmU3c3BzRzlfd0tLSGd1VXp5eTlqYThIT0xaSmQ4cGl4YmtmWmh1LWxJbmdSbXNkZkYyblFBZnhnb2dQUm1yZkhGeDRNeURhdDFwXzVfLUtxVkpybDYwZy1sNEE?oc=5",
+      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1057975806-e1797512295741.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
+      "title": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work",
+      "summary": "Box tightens its integration with Anthropic's Claude so AI agents can handle more complex work SiliconANGLE",
+      "source": "SiliconANGLE",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVFFTbVBVRHJ0bUFJRGpMX3pWa0NRaWZiLUIwM2dUSElEeG1sS09Hd01Db1lRU3F1Qk1QaHlYNklMZC0wTVFrZDFydlBnZFVmTW5oWC1wOERvcHhxcXpFb1F6Y2VoSllJZTNBSHkzMi1Rdkh5cmJsTDJYaVVfaC1EOXEtX081X2s5S3dETFFfZ19Fc1huckw2WXJFWTBWNTlaVE9tNnQybEM1Z3JCdEFQSVZDdG9yWmlac2lwcTQzcWJaYUZ1QlF1WXl3?oc=5",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-17-11-12-08.png"
+    },
+    {
+      "category": "ai",
       "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
       "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass",
       "source": "The Decoder",
@@ -73,14 +163,14 @@
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Netrocona-1.webp"
     },
     {
-      "category": "student",
-      "title": "কিশোরগঞ্জে হাসপাতাল থেকে চুরি হওয়া নবজাতক উদ্ধার",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: কিশোরগঞ্জ ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতাল থেকে চুরি হওয়া একদিন বয়সী এক নবজাতককে উদ্ধার করেছে পুলিশ। এ ঘটনায় মীম (৩৮) নামে এক নারীকে গ্রেফতার করা হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টার দিকে কিশোরগঞ্জের পাকুন্দিয়া পৌরসভার সৈয়দগাঁও এলাকায় অভিযান চালিয়ে মী",
-      "source": "শিক্ষা সংবাদ",
+      "category": "ai",
+      "title": "OpenAI Is using AI to build its own Nvidia rival",
+      "summary": "OpenAI Is using AI to build its own Nvidia rival Yahoo Finance",
+      "source": "Yahoo Finance",
       "date": "2026-12-17",
-      "datetime": "2026-12-17T16:46:20.000Z",
-      "url": "https://shikshasangbad.com/others/29489/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Netrocona-1.webp"
+      "datetime": "2026-12-17T16:47:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM05mb0NHcDhNc2twZU4zRE5MSXBSUE5DcXJNQnNNcEZWdkhNRFlaZElBOHlaLU42Nzg2Z2JkY044UzN4UDc3Yk1jcEFjZHV2bnc2ZlZPQnZKNWlTNVp4VVFTWUlKbWppMFpqWEdOOHYySWRsS3lQNmtkWW9YcFh6a21ySGtyUTZBdVhlNmlTbjVSXzNqcHBDOTFzYw?oc=5",
+      "image": "https://s.yimg.com/lo/mysterio/api/465475cb2279cd5129a009b9595cafea7aee73bed638228b202f4e711898af2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1797526003527_2622.jpg"
     },
     {
       "category": "student",
@@ -91,16 +181,6 @@
       "datetime": "2026-12-17T16:43:19.000Z",
       "url": "https://www.prothomalo.com/bangladesh/district/6g576gi5bd",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/m8zorskk/WhatsApp-Image-2026-12-17-at-10.29.37-PM.jpeg"
-    },
-    {
-      "category": "student",
-      "title": "ম্যালেরিয়া নিয়ন্ত্রণে বড় সাফল্য বাংলাদেশের",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: ম্যালেরিয়া নিয়ন্ত্রণে উল্লেখযোগ্য সাফল্য অর্জন করেছে বাংলাদেশ। বিশ্ব স্বাস্থ্য সংস্থার (ডব্লিউএইচও) সদ্য প্রকাশিত ‘ওয়ার্ল্ড ম্যালেরিয়া রিপোর্ট ২০২৬’ অনুযায়ী, ২০১৫ সালের তুলনায় ২০২৫ সালে দেশে ম্যালেরিয়ায় আক্রান্তের হার ও মৃত্যুহার—উভয়ই অন্তত ৭৫ শতাংশ ক",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:31:32.000Z",
-      "url": "https://shikshasangbad.com/others/29487/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/WHO.webp"
     },
     {
       "category": "ai",
@@ -133,16 +213,6 @@
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/84byf1t8/gazipurdh071620261217sreepur-book-2.jpg"
     },
     {
-      "category": "student",
-      "title": "ওসমান হাদি হ/ত্যা: খু/নি/দে/র ফেরত চায় জাতীয় বিপ্লবী পরিষদ",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: ইনকিলাব মঞ্চের আহ্বায়ক শহীদ শরীফ ওসমান বিন হাদি হত্যাকাণ্ডে জড়িত ব্যক্তিদের ভারত থেকে দেশে ফিরিয়ে এনে বিচারের মাধ্যমে সর্বোচ্চ শাস্তি নিশ্চিত করার দাবি জানিয়েছে জাতীয় বিপ্লবী পরিষদ। একই সঙ্গে হাদির নিরাপত্তা নিশ্চিত করতে ব্যর্থতা এবং হত্যাকাণ্ডের পর অভিযুক্তদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:01:51.000Z",
-      "url": "https://shikshasangbad.com/others/29482/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/osman-hadi.webp"
-    },
-    {
       "category": "ai",
       "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
       "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
@@ -153,16 +223,6 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg"
     },
     {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
-      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:56:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
-    },
-    {
       "category": "ai",
       "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
       "summary": "Because gamers really need AI tips on demand.",
@@ -171,26 +231,6 @@
       "datetime": "2026-12-17T15:52:20.000Z",
       "url": "https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/",
       "image": "https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg"
-    },
-    {
-      "category": "student",
-      "title": "নতুন উপাচার্যকে ঘিরে বাউবিতে পরিচিতি সভা",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের (বাউবি) নবনিযুক্ত উপাচার্য অধ্যাপক ড. মুহাম্মদ মেজবাহ্-উল-ইসলামের সাথে বিশ্ববিদ্যালয়ের শিক্ষক, কর্মকর্তা ও কর্মচারীদের এক পরিচিতি ও মতবিনিময় সভা অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বাউবি কেন্দ্রীয় সম্মেলন ও প্রশিক্ষণ কেন",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:43:11.000Z",
-      "url": "https://shikshasangbad.com/university/public/29481/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/BOU.webp"
-    },
-    {
-      "category": "student",
-      "title": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, প্রতি আসনের বিপরীতে লড়বেন ১৬ জন",
-      "summary": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, প্রতি আসনের বিপরীতে লড়বেন ১৬ জন Ajker Patrika",
-      "source": "Ajker Patrika",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:23:47.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1iNVZaSlpnRjhBMmc5LWpLUE9jUFBUVDFRVHRCY2w1OWYxWm9RZEY2VzBmWUxibFctUjFtdEdORHNJZjhOSkl0QkRjNEN6VXJBWlpBZmdfVHNacWlhdFY4dnBB0gFnQVVfeXFMT29aay1vR0ZCdU9xY2VpN3pXV3ZjdzNkZGxZUF9GYW9KOVpoeG9Dd1R4SFZNUW5sd1NXWmZSLV9jSFpWWldab29aY1daMzRIWHFBcjRnLWcxWi1nZ1ozdW52TWJBWlJEdw?oc=5",
-      "image": "https://images.ajkerpatrika.com/original_images/bhrt-prks-3.gif"
     },
     {
       "category": "student",
@@ -211,16 +251,6 @@
       "datetime": "2026-12-17T15:21:16.000Z",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষায় আগ্রহ বাড়াতে শিশুদের হাতে স্কুল ব্যাগ তুলে দিল ওয়ার্ল্ড ভিশন",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: শিশুদের লেখাপড়ায় উদ্বুদ্ধ করা ও শিক্ষাপ্রতিষ্ঠানে অংশগ্রহণ বৃদ্ধির লক্ষ্যে ওয়ার্ল্ড ভিশন বাংলাদেশ’র আয়োজনে ৯ শতাধিক শিশুর মাঝে স্কুল ব্যাগ বিতরণ কার্যক্রমের উদ্বোধন করা হয়েছে। প্রথম দিন ১০০ শিশুর হাতে ব্যাগ তুলে দেওয়া হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টা",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:21:05.000Z",
-      "url": "https://shikshasangbad.com/others/29478/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/bag.webp"
     },
     {
       "category": "ai",
@@ -273,26 +303,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
     },
     {
-      "category": "student",
-      "title": "কর্মস্থলে অনুপস্থিতি, এনবিআরের কর্মকর্তা ইরফান চৌধুরী চাকরিচ্যুত",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: অনুমতি ছাড়াই দীর্ঘদিন কর্মস্থলে অনুপস্থিত থাকা এবং ‘পলায়ন’-এর অভিযোগ প্রমাণিত হওয়ায় জাতীয় রাজস্ব বোর্ডের (এনবিআর) এক কর্মকর্তাকে চাকরি থেকে অপসারণ করা হয়েছে। অপসারিত কর্মকর্তা হলেন- কুমিল্লার কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেটের সহকারী রাজস্ব কর্মকর্তা ইরফ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:50:33.000Z",
-      "url": "https://shikshasangbad.com/others/29476/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/NBR-Shikshasangbad.webp"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষার্থীরা পাস না করলে শিক্ষকদের বেতন নিয়ে প্রশ্ন শিক্ষামন্ত্রীর",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: কোনো শিক্ষাপ্রতিষ্ঠানে একজন শিক্ষার্থীও পরীক্ষায় পাস না করলে সেখানে কর্মরত শিক্ষক-কর্মচারীদের বেতন নেওয়ার যৌক্তিকতা নিয়ে প্রশ্ন তুলেছেন শিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন। দায়িত্ব পালন না করে বেতন নেওয়া নৈতিকতার বিষয় উল্লেখ করে তিনি প্রশ্ন করেছেন, কোনো প্",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:35:37.000Z",
-      "url": "https://shikshasangbad.com/university/national/29469/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/edu-pm-1-1.webp"
-    },
-    {
       "category": "ai",
       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
       "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
@@ -333,26 +343,6 @@
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/crllcx7u/Sir-John-Wilson-School.jpeg"
     },
     {
-      "category": "student",
-      "title": "মেডিকেল ভর্তি পরীক্ষা শুক্রবার, পরীক্ষার্থীদের জন্য ৫ নির্দেশনা",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: ২০২৬-২৭ শিক্ষাবর্ষের এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা অনুষ্ঠিত হবে শুক্রবার (১৮ ডিসেম্বর)। এদিন সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত চলবে এ পরীক্ষা। সুষ্ঠু ও শান্তিপূর্ণ পরিবেশে পরীক্ষা সম্পন্ন করতে পরীক্ষার্থী ও অভিভাবকদের জন্য পাঁচটি নির্দেশনা দিয়েছে স্ব",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:11:22.000Z",
-      "url": "https://shikshasangbad.com/health-education/medical-college/29472/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/medical-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "গোপালগঞ্জে পুকুরে ডুবে প্রাণ গেল এক বছরের শিশু ইনায়ার",
-      "summary": "গোপালগঞ্জ: গোপালগঞ্জের কোটালীপাড়ায় বাড়ির পাশে খেলতে গিয়ে পুকুরে ডুবে ইনায়া নামে এক শিশুর মৃত্যু হয়েছে। শিশুটির এমন আকস্মিক মৃত্যুতে পরিবারে নেমে এসেছে শোকের ছায়া। বৃহস্পতিবার (১৭ ডিসেম্বর) দুপুর ৩টার দিকে উপজেলার গচাপাড়া গ্রামে এ ঘটনা ঘটে। নিহত ইনায়া ওই গ্রামের ইকবাল হাওলাদারের ম",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:04:28.000Z",
-      "url": "https://shikshasangbad.com/others/29470/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Hospital-Shikshasangbad.webp"
-    },
-    {
       "category": "ai",
       "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
       "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
@@ -361,16 +351,6 @@
       "datetime": "2026-12-17T13:57:54.000Z",
       "url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg"
-    },
-    {
-      "category": "student",
-      "title": "বিজয় দিবস উপলক্ষে স্কুলশিক্ষার্থীদের নিয়ে কুইজ প্রতিযোগিতা",
-      "summary": "প্রতিযোগিতায় বিদ্যালয়ের নার্সারি থেকে চতুর্থ শ্রেণি পর্যন্ত শিক্ষার্থীরা অংশগ্রহণ করে। বিভিন্ন প্রশ্নের মাধ্যমে শিক্ষার্থীদের বাংলাদেশের স্বাধীনতা, মহান মুক্তিযুদ্ধ, জাতীয় ইতিহাস ও বিজয় দিবস সম্পর্কে জ্ঞান যাচাইয়ের সুযোগ তৈরি করা হয়। ছোট ছোট শিক্ষার্থীদের স্বতঃস্ফূর্ত অংশগ্",
-      "source": "প্রথম আলো",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:30:00.000Z",
-      "url": "https://www.bondhushava.com/activities/qxeus04s5z",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/9rvya0ln/satkhira-bs-victoey-day2.jpeg"
     },
     {
       "category": "ai",
@@ -491,16 +471,6 @@
       "datetime": "2026-12-17T09:40:09.000Z",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
-    },
-    {
-      "category": "ai",
-      "title": "Meta launches Muse Video 2 and Muse Image 2 AI models",
-      "summary": "Meta has launched Muse Video 2 and Muse Image 2, its new AI models for video and images. The article Meta launches Muse Video 2 and Muse Image 2 AI models appeared first on The Decoder .",
-      "source": "The Decoder",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T09:33:28.000Z",
-      "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/Muse-Image-gallery-01-desert-delivery-v1.jpg"
     },
     {
       "category": "ai",
@@ -801,6 +771,36 @@
       "datetime": "2026-12-16T14:00:00.000Z",
       "url": "https://www.zdnet.com/home-and-office/chatgpt-internet-trend-cloudflare-2026/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/4e2e70fe-cdfa-4457-8bc1-66aab4afcde5.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:00:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/bot-traffic1a.jpg?resize=1200,600"
+    },
+    {
+      "category": "ai",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
+    },
+    {
+      "category": "ai",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:30:00.000Z",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600"
     }
   ]
 }
