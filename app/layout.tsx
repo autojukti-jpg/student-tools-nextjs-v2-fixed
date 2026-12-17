@@ -16,6 +16,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import AiChat from "@/components/AiChat";
 import ScrollReveal from "@/components/ScrollReveal";
+import PointsPopup from "@/components/PointsPopup";
 import "./globals.css";
 
 // ব্রাউজার-লেভেল সুরক্ষা। GitHub Pages-এ header সেট করা যায় না, তাই meta tag।
@@ -133,6 +134,7 @@ export default function RootLayout({
         <BottomNav />
         <AiChat />
         <ScrollReveal />
+        <PointsPopup />
         {ADS_ENABLED && (
           <Script
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
