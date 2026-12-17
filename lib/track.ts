@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase";
+import { pointsForActivity } from "@/lib/points";
 
 /**
  * ইউজারের কাজ অ্যাকাউন্টের সাথে বেঁধে রাখা — user_activity টেবিলে insert।
@@ -14,12 +15,18 @@ export function track(action: string, detail: Record<string, unknown> = {}): voi
         const { data } = await supabase.auth.getSession();
         const user = data.session?.user;
         if (!user) return; // লগইন ছাড়া অ্যাকাউন্টে বাঁধা যায় না
-        await supabase.from("user_activity").insert({
+        const points = pointsForActivity(action, detail);
+        const { error } = await supabase.from("user_activity").insert({
           user_id: user.id,
           email: user.email ?? null,
           action,
-          detail,
+          detail: { ...detail, points },
         });
+        if (!error && points > 0 && typeof window !== "undefined") {
+          window.dispatchEvent(
+            new CustomEvent("st-points", { detail: { action, points } }),
+          );
+        }
       } catch {
         /* সেভ না হলেও মূল কাজ চলবে */
       }
