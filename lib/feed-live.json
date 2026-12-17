@@ -1,56 +1,16 @@
 {
-  "fetchedAt": "2026-12-16T23:34:33.711Z",
+  "fetchedAt": "2026-12-17T00:10:19.028Z",
   "count": 80,
   "items": [
     {
-      "category": "ai",
-      "title": "Kentucky joins lawsuit against OpenAI, Google and Anthropic",
-      "summary": "Kentucky joins lawsuit against OpenAI, Google and Anthropic Spectrum News",
-      "source": "Spectrum News",
+      "category": "student",
+      "title": "লাম ডং-এর শিক্ষা খাত ডিজিটাল রূপান্তরের প্রতিবন্ধকতাগুলো দূর করছে।",
+      "summary": "লাম ডং-এর শিক্ষা খাত ডিজিটাল রূপান্তরের প্রতিবন্ধকতাগুলো দূর করছে। Vietnam.vn",
+      "source": "Vietnam.vn",
       "date": "2026-12-17",
-      "datetime": "2026-12-16T23:01:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZWd2VVFSOGtBNndwWkRnZm1kTHNkQW95b3ZCb2I0VTAtWXZPYWZXNi05THFGU240bkxkVEFaZy1HLWVzUms3Y0hpc3VNaTRSNHdBQ2VZdW1qUHBlM3Y2NU1RWVZveHpUNFcySjFIdGRILWZoQzlva3NJZGFvV2Qzd3V5Nk1sZ3BQ?oc=5",
-      "image": "https://s7d2.scene7.com/is/image/TWCNews/OpenAI_cyberdefense_letter"
-    },
-    {
-      "category": "ai",
-      "title": "Hobbits, robot cage fights and huge holiday blowouts: Silicon Valley partying like it’s 1999 — apart from Anthropic",
-      "summary": "Hobbits, robot cage fights and huge holiday blowouts: Silicon Valley partying like it’s 1999 — apart from Anthropic New York Post",
-      "source": "New York Post",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T23:01:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPU1kycGpuT09SbUczWlp3a092TEZfTjVGRVdQMmxVR1ozeUphSkwxenRZN2dEaDBjb3pPMnVBZDhxZXFaTkdZblctTEdrTDBSUlBYN3AzZE9Jc3N1Ym1obThQaVA2a2Y5YXpXRmxaWUVIcllPMTNoVTdUbGkxelByM3lrR01FNkxLeC1HWk9ZRjdTYjZqa2luNUln?oc=5",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-ncpdi7u3w-1797461771094.jpg?quality=75&strip=all&1797443986&w=1024"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic: When Growth Becomes A Matter Of Survival (NASDAQ:ANT)",
-      "summary": "Anthropic: When Growth Becomes A Matter Of Survival (NASDAQ:ANT) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T22:29:15.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMFRkcFVUYU4xT2NGOEhZOF9TdXo0RnU1Vjhhc0JESmFrUFh2Q3ZXeEJLWW1UcExuSy1yM3MtUS1JTkZGRC01RXpJcl9ULTlfQ1VNMHRBZDZWWkdNNE9OamVqeUpVQk9NZVkwcWx1YW5JSG5Kc2hQT2RMcGx6bDE1YW5YbTl0aGpvUEE2YmNkeWI4T1ZWSkE?oc=5",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2270277028/image_2270277028.jpg?io=getty-c-og"
-    },
-    {
-      "category": "ai",
-      "title": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds",
-      "summary": "AI cash crunch intensifies as Anthropic, OpenAI seek new funds Semafor",
-      "source": "Semafor",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T22:23:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjZQX25fRUVNUmF1VDloeWR5d1BYdzNqU1pEZEppVGRkQ244R3VEQl85NnltTnl5a1JSVUx4RHNzazgyOFdZZ2hBS1lPVnRJbzV1S01pUlgwYkg5eHBQTGNGUHpXdFB2YndWcS1pUWlLWVhIaEtDcExYUGVxMVVqS1g3TGY0Nk5lLWttbHRmSnllZEZGLU1kb3hZS2cxelpTblJRb2M2cw?oc=5",
-      "image": "https://img.semafor.com/0733e8e02194a715bd1d526ca2a8f49dc1b590f2-6000x4000.jpg?rect=0,425,6000,3150&w=1200&h=630&q=75&auto=format"
-    },
-    {
-      "category": "ai",
-      "title": "Nvidia may bankroll Anthropic's massive IPO",
-      "summary": "Nvidia may bankroll Anthropic's massive IPO Mashable",
-      "source": "Mashable",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T22:05:39.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Bb01qUGttTkxJUEt3SWdwakxaMzZjTXd3V3E5RjhXXzMyZW9YX0pjUmtlcGZyYXp1amRTbVlVMmxka284RWxFcGp5Tnp0TDEtbHUzeU1rcXZfdkFkTU53UnR0ZEdndDc2RVF1R0RB?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/04rc3kqe5600llYWIcXiJhn/hero-image.fill.size_1200x675.v1789224170.jpg"
+      "datetime": "2026-12-16T23:12:42.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONk82alZyU3NkaGk3eU90R3BSMmRpUTRCcUtpSjI2RzNOdkFHbXY2UUV3MTdnMi1yd0ljclVWaXI0WTJLdjlpX01pQ1FYT0JncTFwTDk4WVl4cS0xSl9vRXRmdEFsNjhJVFhVS05icFppUkFFVHJRdGlXQzNvYUdvbUJfT1ZqQQ?oc=5",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/17/1797461014588_img_1423.jpeg"
     },
     {
       "category": "ai",
@@ -64,26 +24,6 @@
     },
     {
       "category": "ai",
-      "title": "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic",
-      "summary": "‘Russian roulette with the lives of every resident’: The attorney general who won $25 billion from Meta is going after OpenAI, Google and Anthropic Fortune",
-      "source": "Fortune",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T22:01:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1FXSzNyRTk2SmR5aXdxVHQzd2hqUzBfWTMteF9oWUxFd1duTzhuWUMtY0xBX0NyZ0dtRnZKbTBTSEFCcjFaUFh6Rk9pOGJCM1dleUJ3SFM2Uk5ZOHpvZy1DSWJLejFJdmFIRW5xZlZKa0tSWk10V01oVnp4SzFhU0tkNktfYU1aUkZBei11XzlWaEtIUUxLU2xpSzNONnRyMVJ0R0dLYlQ?oc=5",
-      "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1976159326-e1797458195829.jpg?resize=1200,600"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI gives $7.6M in grants to 16 Effingham County organizations",
-      "summary": "OpenAI gives $7.6M in grants to 16 Effingham County organizations WTOC",
-      "source": "WTOC",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T21:53:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWGFNejcwc05rWkdqUlFfUnRXWGhDWS1pV20wbE0xNzYybkx3OThObFAtVmFaZW9MTXkxb3N2d2dLMFNaOTRBcmhjaVhXcFFwM3QtWHJiMEIzMDJZbGx5Z2t6ZXEydlBjakh5U2FEUGpETWZDZU1KbnI1QjNFTDFpN0lsUzdUMl9nVk1CSHJiUTZiU2dGSC1oVk1IV0hYMDdCci1GVmZPM0F2SnJvbGdLRi1nZWViNWdzdUxEY3EtONIB0wFBVV95cUxOWnNlV3ZSMFdlZU55ZVVjMHF4ajE4WGZVMGNyWmVGdGRPczY3YUNURGtOS2I0ZFhmLWxRd19YSDBWdHYybzRUWDJGV1ljbFNUWC1BQUw3eUZNZWFDQjhraVU1bzFFWU4yVGtiZzhTRVJvWVNUdEp0V3ZyVVJVdkJCSkREM3VoRzB5X0ZtWWdMM3ZZQkljRFdTNGZpZUJTMlFTRXIwU0lTaUctNXkwUFEyMzRNMlBtUGRhSFVoREJ5bkZKaWVXRHRxSkN3TlVxWktVeDU4?oc=5",
-      "image": "https://gray-wtoc-prod.gtv-cdn.com/resizer/v2/JGWLH6NOZVB2JKLGSQW6GBOHOQ.png?auth=20da8d2de6b0733e184d2629d3e9a0adeb1005016323dd51d84e49badd7e4a4f&width=1200&height=600&smart=true"
-    },
-    {
-      "category": "ai",
       "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
       "summary": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
       "source": "Engadget",
@@ -91,16 +31,6 @@
       "datetime": "2026-12-16T21:43:25.000Z",
       "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
       "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "ChatGPT suddenly stops citing Reddit as much",
-      "summary": "ChatGPT suddenly stops citing Reddit as much Mashable",
-      "source": "Mashable",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T21:42:30.000Z",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zV1QtTkFpMUthOUlLMEtyc0dlSk44VDlXU3dtcXJ6T2FjR2dFOUROMjV5V1I3d1l6Qk5MZFFtTVI0RGx5Y0tqeXA4SmdxLXRKS2dBX2dOWlllckhuYnVaVmp0OXJfWUhNcENqTg?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/06TSokGBGgc9KdTBmz7ycPK/hero-image.fill.size_1200x675.v1787238598.jpg"
     },
     {
       "category": "ai",
@@ -263,16 +193,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
     },
     {
-      "category": "student",
-      "title": "Zee 24 Ghanta. . Asansol Coal Mine | চিনাকুড়িতে পরিজনদের কান্না! তৃতীয়দিনেও উদ্ধারকার্য চলছে! দেখুন কী অবস্থা | Zee 24 Ghanta #zee24ghanta #asansol #coalmine #blast #rescueoperation",
-      "summary": "Zee 24 Ghanta. . Asansol Coal Mine | চিনাকুড়িতে পরিজনদের কান্না! তৃতীয়দিনেও উদ্ধারকার্য চলছে! দেখুন কী অবস্থা | Zee 24 Ghanta #zee24ghanta #asansol #coalmine #blast #rescueoperation Facebook",
-      "source": "Facebook",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T18:12:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipAZBVV95cUxPdWZhM2dOVThCSm9STDVqVTBXWksxcFpRSmplam1tQzFpc2Z1czFCVU5PeGFjdEFmSXRSNWJoTE1WODBINEhWeFFCNkVUUFF5Nk5pbG1leEVJVWZ3SExHdDFGM0JIWkxIRUdGQkJsdjFDeU0tbnZwU0JISHJxMjhld2M5eGtocFByS01seWtVTlhtUmZmSFk0Nm5ScnI4QW5GM0tVWTE3VmkxeFU2VzJpdmFybDZ3S1ZlTVpWUTMxdU1nTWdXM2UxRjUzbkpTdlRac09mbDRRbFFrOHE2RnhIMDlKcklyRmYteXVqdTl3ZVVkeFZLc0pHMmFpS1NnSlNBTGV0RVhsUWJIMERycGFsbjBPYUpiNTVlZHp0T0FxM0pEUm5UOW9vNGZCOFRwWEtMc3VReE5HaHBlcnJSY0VhakZrNlRHNEpheFZnU2Nlal9PVXlkTWl6NXRRckJGaGFFamxHTldFc3FDRmNhbHpxRENoUS0ydGlidEExT2s5U1pPUDU0SzJ6NWdiZm1idHI4Q1R4Xy0zUTlNTi1PYmduQlNfN2RhQVpzZXR1Z2M2cTBzRVlwRXE0c0JPQ3dpZDhwQXhrNlhWaHZwN29WLUlaZGhFU2tVWkkzamhhV2J4Z0VBb0VDMUdIT2E5YTJBYVUzX3ZtaVRFTkNDdklhWHRMeGVwZHhjdFV1RDVNNk5JdDBZa2xMVU5RZW1PYng1SFVCYjRranlDWEdwelFvU0plREM4MlhKdURwbTh5bThsZF9aS0h3UHRXSXo4TXdJZ1d5VHpNTHlOQlF1aklxYVFYSDRPalY5VXZpdGszbzhxQjZjMFZCX2lacmtVaFk3SUJ4VEJnaEJkUmJzRWlfZVdjNUhzWE1oSFp2WFJYeU5sQ2NJeDljZnc3eno4cDE0b2pGSS1FanhVS0ZTT2dHNUhaaFNPdjBKUkp0ckpGa0FpMTBmN3FMN2JPUVJ0Nk1waHNNN2VGRnBtTjBWQ2Z5RElXbW9fZGdpMWVZWWxObUVPNnlpTGVXU0g3RVExM3pYcGtfMnREX21rTDl4SjJPeExMNENOZDE?oc=5",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/969219948_1069805182812333_7412779871161003765_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=7OLsoE4q4cwQ7kNvwHuNS1E&_nc_oc=AdrPJAmBthe_k5980mDHkQSUa4TSNvrAZz4BRJbZs0gPRcMv1tB5hmS24nSsLmy6cxA&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=Nks-yh5D26VDfVa57Bxagg&_nc_ss=70389&oh=00_AQXIkOhRBKpO9wi7oZVSSj2z6ELZloJqxF1hXyuo-TeNZQ&oe=6B28E0BB"
-    },
-    {
       "category": "ai",
       "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
       "summary": "It will also let parents and schools use its search engine without Gemini and overviews.",
@@ -301,6 +221,16 @@
       "datetime": "2026-12-16T18:00:00.000Z",
       "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
+    },
+    {
+      "category": "student",
+      "title": "বৃত্তি কান্ডে কেন্দ্রসচিব পদ থেকে প্র'ত্যা'হা'র হওয়া সেই অধ্যক্ষকে শিক্ষা অধিদপ্তরের তলব; ত'দ'ন্তে উপজেলা প্রশাসন",
+      "summary": "বৃত্তি কান্ডে কেন্দ্রসচিব পদ থেকে প্র'ত্যা'হা'র হওয়া সেই অধ্যক্ষকে শিক্ষা অধিদপ্তরের তলব; ত'দ'ন্তে উপজেলা প্রশাসন বাংলার আলো নিউজ",
+      "source": "বাংলার আলো নিউজ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:54:13.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZXo5aDZobHV6ZzhNOEpwYXpScFUwVWF2cU5KckUzdnBfVmZxTzAxdnVSZGVLZzNWRFR5Z3d3OWYtQnJRQ2lUUGtiX1hHRmhCMEMteA?oc=5",
+      "image": "https://res.cloudinary.com/pbtmxc9w/image/upload/v1797443633/files/file_bsxkkp.jpg"
     },
     {
       "category": "student",
@@ -363,16 +293,6 @@
       "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797432675286_thu-tuong00-06-59-31still009-jpg.webp"
     },
     {
-      "category": "student",
-      "title": "বৃত্তি কান্ডে কেন্দ্রসচিব পদ থেকে প্র'ত্যা'হা'র হওয়া সেই অধ্যক্ষকে শিক্ষা অধিদপ্তরের তলব; ত'দ'ন্তে উপজেলা প্রশাসন",
-      "summary": "বৃত্তি কান্ডে কেন্দ্রসচিব পদ থেকে প্র'ত্যা'হা'র হওয়া সেই অধ্যক্ষকে শিক্ষা অধিদপ্তরের তলব; ত'দ'ন্তে উপজেলা প্রশাসন বাংলার আলো নিউজ",
-      "source": "বাংলার আলো নিউজ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T17:00:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5qZXo5aDZobHV6ZzhNOEpwYXpScFUwVWF2cU5KckUzdnBfVmZxTzAxdnVSZGVLZzNWRFR5Z3d3OWYtQnJRQ2lUUGtiX1hHRmhCMEMteA?oc=5",
-      "image": "https://res.cloudinary.com/pbtmxc9w/image/upload/v1797443633/files/file_bsxkkp.jpg"
-    },
-    {
       "category": "ai",
       "title": "Gmail won’t let you “Send as” another email address anymore – but there’s a workaround",
       "summary": "Here’s what you need to know about Google’s upcoming changes to Gmail.",
@@ -383,6 +303,16 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg"
     },
     {
+      "category": "student",
+      "title": "আকাশ যোগাযোগে আঞ্চলিক হাব হওয়ার সক্ষমতা রাখে বাংলাদেশ: রাষ্ট্রপতি",
+      "summary": "ঢাকা: বাংলাদেশ আকাশ যোগাযোগের ক্ষেত্রে একটি গুরুত্বপূর্ণ আঞ্চলিক হাব হয়ে ওঠার সক্ষমতা রাখে বলে মন্তব্য করেছেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর। তিনি বলেন, ‘হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের থার্ড টার্মিনাল দেশের যাত্রী চলাচল, বাণিজ্য ও কার্গো ব্যবস্থাপনাকে আরও দ্রুত ও দক",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:41:12.000Z",
+      "url": "https://shikshasangbad.com/others/29378/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/fakrul-shikshasangbad-3.webp"
+    },
+    {
       "category": "ai",
       "title": "OpenAI thinks AI agents need to get simpler",
       "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real",
@@ -391,6 +321,16 @@
       "datetime": "2026-12-16T16:33:19.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "student",
+      "title": "২ মিনিটের ভিডিও বানিয়ে প্রধানমন্ত্রীর সঙ্গে সাক্ষাতের সুযোগ",
+      "summary": "ঢাকা: ‘আপনার চোখে বাংলাদেশ কেমন?’ বা ‘ভবিষ্যতে দেশকে কোন অবস্থানে দেখতে চান?’—এমন ভাবনা ও স্বপ্নের কথা দুই মিনিটের ভিডিওতে তুলে ধরে মিলতে পারে প্রধানমন্ত্রী তারেক রহমানের সঙ্গে সাক্ষাতের সুযোগ। জমা পড়া ভিডিও থেকে নির্বাচিত ১০০ জন নির্মাতার সঙ্গে নতুন বছরের প্রথম দিন কাটাবেন প্রধ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:20:03.000Z",
+      "url": "https://shikshasangbad.com/others/29377/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/PM-Shikshasangbad.jpg"
     },
     {
       "category": "ai",
@@ -433,6 +373,16 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png"
     },
     {
+      "category": "student",
+      "title": "শিক্ষা ও চিকিৎসায় ২৭ লাখ টাকা সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ",
+      "summary": "চট্টগ্রাম: চিকিৎসা ও শিক্ষাব্যয় নির্বাহে অসচ্ছল ২১৪ জন ব্যক্তি ও শিক্ষার্থীকে ২৭ লাখ ৮৭ হাজার টাকা আর্থিক সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ। বৃহস্পতিবার (১৭ ডিসেম্বর) সকাল সাড়ে ১১টায় চট্টগ্রাম জেলা পরিষদের সম্মেলন কক্ষে এ সহায়তা প্রদান কর্মসূচি অনুষ্ঠিত হবে। এতে প্রধান অতিথি থাক",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:00:23.000Z",
+      "url": "https://shikshasangbad.com/others/29368/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/chittagong-shikshasangbad.webp"
+    },
+    {
       "category": "ai",
       "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
@@ -441,6 +391,16 @@
       "datetime": "2026-12-16T15:54:58.000Z",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
+    },
+    {
+      "category": "student",
+      "title": "চলতি মৌসুমে দেশের সর্বনিম্ন তাপমাত্রা পঞ্চগড়ে ৭.২ ডিগ্রি",
+      "summary": "পঞ্চগড়: পঞ্চগড়ে আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে। তাপমাত্রার পারদ নেমে এসেছে ৭ডিগ্রির ঘরে। সর্বনিম্ন তাপমাত্রা ৭দশমিক ২ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে। একইসঙ্গে চলতি মৌসুমে দেশের প্রথম মাঝারি শৈত্যপ্রবাহ বয়ে যাচ্ছে উত্তরের এই জেলায়। কনকনে ঠান্ডা ও ঘন কুয়াশায় বিপর্যস",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T15:47:51.000Z",
+      "url": "https://shikshasangbad.com/others/29374/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/poncogor-shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -481,6 +441,16 @@
       "datetime": "2026-12-16T15:03:16.000Z",
       "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
       "image": "https://the-decoder.com/wp-content/uploads/2025/03/AI-scientist-2-title.png"
+    },
+    {
+      "category": "student",
+      "title": "আলিম সাপ্লিমেন্টারি ও বৃত্তি পরীক্ষার উপকরণ জমার সময়সূচি প্রকাশ",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: চলতি বছরের আলিম সাপ্লিমেন্টারি পরীক্ষা এবং ইবতেদায়ি পঞ্চম ও দাখিল অষ্টম শ্রেণির বৃত্তি পরীক্ষার বিভিন্ন উপকরণ ও কাগজপত্র জমা দেওয়ার সময়সূচি প্রকাশ করেছে বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড। আগামী ১৭ ডিসেম্বর থেকে ২৪ ডিসেম্বর পর্যন্ত বিভাগভিত্তিক এই জমা কার্য",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:06:56.000Z",
+      "url": "https://shikshasangbad.com/madrasa/29373/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/10/Alim-Student.webp"
     },
     {
       "category": "ai",
@@ -553,6 +523,16 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600"
     },
     {
+      "category": "student",
+      "title": "শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল উদ্বোধন করলেন রাষ্ট্রপতি",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: দীর্ঘ প্রতীক্ষার অবসান ঘটিয়ে হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের আধুনিক থার্ড টার্মিনালের আনুষ্ঠানিক যাত্রা শুরু হয়েছে। এর মধ্য দিয়ে দীর্ঘদিনের অপেক্ষার অবসান ঘটিয়ে নতুন টার্মিনালের সেবা পাওয়ার সুযোগ তৈরি হলো যাত্রীদের। বুধবার (১৬ ডিসেম্বর) মহান বিজয়",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:17:52.000Z",
+      "url": "https://shikshasangbad.com/others/29371/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/fakrul-shikshasangbad-2.webp"
+    },
+    {
       "category": "ai",
       "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
       "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yor",
@@ -581,6 +561,26 @@
       "datetime": "2026-12-16T13:00:00.000Z",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600"
+    },
+    {
+      "category": "student",
+      "title": "জাতীয় বিশ্ববিদ্যালয়ের প্রো-ভিসি ড. নাসরিন সুলতানার যোগদান",
+      "summary": "ঢাকা: জাতীয় বিশ্ববিদ্যালয়ের ইতিহাসে প্রথম নারী প্রো-ভাইস চ্যান্সেলর (প্রো-ভিসি) হিসেবে যোগদান করেছেন ঢাকা বিশ্ববিদ্যালয়ের ইনস্টিটিউট অব হেলথ ইকোনমিক্সের অধ্যাপক ড. নাসরিন সুলতানা। বুধবার (১৬ ডিসেম্বর) জাতীয় বিশ্ববিদ্যালয়ের জনসংযোগ দপ্তর থেকে পাঠানো এক সংবাদ বিজ্ঞপ্তিতে এ তথ্য জান",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:56:24.000Z",
+      "url": "https://shikshasangbad.com/university/national/29369/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/nu-shikshasangbad-1.webp"
+    },
+    {
+      "category": "student",
+      "title": "বিজয় দিবসে কর্মসূচি না করায় স্কুলে তালা, শিক্ষকদের বের করে দিলেন স্থানীয়রা",
+      "summary": "বরিশাল: বরিশালের আগৈলঝাড়া উপজেলার রাজিহার মাধ্যমিক বিদ্যালয়ে মহান বিজয় দিবসের কোনো কর্মসূচি পালন না করায় শিক্ষকদের বের করে দিয়ে বিদ্যালয়ের মূল ফটকে তালা ঝুলিয়ে দিয়েছেন স্থানীয় বিক্ষুব্ধ লোকজন। বুধবার (১৬ ডিসেম্বর) সকালে এ ঘটনা ঘটে। খবর পেয়ে উপজেলা প্রশাসনের কর্মকর্তারা ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:40:10.000Z",
+      "url": "https://shikshasangbad.com/secondary/29366/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/borisal-shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -613,6 +613,16 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/chatbot-eraser-memory-nano-banana-3.webp"
     },
     {
+      "category": "student",
+      "title": "ব্রেইন ড্রেন বন্ধ করে স্বনির্ভর রাষ্ট্র প্রতিষ্ঠায় কাজ করছে সরকার: প্রধানমন্ত্রী",
+      "summary": "ঢাকা: আগামী প্রজন্মের জন্য বাংলাদেশকে একটি সমৃদ্ধ, নিরাপদ, গণতান্ত্রিক ও কল্যাণরাষ্ট্র হিসেবে গড়ে তোলার প্রত্যয় ব্যক্ত করেছেন প্রধানমন্ত্রী তারেক রহমান। একই সঙ্গে দেশ থেকে মেধাপাচার (ব্রেইন ড্রেন) বন্ধ করে একটি স্বনির্ভর রাষ্ট্র প্রতিষ্ঠায় সরকার নিরলসভাবে কাজ করছে বলেও জানান তিনি",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T11:01:20.000Z",
+      "url": "https://shikshasangbad.com/others/29363/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-shikshasangbad-2-2.webp"
+    },
+    {
       "category": "ai",
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
       "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
@@ -621,6 +631,16 @@
       "datetime": "2026-12-16T11:00:00.000Z",
       "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg"
+    },
+    {
+      "category": "student",
+      "title": "বাংলাদেশকে বসবাসের প্রথম পছন্দের দেশ হিসেবে গড়তে চাই: প্রধানমন্ত্রী",
+      "summary": "ঢাকা: প্রধানমন্ত্রী তারেক রহমান বলেন, ‘আমরা এমন একটি বাংলাদেশ গড়তে চাই, যাতে আজকের শিশু-কিশোররা বড় হয়ে এই বাংলাদেশকেই বসবাসের জন্য তাদের প্রথম পছন্দ হিসেবে বেছে নেয়। আমরা চাই দেশ থেকে ব্রেইন ড্রেন বন্ধ হোক। আগামী প্রজন্মের গর্ব, ভালোবাসা ও বসবাসের প্রথম পছন্দ হবে বাংলাদেশ। এটাই হ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:57:02.000Z",
+      "url": "https://shikshasangbad.com/others/29362/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-shikshasangbad-1-1.webp"
     },
     {
       "category": "ai",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-15T18:30:20.000Z",
       "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lenovo-yoga-9i-hero_93c301.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Verizon just added iPhone Handoff support – here’s how to use it",
-      "summary": "iPhone Handoff is now available for Verizon customers (at double the price of T-Mobile).",
-      "source": "ZDNet · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T18:09:13.000Z",
-      "url": "https://www.zdnet.com/tech/how-to-use-iphone-handoff-on-verizon/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00806.jpeg"
-    },
-    {
-      "category": "ai",
-      "title": "50 million phones will run on refurbished RAM in 2027 – here’s why",
-      "summary": "Your next phone may contain refurbished memory, and you’ll never know.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:09:14.000Z",
-      "url": "https://www.zdnet.com/tech/more-refurbished-ram-phones-2027/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC01062.jpeg"
     }
   ]
 }
