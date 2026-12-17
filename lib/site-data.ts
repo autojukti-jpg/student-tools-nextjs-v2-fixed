@@ -1,4 +1,4 @@
-// Local fallback copy of the live site's data.json (verified 2026-12-08/09).
+// Local fallback copy of the live site's data.json (verified 2026-12-15).
 // The live source of truth is Supabase `content_items` — pages should query
 // it client-side first and fall back to these arrays when it fails or is empty.
 // NEVER invent data: only the rows below (copied verbatim from data.json) exist here.
@@ -53,56 +53,9 @@ export interface BookItem {
   linkText?: string;
 }
 
-export const lastVerified: string = "2026-12-08";
+export const lastVerified: string = "2026-12-15";
 
 export const jobs: JobItem[] = [
-  {
-    "deadline": "2026-12-13T23:59:59+06:00",
-    "portalTag": null,
-    "org": "bKash Limited · বেসরকারি চাকরি",
-    "title": "Senior Engineer / Assistant Lead Engineer / Lead Engineer, Cyber Defense Operations",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "১৩ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "কর্মস্থল",
-        "v": "ঢাকা"
-      },
-      {
-        "k": "আবেদনের মাধ্যম",
-        "v": "bdjobs.com-এ অনলাইন"
-      }
-    ],
-    "note": null,
-    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
-    "steps": [
-      "নিচের বাটনে চাপ দিয়ে সরাসরি এই পদের <b>পুরো আবেদনের পেজে</b> যাও।",
-      "<b>My Bdjobs</b> অ্যাকাউন্টে লগইন করো (অ্যাকাউন্ট না থাকলে আগে তৈরি করে নাও)।",
-      "পুরো বিজ্ঞপ্তি ভালো করে পড়ে <b>Apply Now</b> বাটনে ক্লিক করো।",
-      "নিজের CV দিয়ে আবেদন সম্পন্ন করো — ডেডলাইন <b>১৩ ডিসেম্বর ২০২৬</b>।"
-    ],
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://jobs.bdjobs.com/jobdetails/?id=1562207&fcatId=0&ln=1",
-        "text": "আবেদনের পেজে যাও →"
-      }
-    ],
-    "bookmark": {
-      "id": "bkash-cyber",
-      "title": "bKash — Cyber Defense Operations (Engineer পদ)",
-      "meta": "চাকরি · ডেডলাইন ১৩ ডিসেম্বর ২০২৬",
-      "url": "https://jobs.bdjobs.com/jobdetails/?id=1562207&fcatId=0&ln=1"
-    },
-    "source": "সূত্র: bdjobs.com — bKash Limited-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
-  },
   {
     "deadline": "2026-12-15T23:59:59+06:00",
     "portalTag": null,
@@ -149,104 +102,6 @@ export const jobs: JobItem[] = [
       "url": "https://jobs.bdjobs.com/jobdetails/?id=1561864&fcatId=0&ln=1"
     },
     "source": "সূত্র: bdjobs.com — bKash Limited-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
-  },
-  {
-    "deadline": "2026-12-13T23:59:59+06:00",
-    "portalTag": null,
-    "org": "Eastern Bank PLC · বেসরকারি ব্যাংক",
-    "title": "Customer Service Officer (Teller)",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "১৩ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "কর্মস্থল",
-        "v": "সারা দেশের শাখায়"
-      },
-      {
-        "k": "বেতন",
-        "v": "৩৬,০০০ টাকা/মাস"
-      },
-      {
-        "k": "আবেদনের মাধ্যম",
-        "v": "bdjobs.com-এ অনলাইন"
-      }
-    ],
-    "note": null,
-    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
-    "steps": [
-      "নিচের বাটনে চাপ দিয়ে Eastern Bank-এর ক্যারিয়ার পেজ <b>ebl.bdjobs.com</b>-এ যাও।",
-      "<b>Current Openings</b> থেকে Customer Service Officer (Teller) পোস্টটি খুঁজে খোলো।",
-      "পুরো বিজ্ঞপ্তি ভালো করে পড়ে <b>Apply Now</b> বাটনে ক্লিক করো।",
-      "নির্দেশনা অনুযায়ী আবেদন সম্পন্ন করো — ডেডলাইন <b>১৩ ডিসেম্বর ২০২৬</b>।"
-    ],
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://ebl.bdjobs.com/",
-        "text": "আবেদনের পেজে যাও →"
-      }
-    ],
-    "bookmark": {
-      "id": "ebl-teller",
-      "title": "Eastern Bank PLC — Customer Service Officer (Teller)",
-      "meta": "চাকরি · ডেডলাইন ১৩ ডিসেম্বর ২০২৬",
-      "url": "https://ebl.bdjobs.com/"
-    },
-    "source": "সূত্র: bdjobs.com — Eastern Bank PLC-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
-  },
-  {
-    "deadline": "2026-12-08T23:59:59+06:00",
-    "portalTag": null,
-    "org": "Nagad Limited · বেসরকারি চাকরি",
-    "title": "Head of Remittance",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "৮ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "কর্মস্থল",
-        "v": "ঢাকা"
-      },
-      {
-        "k": "আবেদনের মাধ্যম",
-        "v": "bdjobs.com-এ অনলাইন"
-      }
-    ],
-    "note": null,
-    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
-    "steps": [
-      "নিচের বাটনে চাপ দিয়ে <b>পুরো বিজ্ঞপ্তিটা</b> ভালো করে পড়ো।",
-      "তারপর <b>bdjobs.com</b>-এ গিয়ে <b>“Head of Remittance Nagad”</b> লিখে খুঁজে পোস্টটি খোলো।",
-      "<b>My Bdjobs</b> অ্যাকাউন্টে লগইন করে <b>Apply Now</b> বাটনে ক্লিক করো।",
-      "নিজের CV দিয়ে আবেদন সম্পন্ন করো — ডেডলাইন <b>৮ ডিসেম্বর ২০২৬</b>।"
-    ],
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://bdjobslive.com/bdjobs-details/head-of-remittance-1djlB",
-        "text": "পুরো বিজ্ঞপ্তি দেখো →"
-      }
-    ],
-    "bookmark": {
-      "id": "nagad-remittance",
-      "title": "Nagad — Head of Remittance",
-      "meta": "চাকরি · ডেডলাইন ৮ ডিসেম্বর ২০২৬",
-      "url": "https://bdjobslive.com/bdjobs-details/head-of-remittance-1djlB"
-    },
-    "source": "সূত্র: bdjobs.com — Nagad Limited-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
   },
   {
     "deadline": "2026-12-15T23:59:59+06:00",
@@ -304,10 +159,10 @@ export const jobs: JobItem[] = [
     "source": "সূত্র: Huawei Technologies (Bangladesh) Limited-এর বিজ্ঞপ্তি — আবেদন ডাকযোগে, উপরের ঠিকানায়।"
   },
   {
-    "deadline": "2026-12-31T23:59:59+06:00",
+    "deadline": "2026-12-23T20:00:00+06:00",
     "portalTag": null,
-    "org": "North South University · বেসরকারি বিশ্ববিদ্যালয়",
-    "title": "৫টি পদ — Assistant Engineer (৪টি বিভাগ) + ১টি প্রশাসনিক পদ",
+    "org": "জাতীয় নিরাপত্তা গোয়েন্দা অধিদপ্তর (এনএসআই) · প্রধানমন্ত্রীর কার্যালয় · সরকারি চাকরি",
+    "title": "১৭ ক্যাটাগরিতে ৭৪৬ পদ — সহকারী পরিচালক ১৫৮, ফিল্ড স্টাফ ২৮৮সহ",
     "unverified": null,
     "badge": {
       "type": "countdown"
@@ -316,45 +171,57 @@ export const jobs: JobItem[] = [
     "facts": [
       {
         "k": "ডেডলাইন",
-        "v": "৩১ ডিসেম্বর ২০২৬"
+        "v": "২৩ ডিসেম্বর ২০২৬, রাত ৮টা"
       },
       {
-        "k": "পদসমূহ",
-        "v": "Assistant Electro-mechanical Engineer, Assistant Civil Engineer, Assistant Electronic Control Systems Engineer, Assistant Electrical Engineer + ১টি প্রশাসনিক পদ"
+        "k": "আবেদনের সময়",
+        "v": "৩ ডিসেম্বর রাত ৮টা — ২৩ ডিসেম্বর রাত ৮টা"
+      },
+      {
+        "k": "মোট পদ",
+        "v": "৭৪৬টি, ১৭ ক্যাটাগরি (গ্রেড ৯–২০)"
+      },
+      {
+        "k": "আবেদন ফি",
+        "v": "পদভেদে ৫৬ / ১১২ / ২২৩ টাকা (টেলিটক SMS)"
+      },
+      {
+        "k": "বয়স",
+        "v": "১ নভেম্বর ২০২৬ তারিখে ১৮–৩২ বছর"
       },
       {
         "k": "আবেদনের মাধ্যম",
-        "v": "শুধু অফিসিয়াল career portal — jobs.northsouth.edu"
+        "v": "শুধু অনলাইন — ndr.teletalk.com.bd"
       }
     ],
     "note": null,
     "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
     "steps": [
-      "নিচের বাটনে চাপ দিয়ে NSU-এর অফিসিয়াল career portal <b>jobs.northsouth.edu</b>-তে যাও।",
-      "নিজের যোগ্যতা অনুযায়ী পোস্টটি বেছে নিয়ে <b>View Details</b>-এ ক্লিক করে পুরো বিজ্ঞপ্তি পড়ো।",
-      "পোর্টালে <b>রেজিস্টার</b> করে অনলাইনে আবেদন সম্পন্ন করো।",
-      "সবকিছু <b>৩১ ডিসেম্বর ২০২৬-এর আগেই</b> শেষ করো।"
+      "নিচের বাটনে চাপ দিয়ে <b>ndr.teletalk.com.bd</b>-তে যাও (পোর্টালে প্রতিষ্ঠানের নাম প্রধানমন্ত্রীর কার্যালয় / কোড NDR দেখাতে পারে — এটাই সঠিক পোর্টাল)।",
+      "পছন্দের <b>একটি পদ</b> বেছে Application Form পূরণ করো — ছবি ও স্বাক্ষর আপলোডসহ।",
+      "User ID পেলে টেলিটক প্রিপেইড নম্বর থেকে <b>16222</b>-এ SMS করে ফি জমা দাও (ফি জমার শেষ সময় ২৬ ডিসেম্বর রাত ৮টা)।",
+      "Applicant's Copy ডাউনলোড করে নিজের কাছে রেখে দাও।"
     ],
     "links": [
       {
         "cls": "apply-btn",
-        "href": "https://jobs.northsouth.edu",
-        "text": "আবেদনের পেজে যাও →"
+        "href": "https://ndr.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
       }
     ],
     "bookmark": {
-      "id": "nsu-5",
-      "title": "North South University — ৫টি পদ",
-      "meta": "চাকরি · ডেডলাইন ৩১ ডিসেম্বর ২০২৬",
-      "url": "https://jobs.northsouth.edu"
+      "id": "nsi-746",
+      "title": "১৭ ক্যাটাগরিতে ৭৪৬ পদ — সহকারী পরিচালক ১৫৮, ফিল্ড স্টাফ ২৮৮সহ",
+      "meta": "চাকরি · ডেডলাইন ২৩ ডিসেম্বর ২০২৬",
+      "url": "https://ndr.teletalk.com.bd"
     },
-    "source": "সূত্র: North South University-এর অফিসিয়াল career portal — jobs.northsouth.edu।"
+    "source": "সূত্র: ২৭ নভেম্বর ২০২৬ দৈনিক যুগান্তরে প্রকাশিত বিজ্ঞপ্তি — একাধিক সূত্রে একই পদসংখ্যা, তারিখ ও পোর্টাল মিলিয়ে যাচাই করা (১৪ ডিসেম্বর ২০২৬)।"
   },
   {
-    "deadline": "2026-12-14T23:59:59+06:00",
+    "deadline": "2026-12-24T17:00:00+06:00",
     "portalTag": null,
-    "org": "The Premier Bank PLC · বেসরকারি ব্যাংক",
-    "title": "CFO, CHRO, Head of Audit, Head of Branches — ৪টি সিনিয়র পদ",
+    "org": "বাংলাদেশ রপ্তানি প্রক্রিয়াকরণ এলাকা কর্তৃপক্ষ (বেপজা) · সরকারি চাকরি",
+    "title": "৩৩২ পদ — নিরাপত্তা প্রহরী ২০০, অফিস সহায়ক ১২৯, নিরাপত্তা কর্মকর্তা ৩",
     "unverified": null,
     "badge": {
       "type": "countdown"
@@ -363,133 +230,43 @@ export const jobs: JobItem[] = [
     "facts": [
       {
         "k": "ডেডলাইন",
-        "v": "১৪ ডিসেম্বর ২০২৬"
+        "v": "২৪ ডিসেম্বর ২০২৬, বিকাল ৫টা"
       },
       {
-        "k": "কর্মস্থল",
-        "v": "ঢাকা"
+        "k": "মোট পদ",
+        "v": "৩৩২টি, ৩ ক্যাটাগরি (গ্রেড ৯ ও ২০)"
+      },
+      {
+        "k": "আবেদন ফি",
+        "v": "৫৬ টাকা (নিরাপত্তা কর্মকর্তা পদে ২২৩ টাকা)"
       },
       {
         "k": "আবেদনের মাধ্যম",
-        "v": "ব্যাংকের recruitment portal-এ অনলাইন"
+        "v": "শুধু অনলাইন — bepza.teletalk.com.bd"
       }
     ],
     "note": null,
     "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
     "steps": [
-      "নিচের বাটনে চাপ দিয়ে ব্যাংকের recruitment portal <b>recruitment.thepremierbankplc.com</b>-এ যাও।",
-      "৪টি সিনিয়র পদের (CFO, CHRO, Head of Audit, Head of Branches) মধ্যে নিজের পছন্দের পদটা বেছে নিয়ে পুরো বিজ্ঞপ্তি পড়ো।",
-      "পোর্টালে <b>রেজিস্টার</b> করে অনলাইনে আবেদন সম্পন্ন করো।",
-      "সবকিছু <b>১৪ ডিসেম্বর ২০২৬-এর আগেই</b> শেষ করো।"
+      "নিচের বাটনে চাপ দিয়ে <b>bepza.teletalk.com.bd</b>-তে গিয়ে Application Form খোলো।",
+      "শুধু <b>একটি পদে</b> আবেদন করো — একাধিক পদে আবেদন করলে সব বাতিল হবে।",
+      "ছবি (৩০০×৩০০) ও স্বাক্ষর (৩০০×৮০) আপলোড করে সাবমিট করো।",
+      "৭২ ঘণ্টার মধ্যে টেলিটক প্রিপেইড থেকে <b>16222</b>-এ SMS করে ফি জমা দাও।"
     ],
     "links": [
       {
         "cls": "apply-btn",
-        "href": "https://recruitment.thepremierbankplc.com",
-        "text": "আবেদনের পেজে যাও →"
+        "href": "https://bepza.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
       }
     ],
     "bookmark": {
-      "id": "premier-bank",
-      "title": "The Premier Bank PLC — CFO, CHRO, Head of Audit, Head of Branches",
-      "meta": "চাকরি · ডেডলাইন ১৪ ডিসেম্বর ২০২৬",
-      "url": "https://recruitment.thepremierbankplc.com"
+      "id": "bepza-332",
+      "title": "৩৩২ পদ — নিরাপত্তা প্রহরী ২০০, অফিস সহায়ক ১২৯, নিরাপত্তা কর্মকর্তা ৩",
+      "meta": "চাকরি · ডেডলাইন ২৪ ডিসেম্বর ২০২৬",
+      "url": "https://bepza.teletalk.com.bd"
     },
-    "source": "সূত্র: The Premier Bank PLC-এর অফিসিয়াল recruitment portal — recruitment.thepremierbankplc.com।"
-  },
-  {
-    "deadline": "2026-12-09T23:59:59+06:00",
-    "portalTag": null,
-    "org": "Shahjalal Islami Bank PLC · বেসরকারি ব্যাংক",
-    "title": "Investment Officers (EO-FAVP)",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "৯ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "কর্মস্থল",
-        "v": "ঢাকা / চট্টগ্রাম / নারায়ণগঞ্জ বা দেশের যেকোনো জায়গা"
-      },
-      {
-        "k": "আবেদনের মাধ্যম",
-        "v": "bdjobs.com-এ অনলাইন"
-      }
-    ],
-    "note": null,
-    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
-    "steps": [
-      "নিচের বাটনে চাপ দিয়ে <b>পুরো বিজ্ঞপ্তিটা</b> ভালো করে পড়ো।",
-      "তারপর <b>bdjobs.com</b>-এ গিয়ে <b>“Investment Officers EO-FAVP”</b> লিখে খুঁজে পোস্টটি খোলো।",
-      "<b>My Bdjobs</b> অ্যাকাউন্টে লগইন করে <b>Apply Now</b> বাটনে ক্লিক করো।",
-      "নিজের CV দিয়ে আবেদন সম্পন্ন করো — ডেডলাইন <b>৯ ডিসেম্বর ২০২৬</b>।"
-    ],
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://jobs.niyog.co/jobs/investment-officers-eo-favp-eaefdcb7",
-        "text": "পুরো বিজ্ঞপ্তি দেখো →"
-      }
-    ],
-    "bookmark": {
-      "id": "sjibl-io",
-      "title": "Shahjalal Islami Bank PLC — Investment Officers (EO-FAVP)",
-      "meta": "চাকরি · ডেডলাইন ৯ ডিসেম্বর ২০২৬",
-      "url": "https://jobs.niyog.co/jobs/investment-officers-eo-favp-eaefdcb7"
-    },
-    "source": "সূত্র: bdjobs.com — Shahjalal Islami Bank PLC-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
-  },
-  {
-    "deadline": "2026-12-26T23:59:59+06:00",
-    "portalTag": null,
-    "org": "Epyllion Group · বেসরকারি চাকরি",
-    "title": "Assistant Manager, Finance & Accounts (Corporate Office)",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "২৬ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "কর্মস্থল",
-        "v": "ঢাকা (তেজগাঁও)"
-      },
-      {
-        "k": "আবেদনের মাধ্যম",
-        "v": "bdjobs.com-এ অনলাইন"
-      }
-    ],
-    "note": null,
-    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
-    "steps": [
-      "নিচের বাটনে চাপ দিয়ে সরাসরি এই পদের <b>পুরো আবেদনের পেজে</b> যাও।",
-      "<b>My Bdjobs</b> অ্যাকাউন্টে লগইন করো (অ্যাকাউন্ট না থাকলে আগে তৈরি করে নাও)।",
-      "পুরো বিজ্ঞপ্তি ভালো করে পড়ে <b>Apply Now</b> বাটনে ক্লিক করো।",
-      "নিজের CV দিয়ে আবেদন সম্পন্ন করো — ডেডলাইন <b>২৬ ডিসেম্বর ২০২৬</b>।"
-    ],
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://www.bdjobs.com.bd/com_job_detail/263372",
-        "text": "আবেদনের পেজে যাও →"
-      }
-    ],
-    "bookmark": {
-      "id": "epyllion-am",
-      "title": "Epyllion Group — Assistant Manager, Finance & Accounts",
-      "meta": "চাকরি · ডেডলাইন ২৬ ডিসেম্বর ২০২৬",
-      "url": "https://www.bdjobs.com.bd/com_job_detail/263372"
-    },
-    "source": "সূত্র: bdjobs.com — Epyllion Group-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
+    "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি, স্মারক 03.06.2616.307.11.011.26.2558 (১৯ নভেম্বর ২০২৬) — টেলিটক পোর্টালের তথ্যের সঙ্গে মিলিয়ে যাচাই করা (১৪ ডিসেম্বর ২০২৬)।"
   },
   {
     "deadline": "2026-12-24T23:59:59+06:00",
@@ -537,6 +314,106 @@ export const jobs: JobItem[] = [
       "url": "https://www.bdjobs.com.bd/com_job_detail/263344"
     },
     "source": "সূত্র: bdjobs.com — Ajinomoto Bangladesh Ltd.-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
+  },
+  {
+    "deadline": "2026-12-25T16:00:00+06:00",
+    "portalTag": null,
+    "org": "সিভিল সার্জনের কার্যালয়, সিলেট · সরকারি চাকরি",
+    "title": "৮ ক্যাটাগরিতে ১৭৮ পদ — স্বাস্থ্য সহকারী একাই ১৫৫টি",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "২৫ ডিসেম্বর ২০২৬, বিকাল ৪টা"
+      },
+      {
+        "k": "মোট পদ",
+        "v": "১৭৮টি, ৮ ক্যাটাগরি (গ্রেড ১৪–২০)"
+      },
+      {
+        "k": "আবেদন ফি",
+        "v": "১১২ টাকা (গ্রেড ১৪–১৬) · ৫৬ টাকা (গ্রেড ২০ ও অনগ্রসর প্রার্থী)"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অনলাইন — cssylhet.teletalk.com.bd"
+      }
+    ],
+    "note": {
+      "cls": "note",
+      "html": "⚠️ শুধু সিলেট জেলার স্থায়ী বাসিন্দারা আবেদন করতে পারবেন — স্বাস্থ্য সহকারী পদে সংশ্লিষ্ট ওয়ার্ডের বাসিন্দা হতে হবে।"
+    },
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "নিচের বাটনে চাপ দিয়ে <b>cssylhet.teletalk.com.bd</b>-তে গিয়ে Application Form খোলো।",
+      "শুধু <b>একটি পদে</b> আবেদন করো, ছবি ও স্বাক্ষর আপলোডসহ সাবমিট করো।",
+      "৭২ ঘণ্টার মধ্যে টেলিটক প্রিপেইড থেকে <b>16222</b>-এ SMS করে ফি জমা দাও।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://cssylhet.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "cssylhet-178",
+      "title": "৮ ক্যাটাগরিতে ১৭৮ পদ — সিভিল সার্জনের কার্যালয়, সিলেট",
+      "meta": "চাকরি · ডেডলাইন ২৫ ডিসেম্বর ২০২৬",
+      "url": "https://cssylhet.teletalk.com.bd"
+    },
+    "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি (২৩ নভেম্বর ২০২৬, cs.sylhet.gov.bd) — টেলিটক পোর্টালের তথ্যের সঙ্গে মিলিয়ে যাচাই করা (১৫ ডিসেম্বর ২০২৬)।"
+  },
+  {
+    "deadline": "2026-12-26T23:59:59+06:00",
+    "portalTag": null,
+    "org": "Epyllion Group · বেসরকারি চাকরি",
+    "title": "Assistant Manager, Finance & Accounts (Corporate Office)",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "২৬ ডিসেম্বর ২০২৬"
+      },
+      {
+        "k": "কর্মস্থল",
+        "v": "ঢাকা (তেজগাঁও)"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "bdjobs.com-এ অনলাইন"
+      }
+    ],
+    "note": null,
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "নিচের বাটনে চাপ দিয়ে সরাসরি এই পদের <b>পুরো আবেদনের পেজে</b> যাও।",
+      "<b>My Bdjobs</b> অ্যাকাউন্টে লগইন করো (অ্যাকাউন্ট না থাকলে আগে তৈরি করে নাও)।",
+      "পুরো বিজ্ঞপ্তি ভালো করে পড়ে <b>Apply Now</b> বাটনে ক্লিক করো।",
+      "নিজের CV দিয়ে আবেদন সম্পন্ন করো — ডেডলাইন <b>২৬ ডিসেম্বর ২০২৬</b>।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://www.bdjobs.com.bd/com_job_detail/263372",
+        "text": "আবেদনের পেজে যাও →"
+      }
+    ],
+    "bookmark": {
+      "id": "epyllion-am",
+      "title": "Epyllion Group — Assistant Manager, Finance & Accounts",
+      "meta": "চাকরি · ডেডলাইন ২৬ ডিসেম্বর ২০২৬",
+      "url": "https://www.bdjobs.com.bd/com_job_detail/263372"
+    },
+    "source": "সূত্র: bdjobs.com — Epyllion Group-এর অফিসিয়াল বিজ্ঞপ্তি; আবেদনও bdjobs.com-এই।"
   },
   {
     "deadline": "2026-12-27T23:59:59+06:00",
@@ -600,58 +477,335 @@ export const jobs: JobItem[] = [
     "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি নং ৯০/২০২৬ — students.bd, morejobsbd.com, ezjobsbangla.com, kamla.bd, voiceofstartup.bd ও ziggasa.com-এ একই তথ্য দিয়ে যাচাই করা (৫ ডিসেম্বর ২০২৬)।"
   },
   {
-    "deadline": "2026-12-13T23:59:59+06:00",
+    "deadline": "2026-12-30T17:00:00+06:00",
     "portalTag": null,
-    "org": "বাংলাদেশ ব্যাংক · SICIP প্রকল্প (অর্থ বিভাগ)",
-    "title": "অফিসার, SICIP প্রকল্প — চুক্তিভিত্তিক, ১ পদ",
-    "unverified": "⚠ অযাচাইকৃত — একটিমাত্র সূত্রে পাওয়া",
+    "org": "পোস্টমাস্টার জেনারেল-এর কার্যালয়, কেন্দ্রীয় সার্কেল, ঢাকা (বাংলাদেশ ডাক বিভাগ) · সরকারি চাকরি",
+    "title": "১৯ ক্যাটাগরিতে ৪৯০ পদ — রানার ১২৭, মেইল অপারেটর ১১৩সহ",
+    "unverified": null,
     "badge": {
       "type": "countdown"
     },
     "desc": null,
     "facts": [
       {
-        "k": "আবেদন পৌঁছানোর শেষ তারিখ",
-        "v": "১৩ ডিসেম্বর ২০২৬"
+        "k": "ডেডলাইন",
+        "v": "৩০ ডিসেম্বর ২০২৬, বিকাল ৫টা"
       },
       {
-        "k": "চাকরির ধরন",
-        "v": "চুক্তিভিত্তিক — প্রাথমিকভাবে ৩১ মার্চ ২০২৮ পর্যন্ত"
+        "k": "মোট পদ",
+        "v": "৪৯০টি, ১৯ ক্যাটাগরি (গ্রেড ১৪–২০)"
       },
       {
-        "k": "প্রকল্প",
-        "v": "Skills for Industry Competitiveness and Innovation Programme (SICIP)"
+        "k": "আবেদন ফি",
+        "v": "গ্রেড ১৪–১৬: ১১২ টাকা · গ্রেড ১৭–২০: ৫৬ টাকা (টেলিটক SMS)"
       },
       {
-        "k": "আবেদন পাঠানোর ঠিকানা",
-        "v": "Additional Director and Programme Director, PIU-SICIP, SME and Special Programmes Department, 24th Floor (2nd Annex Building), Bangladesh Bank Head Office, Motijheel, Dhaka"
+        "k": "বয়স",
+        "v": "৩০ ডিসেম্বর ২০২৬ তারিখে ১৮–৩২ বছর"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অনলাইন — pmgcc.teletalk.com.bd"
       }
     ],
     "note": {
-      "cls": "note warn-note",
-      "html": "⚠️ এই তথ্যটি একটি মাত্র সূত্রে (banking.gurukul.edu.bd-এর সংবাদ প্রতিবেদন) পাওয়া গেছে — আবেদনের আগে বাংলাদেশ ব্যাংকের ক্যারিয়ার পেজে অফিসিয়াল নোটিশটা নিজে যাচাই করে নিও।"
+      "cls": "note",
+      "html": "⚠️ প্রতিটি পদ/ইউনিট শুধু নির্দিষ্ট জেলার স্থায়ী বাসিন্দাদের জন্য — আবেদনের আগে জেলার শর্ত মিলিয়ে নাও।"
     },
     "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
     "steps": [
-      "নিচের বাটনে চাপ দিয়ে <b>পুরো বিজ্ঞপ্তিটা</b> ভালো করে পড়ো।",
-      "বিজ্ঞপ্তির নির্দেশনা অনুযায়ী আবেদনপত্র তৈরি করো — এটি অনলাইন আবেদন নয়, আবেদন <b>ডাকযোগে/হাতে</b> পৌঁছাতে হবে।",
-      "আবেদন পাঠাও এই ঠিকানায়: <b>Additional Director and Programme Director, PIU-SICIP, SME and Special Programmes Department, 24th floor (2nd Annex Building), Bangladesh Bank, Head Office, Motijheel, Dhaka</b>।",
-      "আবেদন যেন <b>১৩ ডিসেম্বর ২০২৬-এর আগেই</b> পৌঁছায় — শেষ দিনের অপেক্ষা না করে আগেভাগে পাঠিয়ে দাও।"
+      "নিচের বাটনে চাপ দিয়ে <b>pmgcc.teletalk.com.bd</b>-তে যাও।",
+      "আবেদনের আগে দেখে নাও তোমার <b>জেলা</b> সংশ্লিষ্ট পদের তালিকায় আছে কিনা — প্রতিটি পদ নির্দিষ্ট জেলার স্থায়ী বাসিন্দাদের জন্য।",
+      "Application Form পূরণ করে ছবি ও স্বাক্ষর আপলোডসহ সাবমিট করো।",
+      "৭২ ঘণ্টার মধ্যে টেলিটক প্রিপেইড থেকে SMS করে ফি জমা দাও।"
     ],
     "links": [
       {
         "cls": "apply-btn",
-        "href": "https://ezjobsbangla.com/job-circular/sicip-job-circular",
-        "text": "পুরো বিজ্ঞপ্তি দেখো →"
+        "href": "https://pmgcc.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
       }
     ],
     "bookmark": {
-      "id": "sicip",
-      "title": "অফিসার, SICIP প্রকল্প — বাংলাদেশ ব্যাংক",
-      "meta": "চাকরি · আবেদন পৌঁছানোর শেষ তারিখ ১৩ ডিসেম্বর ২০২৬",
-      "url": "https://ezjobsbangla.com/job-circular/sicip-job-circular"
+      "id": "pmgcc-490",
+      "title": "১৯ ক্যাটাগরিতে ৪৯০ পদ — রানার ১২৭, মেইল অপারেটর ১১৩সহ",
+      "meta": "চাকরি · ডেডলাইন ৩০ ডিসেম্বর ২০২৬",
+      "url": "https://pmgcc.teletalk.com.bd"
     },
-    "source": "সূত্র: banking.gurukul.edu.bd-এ প্রকাশিত অফিসিয়াল নোটিশের প্রতিবেদন (৫ ডিসেম্বর ২০২৬)।"
+    "source": "সূত্র: দুটি অফিসিয়াল বিজ্ঞপ্তি (২৬ নভেম্বর ২০২৬) — pmgcc.bdpost.gov.bd-এর তথ্যের সঙ্গে মিলিয়ে যাচাই করা (১৪ ডিসেম্বর ২০২৬)।"
+  },
+  {
+    "deadline": "2026-12-31T16:00:00+06:00",
+    "portalTag": null,
+    "org": "স্বাস্থ্য প্রকৌশল অধিদপ্তর (HED) · সরকারি চাকরি",
+    "title": "৬ ক্যাটাগরিতে ১১২ পদ — কম্পিউটার অপারেটর, অফিস সহায়কসহ",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "৩১ ডিসেম্বর ২০২৬, বিকাল ৪টা"
+      },
+      {
+        "k": "আবেদনের সময়",
+        "v": "১০ ডিসেম্বর সকাল ১০টা — ৩১ ডিসেম্বর বিকাল ৪টা"
+      },
+      {
+        "k": "মোট পদ",
+        "v": "১১২টি, ৬ ক্যাটাগরি (গ্রেড ১৩–২০)"
+      },
+      {
+        "k": "আবেদন ফি",
+        "v": "পদভেদে ৫৬–১১২ টাকা (টেলিটক SMS)"
+      },
+      {
+        "k": "বয়স",
+        "v": "১ ডিসেম্বর ২০২৬ তারিখে সর্বোচ্চ ৩২ বছর"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অনলাইন — hed.teletalk.com.bd"
+      }
+    ],
+    "note": null,
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "নিচের বাটনে চাপ দিয়ে <b>hed.teletalk.com.bd</b>-তে গিয়ে Application Form খোলো।",
+      "শুধু <b>একটি পদে</b> আবেদন করো, ছবি ও স্বাক্ষর আপলোডসহ ফর্ম সাবমিট করো।",
+      "৭২ ঘণ্টার মধ্যে টেলিটক প্রিপেইড থেকে <b>16222</b>-এ SMS করে ফি জমা দাও।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://hed.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "hed-112",
+      "title": "৬ ক্যাটাগরিতে ১১২ পদ — কম্পিউটার অপারেটর, অফিস সহায়কসহ",
+      "meta": "চাকরি · ডেডলাইন ৩১ ডিসেম্বর ২০২৬",
+      "url": "https://hed.teletalk.com.bd"
+    },
+    "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি, স্মারক 45.02.0000.010.06.001.26-4429 (৭ ডিসেম্বর ২০২৬) — hed.teletalk.com.bd-এর তথ্যের সঙ্গে মিলিয়ে যাচাই করা (১৪ ডিসেম্বর ২০২৬)।"
+  },
+  {
+    "deadline": "2026-12-31T17:00:00+06:00",
+    "portalTag": null,
+    "org": "দুর্নীতি দমন কমিশন (দুদক) · সরকারি চাকরি",
+    "title": "৬ ক্যাটাগরিতে ১৫৯ পদ — ডাটা এন্ট্রি/কন্ট্রোল অপারেটর একাই ১২০টি",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "৩১ ডিসেম্বর ২০২৬, বিকাল ৫টা"
+      },
+      {
+        "k": "আবেদনের সময়",
+        "v": "৯ ডিসেম্বর সকাল ১০টা — ৩১ ডিসেম্বর বিকাল ৫টা"
+      },
+      {
+        "k": "মোট পদ",
+        "v": "১৫৯টি, ৬ ক্যাটাগরি (গ্রেড ১১–১৬)"
+      },
+      {
+        "k": "আবেদন ফি",
+        "v": "১৬৮ / ১১২ টাকা (অনগ্রসর প্রার্থীদের ৫৬ টাকা)"
+      },
+      {
+        "k": "বয়স",
+        "v": "১ ডিসেম্বর ২০২৬ তারিখে ১৮–৩২ বছর"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অনলাইন — acc.teletalk.com.bd"
+      }
+    ],
+    "note": null,
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "নিচের বাটনে চাপ দিয়ে <b>acc.teletalk.com.bd</b>-তে গিয়ে Application Form খোলো।",
+      "৩ ডিসেম্বর ২০২৬-এর বিজ্ঞপ্তি বেছে শুধু <b>একটি পদে</b> আবেদন করো।",
+      "ছবি (৩০০×৩০০) ও স্বাক্ষর (৩০০×৮০) আপলোড করে সাবমিট করো, Applicant's Copy ডাউনলোড করো।",
+      "৭২ ঘণ্টার মধ্যে টেলিটক প্রিপেইড থেকে <b>16222</b>-এ SMS করে ফি জমা দাও।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://acc.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "acc-159",
+      "title": "৬ ক্যাটাগরিতে ১৫৯ পদ — ডাটা এন্ট্রি/কন্ট্রোল অপারেটর একাই ১২০টি",
+      "meta": "চাকরি · ডেডলাইন ৩১ ডিসেম্বর ২০২৬",
+      "url": "https://acc.teletalk.com.bd"
+    },
+    "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি, স্মারক 04.01.0000.104.99.009.26.50117 (৩ ডিসেম্বর ২০২৬) — acc.org.bd ও টেলিটক পোর্টালের তথ্যের সঙ্গে মিলিয়ে যাচাই করা (১৪ ডিসেম্বর ২০২৬)।"
+  },
+  {
+    "deadline": "2026-12-31T17:00:00+06:00",
+    "portalTag": null,
+    "org": "বাংলাদেশ পরিসংখ্যান ব্যুরো (বিবিএস) · সরকারি চাকরি",
+    "title": "১৭ ক্যাটাগরিতে ১৯৬ পদ — পরিসংখ্যান সহকারী ২৪টিসহ",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "৩১ ডিসেম্বর ২০২৬, বিকাল ৫টা"
+      },
+      {
+        "k": "আবেদনের সময়",
+        "v": "১৭ ডিসেম্বর সকাল ১০টা — ৩১ ডিসেম্বর বিকাল ৫টা"
+      },
+      {
+        "k": "মোট পদ",
+        "v": "১৯৬টি, ১৭ ক্যাটাগরি (গ্রেড ১৩–২০)"
+      },
+      {
+        "k": "আবেদন ফি",
+        "v": "১১২ টাকা (ক্রম ১–১৪) · ৫৬ টাকা (ক্রম ১৫–১৭ ও অনগ্রসর প্রার্থী)"
+      },
+      {
+        "k": "বয়স",
+        "v": "১ ডিসেম্বর ২০২৬ তারিখে ১৮–৩২ বছর"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অনলাইন — bbs.teletalk.com.bd"
+      }
+    ],
+    "note": null,
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "১৭ ডিসেম্বর সকাল ১০টা থেকে নিচের বাটনে চাপ দিয়ে <b>bbs.teletalk.com.bd</b>-তে গিয়ে Application Form খোলো।",
+      "শুধু <b>একটি পদে</b> আবেদন করো, ছবি ও স্বাক্ষর আপলোডসহ সাবমিট করো।",
+      "৭২ ঘণ্টার মধ্যে টেলিটক প্রিপেইড থেকে <b>16222</b>-এ SMS করে ফি জমা দাও।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://bbs.teletalk.com.bd",
+        "text": "এখনই আবেদন করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "bbs-196",
+      "title": "১৭ ক্যাটাগরিতে ১৯৬ পদ — বাংলাদেশ পরিসংখ্যান ব্যুরো",
+      "meta": "চাকরি · ডেডলাইন ৩১ ডিসেম্বর ২০২৬",
+      "url": "https://bbs.teletalk.com.bd"
+    },
+    "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি, স্মারক ৫২.০১.০০০০.০০০.১০৪.১১.০০১৩.২৬.৫১০৮ (১৪ ডিসেম্বর ২০২৬) — একাধিক সূত্রে পদসংখ্যা, তারিখ ও পোর্টাল মিলিয়ে যাচাই করা (১৫ ডিসেম্বর ২০২৬)।"
+  },
+  {
+    "deadline": "2026-12-31T23:59:59+06:00",
+    "portalTag": null,
+    "org": "North South University · বেসরকারি বিশ্ববিদ্যালয়",
+    "title": "৫টি পদ — Assistant Engineer (৪টি বিভাগ) + ১টি প্রশাসনিক পদ",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "৩১ ডিসেম্বর ২০২৬"
+      },
+      {
+        "k": "পদসমূহ",
+        "v": "Assistant Electro-mechanical Engineer, Assistant Civil Engineer, Assistant Electronic Control Systems Engineer, Assistant Electrical Engineer + ১টি প্রশাসনিক পদ"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অফিসিয়াল career portal — jobs.northsouth.edu"
+      }
+    ],
+    "note": null,
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "নিচের বাটনে চাপ দিয়ে NSU-এর অফিসিয়াল career portal <b>jobs.northsouth.edu</b>-তে যাও।",
+      "নিজের যোগ্যতা অনুযায়ী পোস্টটি বেছে নিয়ে <b>View Details</b>-এ ক্লিক করে পুরো বিজ্ঞপ্তি পড়ো।",
+      "পোর্টালে <b>রেজিস্টার</b> করে অনলাইনে আবেদন সম্পন্ন করো।",
+      "সবকিছু <b>৩১ ডিসেম্বর ২০২৬-এর আগেই</b> শেষ করো।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://jobs.northsouth.edu",
+        "text": "আবেদনের পেজে যাও →"
+      }
+    ],
+    "bookmark": {
+      "id": "nsu-5",
+      "title": "North South University — ৫টি পদ",
+      "meta": "চাকরি · ডেডলাইন ৩১ ডিসেম্বর ২০২৬",
+      "url": "https://jobs.northsouth.edu"
+    },
+    "source": "সূত্র: North South University-এর অফিসিয়াল career portal — jobs.northsouth.edu।"
+  },
+  {
+    "deadline": "2027-01-04T16:00:00+06:00",
+    "portalTag": null,
+    "org": "বাংলাদেশ পানি উন্নয়ন বোর্ড (বাপাউবো) · সরকারি চাকরি",
+    "title": "৪ ক্যাটাগরিতে ৮৭৯ পদ — ওয়ার্ক এসিস্ট্যান্ট ৪৬৮, অফিস সহায়ক ২৮৪সহ",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "৪ জানুয়ারি ২০২৭, বিকাল ৪টা"
+      },
+      {
+        "k": "আবেদনের সময়",
+        "v": "৩ ডিসেম্বর ২০২৬ সকাল ৯টা — ৪ জানুয়ারি ২০২৭ বিকাল ৪টা"
+      },
+      {
+        "k": "মোট পদ",
+        "v": "৮৭৯টি, ৪ ক্যাটাগরি (গ্রেড ৯–২০)"
+      },
+      {
+        "k": "আবেদনের মাধ্যম",
+        "v": "শুধু অনলাইন — jobs.bwdb.gov.bd"
+      }
+    ],
+    "note": null,
+    "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
+    "steps": [
+      "নিচের বাটনে চাপ দিয়ে <b>jobs.bwdb.gov.bd</b> পোর্টালে Registration করো।",
+      "User ID ও Password দিয়ে login করে পছন্দের <b>একটি পদে</b> আবেদন করো।",
+      "পরীক্ষার ফি পোর্টালেই অনলাইনে পরিশোধ করো — টেলিটক SMS নেই।",
+      "User ID ও Password যত্নে রাখো — প্রবেশপত্র ডাউনলোডে লাগবে।"
+    ],
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://jobs.bwdb.gov.bd",
+        "text": "এখনই আবেদন করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "bwdb-879",
+      "title": "৪ ক্যাটাগরিতে ৮৭৯ পদ — বাংলাদেশ পানি উন্নয়ন বোর্ড",
+      "meta": "চাকরি · ডেডলাইন ৪ জানুয়ারি ২০২৭",
+      "url": "https://jobs.bwdb.gov.bd"
+    },
+    "source": "সূত্র: অফিসিয়াল বিজ্ঞপ্তি, স্মারক ৪২.০১.০০০০.০৩০.১১.০১০.২৫-১১৯৭ (২৫ নভেম্বর ২০২৬) — একাধিক সূত্রে পদসংখ্যা, তারিখ ও পোর্টাল মিলিয়ে যাচাই করা (১৫ ডিসেম্বর ২০২৬)।"
   },
   {
     "deadline": null,
@@ -692,6 +846,153 @@ export const jobs: JobItem[] = [
 ];
 
 export const remoteDeshi: JobItem[] = [
+  {
+    "deadline": "2026-12-15T23:59:59+06:00",
+    "portalTag": null,
+    "org": "DataHost BD · দেশি রিমোট",
+    "title": "Sales Executive (Remote) — ৫টি পদ",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "১৫ ডিসেম্বর ২০২৬"
+      },
+      {
+        "k": "ধরন",
+        "v": "Full-time · Remote · ৫টি পদ"
+      },
+      {
+        "k": "বেতন",
+        "v": "Negotiable + প্রতিটি sale-এ commission"
+      },
+      {
+        "k": "যোগ্যতা",
+        "v": "কমপক্ষে HSC — strong communication skill থাকলে fresher-রাও আবেদন করতে পারবে"
+      }
+    ],
+    "note": {
+      "cls": "note",
+      "html": "DataHost BD বাংলাদেশি hosting ও domain কোম্পানি — সম্পূর্ণ বাংলাদেশি কোম্পানিতে রিমোট কাজ।"
+    },
+    "stepsTitle": null,
+    "steps": null,
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://datahostbd.com/careers/sales-executive-remote",
+        "text": "Apply করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "remote-datahost",
+      "title": "Sales Executive (Remote) — DataHost BD",
+      "meta": "দেশি রিমোট জব · ডেডলাইন ১৫ ডিসেম্বর ২০২৬",
+      "url": "https://datahostbd.com/careers/sales-executive-remote"
+    },
+    "source": "সূত্র: datahostbd.com (কোম্পানির নিজের careers পেজ) — ৬ ডিসেম্বর ২০২৬ যাচাই করা।"
+  },
+  {
+    "deadline": "2026-12-19T23:59:59+06:00",
+    "portalTag": null,
+    "org": "RAJU LAW Bangladesh Limited · দেশি রিমোট",
+    "title": "Trainee Assistant – Case Manager (Remote) — ২৮টি পদ",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "১৯ ডিসেম্বর ২০২৬ (bdjobs অনুযায়ী; বিজ্ঞপ্তিতে ১৫ ডিসেম্বর EST-ও লেখা আছে — আগেই আবেদন করো)"
+      },
+      {
+        "k": "ধরন",
+        "v": "Full-time · Work from home (US Eastern সময়, সপ্তাহে ৫ দিন)"
+      },
+      {
+        "k": "বেতন",
+        "v": "৫০,০০০ টাকা/মাস (apprenticeship শেষে ৬০,০০০)"
+      },
+      {
+        "k": "যোগ্যতা",
+        "v": "সংশ্লিষ্ট বিষয়ে Master's — fresher-রাও encouraged (অভিজ্ঞতা সর্বোচ্চ ২ বছর)"
+      }
+    ],
+    "note": {
+      "cls": "note",
+      "html": "US immigration law firm-এর বাংলাদেশ টিম — কাজের সময় US Eastern অনুযায়ী। নিজের laptop/desktop ও ভালো internet লাগবে।"
+    },
+    "stepsTitle": null,
+    "steps": null,
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://jobs.bdjobs.com/jobdetails/?id=1557136",
+        "text": "Apply করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "remote-rajulaw",
+      "title": "Trainee Assistant – Case Manager (Remote) — RAJU LAW",
+      "meta": "দেশি রিমোট জব · ডেডলাইন ১৯ ডিসেম্বর ২০২৬",
+      "url": "https://jobs.bdjobs.com/jobdetails/?id=1557136"
+    },
+    "source": "সূত্র: bdjobs.com-এর অফিসিয়াল বিজ্ঞপ্তি — ১৪ ডিসেম্বর ২০২৬ যাচাই করা।"
+  },
+  {
+    "deadline": "2026-12-23T23:59:59+06:00",
+    "portalTag": null,
+    "org": "Noora Health Bangladesh · দেশি রিমোট",
+    "title": "Tele Supporter",
+    "unverified": null,
+    "badge": {
+      "type": "countdown"
+    },
+    "desc": null,
+    "facts": [
+      {
+        "k": "ডেডলাইন",
+        "v": "২৩ ডিসেম্বর ২০২৬"
+      },
+      {
+        "k": "ধরন",
+        "v": "Contractual (full-time hours, সপ্তাহে ৬ দিন)"
+      },
+      {
+        "k": "বেতন",
+        "v": "Negotiable"
+      },
+      {
+        "k": "অভিজ্ঞতা",
+        "v": "০–২ বছর (fresher-রাও পারবে)"
+      }
+    ],
+    "note": {
+      "cls": "note warn-note",
+      "html": "🎓 শুধু graduate-দের জন্য: সংশ্লিষ্ট বিষয়ে Bachelor's/Master's degree লাগবে (Public Health, Social Sciences, Development Studies, Psychology, Nutrition বা Nursing) — SSC/HSC পাসে এই পদে আবেদন করা যাবে না।"
+    },
+    "stepsTitle": null,
+    "steps": null,
+    "links": [
+      {
+        "cls": "apply-btn",
+        "href": "https://www.bdjobs.com.bd/com_job_detail/263384",
+        "text": "Apply করো →"
+      }
+    ],
+    "bookmark": {
+      "id": "remote-noora",
+      "title": "Tele Supporter — Noora Health Bangladesh (Remote)",
+      "meta": "দেশি রিমোট জব · ডেডলাইন ২৩ ডিসেম্বর ২০২৬ · শুধু graduate",
+      "url": "https://www.bdjobs.com.bd/com_job_detail/263384"
+    },
+    "source": "সূত্র: bdjobs.com.bd — ৬ ডিসেম্বর ২০২৬ যাচাই করা।"
+  },
   {
     "deadline": null,
     "portalTag": null,
@@ -793,104 +1094,6 @@ export const remoteDeshi: JobItem[] = [
       "url": "https://niyog.co/jobs/trainee-sales-advisor-remote-371eae57"
     },
     "source": "সূত্র: niyog.co — ৬ ডিসেম্বর ২০২৬ যাচাই করা।"
-  },
-  {
-    "deadline": "2026-12-15T23:59:59+06:00",
-    "portalTag": null,
-    "org": "DataHost BD · দেশি রিমোট",
-    "title": "Sales Executive (Remote) — ৫টি পদ",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "১৫ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "ধরন",
-        "v": "Full-time · Remote · ৫টি পদ"
-      },
-      {
-        "k": "বেতন",
-        "v": "Negotiable + প্রতিটি sale-এ commission"
-      },
-      {
-        "k": "যোগ্যতা",
-        "v": "কমপক্ষে HSC — strong communication skill থাকলে fresher-রাও আবেদন করতে পারবে"
-      }
-    ],
-    "note": {
-      "cls": "note",
-      "html": "DataHost BD বাংলাদেশি hosting ও domain কোম্পানি — সম্পূর্ণ বাংলাদেশি কোম্পানিতে রিমোট কাজ।"
-    },
-    "stepsTitle": null,
-    "steps": null,
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://datahostbd.com/careers/sales-executive-remote",
-        "text": "Apply করো →"
-      }
-    ],
-    "bookmark": {
-      "id": "remote-datahost",
-      "title": "Sales Executive (Remote) — DataHost BD",
-      "meta": "দেশি রিমোট জব · ডেডলাইন ১৫ ডিসেম্বর ২০২৬",
-      "url": "https://datahostbd.com/careers/sales-executive-remote"
-    },
-    "source": "সূত্র: datahostbd.com (কোম্পানির নিজের careers পেজ) — ৬ ডিসেম্বর ২০২৬ যাচাই করা।"
-  },
-  {
-    "deadline": "2026-12-23T23:59:59+06:00",
-    "portalTag": null,
-    "org": "Noora Health Bangladesh · দেশি রিমোট",
-    "title": "Tele Supporter",
-    "unverified": null,
-    "badge": {
-      "type": "countdown"
-    },
-    "desc": null,
-    "facts": [
-      {
-        "k": "ডেডলাইন",
-        "v": "২৩ ডিসেম্বর ২০২৬"
-      },
-      {
-        "k": "ধরন",
-        "v": "Contractual (full-time hours, সপ্তাহে ৬ দিন)"
-      },
-      {
-        "k": "বেতন",
-        "v": "Negotiable"
-      },
-      {
-        "k": "অভিজ্ঞতা",
-        "v": "০–২ বছর (fresher-রাও পারবে)"
-      }
-    ],
-    "note": {
-      "cls": "note warn-note",
-      "html": "🎓 শুধু graduate-দের জন্য: সংশ্লিষ্ট বিষয়ে Bachelor's/Master's degree লাগবে (Public Health, Social Sciences, Development Studies, Psychology, Nutrition বা Nursing) — SSC/HSC পাসে এই পদে আবেদন করা যাবে না।"
-    },
-    "stepsTitle": null,
-    "steps": null,
-    "links": [
-      {
-        "cls": "apply-btn",
-        "href": "https://www.bdjobs.com.bd/com_job_detail/263384",
-        "text": "Apply করো →"
-      }
-    ],
-    "bookmark": {
-      "id": "remote-noora",
-      "title": "Tele Supporter — Noora Health Bangladesh (Remote)",
-      "meta": "দেশি রিমোট জব · ডেডলাইন ২৩ ডিসেম্বর ২০২৬ · শুধু graduate",
-      "url": "https://www.bdjobs.com.bd/com_job_detail/263384"
-    },
-    "source": "সূত্র: bdjobs.com.bd — ৬ ডিসেম্বর ২০২৬ যাচাই করা।"
   },
   {
     "deadline": null,
@@ -1256,10 +1459,10 @@ export const remoteBideshi: JobItem[] = [
 
 export const scholarships: ScholarshipItem[] = [
   {
-    "deadline": "2026-12-08T23:59:59+06:00",
+    "deadline": "2026-12-20T23:59:59+06:00",
     "portalTag": null,
     "org": "Prime Minister's Education Assistance Trust (PMEAT) — প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্ট",
-    "title": "ডিগ্রি (পাস) ও ফাজিল উপবৃত্তি ২০২৬",
+    "title": "ষষ্ঠ–দ্বাদশ শ্রেণি ও আলিম উপবৃত্তি ২০২৬ — প্রতিষ্ঠানের মাধ্যমে তথ্য এন্ট্রি",
     "unverified": null,
     "badge": {
       "type": "countdown"
@@ -1268,60 +1471,41 @@ export const scholarships: ScholarshipItem[] = [
     "facts": [
       {
         "k": "ডেডলাইন",
-        "v": "৮ ডিসেম্বর ২০২৬, রাত ১১:৫৯"
+        "v": "২০ ডিসেম্বর ২০২৬ (প্রতিষ্ঠানের মাধ্যমে তথ্য এন্ট্রি/জমা)"
       },
       {
-        "k": "আবেদনের সময়",
-        "v": "২ ডিসেম্বর সকাল ৯টা — ৮ ডিসেম্বর রাত ১১:৫৯"
-      },
-      {
-        "k": "কারা আবেদন করতে পারবে",
-        "v": "জাতীয় বিশ্ববিদ্যালয় ও ইসলামী আরবি বিশ্ববিদ্যালয়ভুক্ত প্রতিষ্ঠানের ডিগ্রি (পাস) ও ফাজিল শিক্ষার্থী — ২০২৪–২৫ সেশন (১ম বর্ষ), ২০২৩–২৪ (২য় বর্ষ), ২০২২–২৩ (৩য় বর্ষ)"
-      },
-      {
-        "k": "মেয়েদের জন্য",
-        "v": "১০০% সার্বজনীন উপবৃত্তি — সব ছাত্রী আবেদনকারীকে সুপারিশ/ফরোয়ার্ড করা হবে; ছেলেদের ক্ষেত্রে বিদ্যমান পদ্ধতি"
+        "k": "কারা পাবে",
+        "v": "সব ছাত্রী (১০০%) এবং কমপক্ষে ৪০% অসচ্ছল ও মেধাবী ছাত্র — ষষ্ঠ থেকে দ্বাদশ শ্রেণি ও আলিম"
       },
       {
         "k": "আবেদনের ধরন",
-        "v": "সম্পূর্ণ অনলাইন — কোনো হার্ড কপি লাগবে না"
-      },
-      {
-        "k": "প্রতিষ্ঠানের সুপারিশ",
-        "v": "৯ ডিসেম্বর সকাল ৯টা — ১২ ডিসেম্বর রাত ১১:৫৯ (প্রতিষ্ঠান প্রধান করবে)"
+        "v": "নিজে অনলাইনে নয় — নিজের স্কুল/কলেজ/মাদরাসার প্রধানের মাধ্যমে তথ্য জমা দিতে হবে"
       }
     ],
     "note": {
       "cls": "note",
-      "html": "📞 হেল্পলাইন (সকাল ৯টা–বিকেল ৫টা): 02-55000428, 01778958356, 01778964156 · ইমেইল: ad.stipend@pmeat.gov.bd"
+      "html": "ডিগ্রি (পাস) ও ফাজিলের অনলাইন আবেদন ৮ ডিসেম্বর শেষ হয়েছে — এখন ষষ্ঠ–দ্বাদশ ও আলিমের তথ্য এন্ট্রি চলছে প্রতিষ্ঠানের মাধ্যমে।"
     },
     "stepsTitle": "📝 কীভাবে আবেদন করবে — ধাপে ধাপে",
     "steps": [
-      "নিচের “এখনই আবেদন করো” বাটনে চাপ দিয়ে <b>estipend.pmeat.gov.bd</b>-তে যাও — আবেদন সম্পূর্ণ অনলাইনে, কোনো হার্ড কপি লাগবে না।",
-      "তোমার শিক্ষা প্রতিষ্ঠান, সেশন (২০২৪–২৫ / ২০২৩–২৪ / ২০২২–২৩) আর ব্যক্তিগত তথ্য ঠিকমতো মিলিয়ে ফর্মটা পূরণ করো।",
-      "সব তথ্য আরেকবার যাচাই করে <b>৮ ডিসেম্বর ২০২৬, রাত ১১:৫৯-এর আগেই</b> সাবমিট করো।",
-      "সাবমিটের পর কনফার্মেশন/আবেদনের কপিটা নিজের কাছে রেখে দাও — পরে প্রতিষ্ঠান প্রধানের সুপারিশের সময় (৯–১২ ডিসেম্বর) লাগতে পারে।",
-      "কোনো সমস্যা হলে উপরের হেল্পলাইন নম্বরে (সকাল ৯টা–বিকেল ৫টা) ফোন করো।"
+      "নিজের <b>স্কুল/কলেজ/মাদরাসার প্রধান বা উপবৃত্তি ফোকাল শিক্ষকের</b> সঙ্গে যোগাযোগ করো।",
+      "প্রতিষ্ঠান যে তথ্য/কাগজ চায় (জন্ম নিবন্ধন, অভিভাবকের তথ্যসহ) তা <b>২০ ডিসেম্বর ২০২৬-এর আগেই</b> জমা দাও।",
+      "তোমার তথ্য প্রতিষ্ঠান HSP-MIS সফটওয়্যারে এন্ট্রি করেছে কিনা নিশ্চিত হয়ে নাও।"
     ],
     "links": [
       {
         "cls": "apply-btn",
-        "href": "https://estipend.pmeat.gov.bd",
-        "text": "এখনই আবেদন করো →"
-      },
-      {
-        "cls": "ghost-btn",
         "href": "https://www.pmeat.gov.bd",
-        "text": "PMEAT ওয়েবসাইট"
+        "text": "PMEAT ওয়েবসাইট →"
       }
     ],
     "bookmark": {
-      "id": "pmeat",
-      "title": "PMEAT ডিগ্রি (পাস) ও ফাজিল উপবৃত্তি ২০২৬",
-      "meta": "স্কলারশিপ · ডেডলাইন ৮ ডিসেম্বর ২০২৬",
-      "url": "https://estipend.pmeat.gov.bd"
+      "id": "pmeat-school",
+      "title": "PMEAT ষষ্ঠ–দ্বাদশ ও আলিম উপবৃত্তি ২০২৬",
+      "meta": "স্কলারশিপ · ডেডলাইন ২০ ডিসেম্বর ২০২৬",
+      "url": "https://www.pmeat.gov.bd"
     },
-    "source": "সূত্র: অফিসিয়াল নোটিশ — dainikshiksha.com, shikshasangbad.com, dailyazad.com ও dailyresultbd.com-এ একই তারিখ ও লিংক দিয়ে যাচাই করা (৫ ডিসেম্বর ২০২৬)।"
+    "source": "সূত্র: শিক্ষা মন্ত্রণালয়ের নির্দেশনা (১২ ডিসেম্বর ২০২৬) — একাধিক সংবাদ সূত্রে একই তারিখ মিলিয়ে যাচাই করা (১৪ ডিসেম্বর ২০২৬)।"
   }
 ];
 
