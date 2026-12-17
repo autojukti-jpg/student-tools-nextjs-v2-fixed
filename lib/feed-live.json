@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-17T05:10:51.787Z",
+  "fetchedAt": "2026-12-17T05:56:13.708Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "মাস্টার্স শেষ পর্বের পরীক্ষার তারিখ জানাল জাতীয় বিশ্ববিদ্যালয়",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: জাতীয় বিশ্ববিদ্যালয়ের অধীনে ২০২৪ সালের মাস্টার্স শেষ পর্ব পরীক্ষার সময়সূচি প্রকাশ করা হয়েছে। এমএ, এমএসএস, এমবিএ, এমএসসি, এম মিউজিক, আইসিটি ও লাইব্রেরি সায়েন্সের পরীক্ষাগুলো আগামী ১৪ জানুয়ারি থেকে শুরু হবে। প্রকাশিত সূচি অনুযায়ী, বিষয়ভেদে বিভিন্ন তা",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:55:01.000Z",
+      "url": "https://shikshasangbad.com/university/national/29403/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/jatiya-Uv-shikshasangbad.webp"
+    },
+    {
+      "category": "student",
+      "title": "ফেনীর মহিপালে শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, শিক্ষক-শিক্ষার্থীসহ আহত ১৫",
+      "summary": "ফেনীর মহিপালে শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, শিক্ষক-শিক্ষার্থীসহ আহত ১৫ ইনসাফ",
+      "source": "ইনসাফ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:33:50.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBneElqUllwTzJ0aTEtMFkyNk1MaGtlNVdWLUxoelpsc1RjdkRSLWowV1lRNnR4VzZRc0pyTFlJcGJBbUpZWmE2a1BPLVRrMUg3eFJPbw?oc=5",
+      "image": "https://insaf24.com/wp-content/uploads/Screenshot-2026-12-17-113323.jpg"
+    },
+    {
+      "category": "student",
+      "title": "‘বাংলার সক্রেটিস’ আরজ আলী মাতুব্বর",
+      "summary": "শিক্ষা সংবাদ, ঢাকা: “বিদ্যাশিক্ষার ডিগ্রি আছে, জ্ঞানের কোনো ডিগ্রি নেই; জ্ঞান ডিগ্রিবিহীন ও সীমাহীন”—কালজয়ী এই উক্তিটি যাঁর জীবনদর্শনের মূলমন্ত্র ছিল, তিনি হলেন বাঙালির মুক্তবুদ্ধি ও যুক্তিবাদী চিন্তাধারার অন্যতম পুরোধা স্বশিক্ষিত দার্শনিক, চিন্তাবিদ ও লেখক আরজ আলী মাতুব্বর। আজ ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:31:49.000Z",
+      "url": "https://shikshasangbad.com/others/29400/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/aroj-ali.webp"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল ভর্তি পরীক্ষা কাল, মানতে হবে যেসব নির্দেশনা",
+      "summary": "কামরুন নাহার: দেশের সরকারি ও বেসরকারি মেডিকেল ও ডেন্টাল কলেজে ২০২৬-২৭ শিক্ষাবর্ষের এমবিবিএস ও বিডিএস কোর্সের ভর্তি পরীক্ষা আগামীকাল শুক্রবার (১৮ ডিসেম্বর) অনুষ্ঠিত হবে। সকাল ১০টা থেকে বেলা ১১টা ১৫ মিনিট পর্যন্ত দেশের ১৭টি কেন্দ্রে একযোগে এ পরীক্ষা নেওয়া হবে। সুষ্ঠু ও নকলমুক্ত পরি",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:28:20.000Z",
+      "url": "https://shikshasangbad.com/admission/29398/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/admition-shikshasangbad.webp"
+    },
+    {
+      "category": "student",
+      "title": "Suvendu Adhikari: ‘গোপনে মেসেজ পাঠিয়ে ডেকেছিল’, কী বলা হয়েছিল? বড় তথ্য সামনে আনলেন...",
+      "summary": "Suvendu Adhikari: ‘গোপনে মেসেজ পাঠিয়ে ডেকেছিল’, কী বলা হয়েছিল? বড় তথ্য সামনে আনলেন... TV9 Bangla",
+      "source": "TV9 Bangla",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:21:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVNDcmNVS2w2YzZMX1F3alB6WjJUb1VTaVNURjlGblV4Vk4xbjBVdFdVaUU5blpneEFEbjJkZGhUcVJvY0d0NWVwbnpWLTF2TVlsdUtoeFlUckZod1RmelhmcTdubi02WXY1RGtNeUo5ZVIyYXF0c0x5bHN2bzhiUnBNeXRnNlVJQUZlbmtpV1ZjbzNNNTZfaFIwd1pRazBRZHVVODBaa2phUlBNTldrWmE1RU9EQnJTRDI2ZUo0ejhfekxQYkHSAcsBQVVfeXFMUFliY0VERWRDTkc2bXFtQTNfQm85aklndEF6eHpHeEdpeU5ROEg2QkM1RWQ0ZkpUanY5ZFI4SEc4bTE2V2J0c0w3VFhzczJDWWhJclpsX0wybThNejBRMG9FNGVPSzh0b0dpMHlnQzZEemw3VEhxQ0dyZWNzMWM0WXdiVUplS0JMXzFJdjE4Qy1VREZXNENFMmMxODdSTmZla0JscUQ5bHY3M0VPOGdPYjhsX2lkRTJVb3cwX1E0UlNpYjh2c3I4XzRqclk?oc=5",
+      "image": "https://images.tv9bangla.com/wp-content/uploads/2026/12/Suvendu.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ফেনীতে শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত; শিক্ষক দম্পতিসহ আহত ৪",
+      "summary": "ফেনীতে শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত; শিক্ষক দম্পতিসহ আহত ৪ Boishakhi Online",
+      "source": "Boishakhi Online",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:12:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GdlM0YVJSeTd4ZEJpWDZwR2xlaWpqUjdZTmNOeFd4MVpCV0pVUEdUM2RBbEpESXVOaXc1a1daN1hyODM0ZmhDbExSNWE5QnI4WGZhZXJpckdvRk5pbnJSbUVB?oc=5",
+      "image": "https://www.boishakhionline.com/cache-images/news_photos/2026/12/17/resize-600x315x1x0-image_176211_1797484360.jpg"
+    },
     {
       "category": "student",
       "title": "বিজয় দিবসে চিকিৎসাসেবা ও মেধাবীদের শিক্ষাবৃত্তি দিল বারাকাহ",
@@ -14,16 +74,6 @@
     },
     {
       "category": "student",
-      "title": "শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, শিক্ষক-শিক্ষার্থীসহ আহত ১৫",
-      "summary": "শিক্ষা সফরের বাস দুর্ঘটনায় চালক নিহত, শিক্ষক-শিক্ষার্থীসহ আহত ১৫ Channel 24",
-      "source": "Channel 24",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T05:05:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi9gVBVV95cUxPYjhuOGI4Q25icHNGVDY1VUJyTzJzUFYtR1hZUmFteFVvRTBmakJjbEdoSFg3N3EzRGxhc0syd29Ka00yZllURUs5YUZiQ25na3JOeTVBck1fRHpQMk1yM3FuS0h5X1N4RzBTSmxRTjdELVRvU01WaXp4eWEtQVVCc1RWN3cyVGVzNHl4UmNvNi1hTW9IN0ZpX05VaVd3bzZ3b3V4azBQbHhmbV8welVodlJLbE5PWGJlcnJaM2VVZlZpSkdJaVk2Q3ZzclF2OEJELUF2VU9DSDRiMGc2blB2OG9mTjVXYWc4eHQyM3k4R3FndHVfUzRtYldGVnVyQWhvZklYY1FtaFdIRXRiM1BqSmtMVnRjdmpRZXdnYjdZTXZXOThFc3VPWXV3TmpsRU92LXhZZmVHTkhjTkVZa3JXdWlEVWFiWWZyNVhiQ1c5Q3BXLVdCd0RCVkUxVjZuQUZzWGNraG5qTk1kODhrZ3l4dnVRX19BYk5vbXE2dzFQVHBnd0FtQUdxaG1uOHNMYlRHREkxT0YyMTl2WmJ2WFQyQ2NPNFFPZW4zelNXbnRkT2NPeUoxRjN3UjRYbUstX25zbnBVcUlPN19nVEdsaW1Mb0d2OW9QeUpUcXBWSU9ZQmpWWW9mMkNIWVNoTGlFOXU5NXRUdVRPa3FJdE9ia2ZPQ0d3OV95cEFaQUZ4NEVlbEQ0dnFickdyQTFCQnljUWVWWXFISmNpMXl3eGhEMGdnQjQyUGx1RDIycnJnNEp5LUsyQktqVGFnRnVFNGFLWDQ3VGtVRl9qOWJUY283X3d6Q1lqSjZoRHlTVkJsNy1OM1llRDE3OWNkSnZsSEZnVUZ5SmdlYTcyc283c29wWTVlRVhfZThiNW5tQWU1VnBaQmFPTnlrME1uZEFhZ3VDeTJoY1BRM3E0MUJsWHdTZmt3M0NaVkRNdF9WNjF0U24xdV91T25vNDVyU21va3NCcWZaeWRGN2tMMTlKOEdPQ3MtOXZ3Vm5yQQ?oc=5",
-      "image": "https://backoffice.channel24bd.tv/media/imgAll/2026December/PLATE/siksha-sfr-seshe-ferar-pthe-vzabh-durghtna-1797483957.jpg"
-    },
-    {
-      "category": "student",
       "title": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫",
       "summary": "চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা চালক নিহত; শিক্ষকসহ আহত ১৫ Chandpur Times",
       "source": "Chandpur Times",
@@ -31,6 +81,26 @@
       "datetime": "2026-12-17T05:00:45.000Z",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVllIRUZDOE9aR3NOLXJFLS0ySnlNaXJCTVBPa0tNYlkwdlhtMlZCYXJkMGFZVXIxaEZ4QWd0ZHF0d1hUS0c0d3AtQVQtYmVRUmU2d1JhSGNVd0NhX2JSTEdES0J5V1ZVX2VSYkVXRi1PQnF1ZkNIa3hteUJDb3JOc1FtTkZ4VDZSVG9rNlk3RnNVeHFPRlFDOFpjYi00VVBVb2JzMTZaMGVlckNNUDU0b0ktM3NlZVZ4NWNpYm8xbncyMklmU2YyOTNScHBrMFFEbmVrN0hlVVNKTlE2NmlFOTE1ajl5RExqX1VMS0xtdzZBeTk3SjFxc1lfX0VCLVpiU2Y0SGc0QURHZ25YMW01MmRSblZ1U3RfakVMTG51RWJjTmJ5dVk1WUJ3?oc=5",
       "image": "https://chandpurtimes.com/wp-content/uploads/2026/12/21-1.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ফেনীতে দুর্ঘটনায় শিক্ষা সফরের বাস, আ/হত ১৫ শিক্ষক-শিক্ষার্থী",
+      "summary": "ফেনীতে দুর্ঘটনায় শিক্ষা সফরের বাস, আ/হত ১৫ শিক্ষক-শিক্ষার্থী শিক্ষা সংবাদ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T05:00:32.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKRjhWY29LcWhvQ1BKYUs3MHk5aFVITWxlUU9BX25YMUJVTEZYRmsyQWd6bk9jQWxGVDNlbzhhTzN3aHRScTZQakV1QVVjdkVGMmpJYnc1QkhvLVF6X2FnaTFUSQ?oc=5",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/picnic-shikshasangbad.webp"
+    },
+    {
+      "category": "student",
+      "title": "ফেনীতে দুর্ঘটনায় শিক্ষা সফরের বাস, আ/হত ১৫ শিক্ষক-শিক্ষার্থী",
+      "summary": "চাঁদুপর: চাঁদুপর কলেজের পদার্থবিদ্যা বিভাগের শিক্ষার্থীদের নিয়ে শিক্ষাসফরে চট্টগ্রাম গিয়েছিলেন বিভাগের শিক্ষকরা। সফর শেষে চাঁদপুর ফেরার পথে ফেনীর মহিপালে বাসটি দুর্ঘটনাকবলিত হয়। ঘটনাস্থলেই মারা যান বাসচালক। এই ঘটনায় আহত হয়েছেন ১৫ শিক্ষক-শিক্ষার্থী। বৃহস্পতিবার (১৭ ডিসেম্বর) ভোর ৬",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T04:59:08.000Z",
+      "url": "https://shikshasangbad.com/university/national/29393/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/picnic-shikshasangbad.webp"
     },
     {
       "category": "student",
@@ -154,16 +224,6 @@
     },
     {
       "category": "student",
-      "title": "ছোট্ট আবিরার আবদার রাখলেন প্রধানমন্ত্রী, দেড় হাজার কোটির সেতু অনুমোদন",
-      "summary": "ছোট্ট আবিরার আবদার রাখলেন প্রধানমন্ত্রী, দেড় হাজার কোটির সেতু অনুমোদন শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T03:45:25.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5POW5Kc0o3WWlNbEEwSWZtMjh6TTQxZ0J5STJUSkpCcG5qSE1maDQtMi1wTXU3eTlLRXdqY25OeW0za3U0SlNISlRkcUszUlF6WnJr?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/potuyakhali-shikshasangbad-1.webp"
-    },
-    {
-      "category": "student",
       "title": "ছোট্ট আবিরার আবদার রাখলেন প্রধানমন্ত্রী, দেড় হাজার কোটির সেতু অনুমোদন",
       "summary": "পটুয়াখালী: পটুয়াখালীর লোহালিয়া নদীর ওপর ১ হাজার ৪৮৮ কোটি ৪৯ লাখ টাকা ব্যয়ে বগা সেতু নির্মাণ প্রকল্প অনুমোদন দিয়েছে একনেক, যা পটুয়াখালীর বাউফলের দ্বিতীয় শ্রেণির শিক্ষার্থী আবিরা বিনতে মাহমুদের চিঠির পরিপ্রেক্ষিতে নেওয়া উদ্যোগ। শুধু তাই নয়, শিশুটির নামেই সেতুটির নামকরণের সিদ্",
       "source": "শিক্ষা সংবাদ",
@@ -211,26 +271,6 @@
       "datetime": "2026-12-17T02:48:50.000Z",
       "url": "https://shikshasangbad.com/others/29383/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/bgb-shikshasangbad-3.webp"
-    },
-    {
-      "category": "student",
-      "title": "সরকারি স্কুলে ভর্তি পরীক্ষা শুরু, চলবে ১৯ ডিসেম্বর পর্যন্ত",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ঢাকা মহানগরীর সরকারি স্কুলের ভর্তি পরীক্ষা আজ থেকে শুরু হচ্ছে। তিন গ্রুপে বিভক্ত হয়ে অনুষ্ঠিত হতে যাওয়া এই ভর্তি পরীক্ষা চলবে আগামী ১৯ ডিসেম্বর পর্যন্ত। মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তর (মাউশি) সূত্রে জানা গেছে, ঢাকা মহানগরীর এরপর ‘বি’ গ্রুপের বিদ্যালয়গুল",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T02:48:01.000Z",
-      "url": "https://shikshasangbad.com/secondary/29382/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/school-shikshasangbad-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "বিজয় দিবসের আলোচনায় পাকিস্তানের সঙ্গে এক থাকার মন্তব্য, তোপের মুখে শিক্ষার্থী",
-      "summary": "ঢাকা: মহান বিজয় দিবস উপলক্ষে জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ে আয়োজিত এক আলোচনা সভায় ‘পূর্ব পাকিস্তান ও পশ্চিম পাকিস্তান এক থাকলে পারমাণবিক পরাশক্তি হতো এই দেশ এবং ভারত আজ আধিপত্য বিস্তার করতে পারত না’ এ মন্তব্য করেন বিশ্ববিদ্যালয়ের এক শিক্ষার্থী। এমন মন্তব্যের জেরে বক্তব",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T02:11:03.000Z",
-      "url": "https://shikshasangbad.com/university/public/29380/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/nuzrul-university-shikshasangbad.webp"
     },
     {
       "category": "student",
@@ -491,16 +531,6 @@
       "datetime": "2026-12-16T16:57:43.000Z",
       "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg"
-    },
-    {
-      "category": "student",
-      "title": "আকাশ যোগাযোগে আঞ্চলিক হাব হওয়ার সক্ষমতা রাখে বাংলাদেশ: রাষ্ট্রপতি",
-      "summary": "ঢাকা: বাংলাদেশ আকাশ যোগাযোগের ক্ষেত্রে একটি গুরুত্বপূর্ণ আঞ্চলিক হাব হয়ে ওঠার সক্ষমতা রাখে বলে মন্তব্য করেছেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর। তিনি বলেন, ‘হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের থার্ড টার্মিনাল দেশের যাত্রী চলাচল, বাণিজ্য ও কার্গো ব্যবস্থাপনাকে আরও দ্রুত ও দক",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T16:41:12.000Z",
-      "url": "https://shikshasangbad.com/others/29378/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/fakrul-shikshasangbad-3.webp"
     },
     {
       "category": "ai",
@@ -771,36 +801,6 @@
       "datetime": "2026-12-15T21:45:14.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:34:10.000Z",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900"
-    },
-    {
-      "category": "ai",
-      "title": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-      "summary": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:23:38.000Z",
-      "url": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Google-Gemini-free-AI-agent.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to ",
-      "source": "The Verge · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T21:09:49.000Z",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&strip=all&crop=0%2C10.735416741667%2C100%2C78.529166516666&w=1200"
     }
   ]
 }
