@@ -1,7 +1,37 @@
 {
-  "fetchedAt": "2026-12-17T20:06:31.622Z",
+  "fetchedAt": "2026-12-17T20:48:19.338Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
+      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:26:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "ai",
+      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+      "summary": "The company chased EV hype for 12 years with few results.",
+      "source": "Engadget",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:17:58.000Z",
+      "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/",
+      "image": "https://www.engadget.com/img/gallery/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/l-intro-1797538584.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027.",
+      "summary": "Nvidia or Anthropic? Here's Which Stock Analysts Expect to Perform Better by the End of 2027. The Motley Fool",
+      "source": "The Motley Fool",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:16:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSzFIbThrQ0pKMUxac0YyVFhYMW95U1BfMHhJWW1tTVpJNGlYTVFGYllDN2tTd2ZjREo3ek9Bdndody1NeEt0UzU5aEE4cG1ON0EzMkZ1eU1DMGYtR3V5ZWh1UklIYUQ4aVpYektjRDNvcmZVOG5iVndLX1pwSVQwWkdfc2hYQ2JNamhIS0loSWtKanowNWx1T1hpRWhFbFh4UnZ1R3RaU2NfZjEzcnNkc1lCN3pORVV0eHhqSWRmX21sM1djRk1lRFlEZUZrMVk?oc=5",
+      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fab523b40f3535bf7431546cc0466bbf791f86fd6-1439x725.png&w=1200&op=resize"
+    },
     {
       "category": "ai",
       "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
@@ -11,6 +41,26 @@
       "datetime": "2026-12-17T20:02:05.000Z",
       "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png"
+    },
+    {
+      "category": "student",
+      "title": "মৃত্যুর পর প্রথম পরীক্ষা: কবরের প্রশ্ন ও প্রস্তুতির ৭ আমল",
+      "summary": "দুই ফেরেশতা মৃত ব্যক্তিকে বসিয়ে জীবনের সবচেয়ে গুরুত্বপূর্ণ তিনটি মৌলিক প্রশ্ন করেন। কিন্তু দুনিয়ার পরীক্ষার মতো এখানে মুখস্থবিদ্যা দিয়ে উত্তর দেওয়া সম্ভব নয়",
+      "source": "প্রথম আলো",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:00:00.000Z",
+      "url": "https://www.prothomalo.com/religion/islam/h60qeb5n9t",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/thn3r48q/WhatsApp-Image-2023-04-29-at-17.27.33-1.jpeg"
+    },
+    {
+      "category": "ai",
+      "title": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
+      "summary": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them Scientific American",
+      "source": "Scientific American",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:00:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMVhmRkRKU01hRzl0c2tWLU51T3VXTnJ1TS1VT1YtMGxteG9IbGRCMXB3OHZmVDBROVQ2YUZoVEJ0c2lFNHRwV1lJYTVYZF94ZFlOZEk3UWdCa1F0VnlXR1NWSjI1Z2FwUjlQZVlOZEVFcUJPRk1EeGlqWUJjMFJwR0VQWDFmeHBLQVppZm1TcmxLdVVVZ1NGaUYyMzc2VW5RazMta1dYQktIRlhJSlRhNkI4cVdfN2Iyd1ZJWExwRzNZUnlzc1NlUkVBMGNoY1dQQkdjQmxMbzFSelk?oc=5",
+      "image": "https://static.scientificamerican.com/dam/asset/22f57600-14ff-46ec-8e3d-5ffa0fccdc73/DNA.jpg?m=1797539261.037&w=1200"
     },
     {
       "category": "student",
@@ -44,6 +94,16 @@
     },
     {
       "category": "ai",
+      "title": "Anthropic unveils 270 AI-identified biological research leads, pledges $100M for follow-up studies",
+      "summary": "Anthropic unveils 270 AI-identified biological research leads, pledges $100M for follow-up studies Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:52:02.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZVAwbXFVZzE1eFhwOGN3ZHF1TUpiNHBtcXJVcEJiNGpXQk5UelFtNHM0UEhEU0RzWkRxQjFjcUpiUmtZZ2ZSNGNNX2FXMjVCZnhkQ0l4M3pNUXlzVnFYMmRqQlhIQ1hkMXpWM3N5WmFZQ2FhbFhlaVljRU1lOTlHZVBFR2N5aXJHRXhiUmhTdzJ0SXZYMkl4b2pUaV9pLXV5Qzl6Y2o3cWpZTjJsbEhEdjFtRDk0MGR1enoyaWY0RkNaeVlWVXFmbDh2WUlhay1yNDdyYg?oc=5",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/17/thumbs_b_c_bd7eaaf5afcb6ec83e56d96f26e43af0.jpg"
+    },
+    {
+      "category": "ai",
       "title": "Small pipes could be a big business—if Autofac can automate it",
       "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities e",
       "source": "TechCrunch · AI",
@@ -51,6 +111,16 @@
       "datetime": "2026-12-17T19:30:32.000Z",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
+    },
+    {
+      "category": "student",
+      "title": "ক্রস-বর্ডার শিক্ষা",
+      "summary": "ক্রস-বর্ডার শিক্ষা The Business Standard",
+      "source": "The Business Standard",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:26:44.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOWVKYWJhdHh4MjUwOEpjMDhmRXRVdDlGMkFsbmFEQ0RpbkFfUl91N05WRDNqMjkzRUN0dVFLaGF2ZE1DR2lLZVIzRlhUdjcwMXRqYllVR0s5LVRsQm5NQmJ2el8tN2c2WkxVR1NFbHBZWmRYX1dwMUxLNHFtTTF0REJsSVF6WmRIeXhFS3R3NjFjZVZPWmZpSzY2MFpnSDlxRU54d2J3dkJyYjAtQTJpOUZoR0t4WE9XcmRhTVFFM2pQcmhYUHBPWHdqLXNLMVN5Z2lXUkpMVzY1TXFUVEp6dUdCdW9XbThNSGxuOFBLeklOdXFaY3JtQ0hBYUE5Q0VZY2cwaDR0YmtpS0M2bW80?oc=5",
+      "image": "https://tbsnews.net/sites/all/themes/sloth/banner.png"
     },
     {
       "category": "ai",
@@ -71,16 +141,6 @@
       "datetime": "2026-12-17T19:05:41.000Z",
       "url": "https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/",
       "image": "https://www.engadget.com/img/gallery/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/l-intro-1797534305.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন",
-      "summary": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু, নতুন ভর্তি ৫৩৯ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T18:56:37.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSFpUTGNnNld4ellETk5MeUVMeXF0YTNsM1NhcDFZaXZZY3lxeGNINV9heDBGX3lIci1iZjhmRDBlZjJjR0huX3NNdnE0aHRWY3RPckRLelktcHZrZE56aUVTSmxhRjVfek4zRHpabTd6N3pKbDdQa2h5WmRwNWtldW9R?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
     },
     {
       "category": "ai",
@@ -163,6 +223,26 @@
       "image": "https://www.dailysakalbela.com/assets/images/post/1782295958d6uFk0nF.webp"
     },
     {
+      "category": "student",
+      "title": "কেনিয়ায় অ্যানথ্রাক্সে আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, ভর্তি ২০",
+      "summary": "কেনিয়ায় অ্যানথ্রাক্সে আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, ভর্তি ২০ https://www.dailysakalbela.com/",
+      "source": "https://www.dailysakalbela.com/",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:08:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmlLNDFieXM0bjh6QnZMVW5qYmFBNjFOZjhuN2NxdFlEUjhpZmhiWmRrTUgwMEJpRUFwQWxteGg0ano3dHZaaUxFdzV0Rk03QWFrU2xnLTlkckxPUjI4RzlOVGlyZ1ZJMVFkVTFndEZKWG02SS1DWVFNNGVFUEQ4MjNiNXFvR01XaV9idENGQWpfWW45OGd3VWtXT3ZYZExnR3MxSDI2LUlnSXl2YzZXVU1LS0tCdGtmOWxR?oc=5",
+      "image": "https://www.dailysakalbela.com/assets/images/post/1797496810Qj13btJb.webp"
+    },
+    {
+      "category": "student",
+      "title": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’",
+      "summary": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’ bdnews24.com",
+      "source": "bdnews24.com",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:06:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeTNhbTZFbjNSc0FOT0lmWk1UOV9ZVHBFSFlYWjBxVHR4VXVfRk4zSEFBeXNlRlNnT0I5MzhPM0hFaXFESHlVUVdDVEhLMDM4dmRsNUxR?oc=5",
+      "image": "https://media.assettype.com/bdnews24/2026-12-17/vya1t9ja/Komol-dadar-pathshalathumb17122026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
+    },
+    {
       "category": "ai",
       "title": "Meta’s Muse wants to be the voice of your app",
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
@@ -211,26 +291,6 @@
       "datetime": "2026-12-17T17:52:06.000Z",
       "url": "https://www.zdnet.com/tech/third-party-android-launchers-cant-access-google-discover/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1237940023_9561fc.jpg"
-    },
-    {
-      "category": "student",
-      "title": "পুনঃভর্তি ফি ও সহায়ক বইয়ের বিরুদ্ধে কুমিল্লায় অনশন",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: শিক্ষার্থীদের কাছ থেকে পুনঃভর্তি ফি আদায় এবং ডোনেশনের মাধ্যমে সহায়ক বই পাঠ্য করার প্রতিবাদে কুমিল্লা শিক্ষাবোর্ডের সামনে অবস্থান কর্মসূচি ও প্রতীকী অনশন পালন করা হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) কুমিল্লা শিক্ষাবোর্ডের সামনে কুমিল্লা বাঁচাও মঞ্চের উদ্যোগে এ কর",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:50:11.000Z",
-      "url": "https://shikshasangbad.com/secondary/29503/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/cumilla.webp"
-    },
-    {
-      "category": "student",
-      "title": "পিচ্ছিল মাঠে হ্যান্ডবল, আহত জাবির একাধিক খেলোয়াড়",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: বৃষ্টিতে ভেজা ও পিচ্ছিল মাঠে জোর করে আন্তঃহল হ্যান্ডবল ম্যাচ আয়োজনের অভিযোগ উঠেছে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) শারীরিক শিক্ষা অফিসের বিরুদ্ধে। এতে একাধিক খেলোয়াড় আহত হয়েছেন, যাদের মধ্যে এক খেলোয়াড় গুরুতর আহত অবস্থায় হাসপাতালে চিকিৎসাধীন রয়েছেন। এ ঘটনায় ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:49:52.000Z",
-      "url": "https://shikshasangbad.com/university/autonomous/29505/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Jahangirnagar-UNI.webp"
     },
     {
       "category": "student",
@@ -294,16 +354,6 @@
     },
     {
       "category": "student",
-      "title": "বিশ্ববিদ্যালয়ে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠা করবে ইউজিসি",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: শিল্পায়ন ত্বরান্বিত করা এবং নতুন কর্মসংস্থানের সুযোগ তৈরির লক্ষ্যে দেশের বিশ্ববিদ্যালয়গুলোতে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠার উদ্যোগ নেওয়া হবে বলে জানিয়েছেন বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুরি কমিশনের (ইউজিসি) সদস্য অধ্যাপক ড. আব্দুল্লাহ-আল-মামুন। তাঁর মতে, বিশ্",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:25:29.000Z",
-      "url": "https://shikshasangbad.com/university/public/29491/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/13.webp"
-    },
-    {
-      "category": "student",
       "title": "মেডিকেলে ভর্তির পরীক্ষায় প্রতি আসনে লড়বেন ১৬ জন",
       "summary": "মেডিকেলে ভর্তির পরীক্ষায় প্রতি আসনে লড়বেন ১৬ জন bdnews24.com",
       "source": "bdnews24.com",
@@ -311,16 +361,6 @@
       "datetime": "2026-12-17T17:16:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9vOUQ3c2o2dEhCUmRmTjVkY0g4NTZVN3FrUTVPVjJyeDRMeEU4ZnVvR21qVVN2dlZhZlhIanBaVWJ4SjhnOEFQTXd4TXpJX2dZeWUxVlQ2S0tVTl9pRHc?oc=5",
       "image": "https://media.assettype.com/bdnews24/2026-11-25/amlqhyf5/medical_examination_test_090224_01.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
-    },
-    {
-      "category": "student",
-      "title": "ফেনীর মহিপালে চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা : চালক নিহত",
-      "summary": "ফেনীর মহিপালে চাঁদপুর সরকারি কলেজের শিক্ষা সফরের বাস দুর্ঘটনা : চালক নিহত Daily Chandpur Khobor",
-      "source": "Daily Chandpur Khobor",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:13:58.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQVFpkWDNkYmNuV3ctRHhfMkctczdzZVN0WmFEVWdhUDZIMm9INENtM3NTZTBCZnM5NnR0SnA5M0dldk9oZFlaTktEWG0xLXd1X1JWcVlLZEFKMVNVdjRSWjZEekhVanVXSkpBT1BDVHluTVpacVF4QThqOEFKdmlIWElvQ0hBdGxlY1ZZeExQUGZtaDdUVmZySWV3LS1wV3pjTGNTSC1QbF9KLW9OWEdac1E0N0V3N0x3NmhyZl94TkNqZnh1RlIxOE1PVEhadVVSaHhpYVB6cV85OElFZ096N2R0Rzdnb2xmNmRMdTN0U3IzcVF4S2FkLTlfd09KUGRzeWgzbWt6SWRNSVJDaHFqVkZKTmZfeVJsS1ZkNHc1Vzg0R2pJcDlwcU1WOEZsdVlCam9pMzlTY0I4a19ETWxCTmxreFlIdjU0d2NV?oc=5",
-      "image": "https://chandpurkhobor.com/wp-content/uploads/2026/12/durgotona.jpg"
     },
     {
       "category": "ai",
@@ -353,16 +393,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
     },
     {
-      "category": "student",
-      "title": "মানুষের বাকস্বাধীনতা রয়েছে, তবে কারও চরিত্র হননের অধিকার নেই: শিক্ষামন্ত্রী",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহসানুল হক মিলন বলেছেন, মানুষের বাকস্বাধীনতা রয়েছে, তবে কারও চরিত্র হননের অধিকার নেই। সব অধিকারেরই কিছু সীমাবদ্ধতা রয়েছে। অনেকেই জানেন না তাদের কী কী অধিকার রয়েছে। বিগত সময়ে কারও সন্তান কোথায় গুম হয়েছেন, সে তথ্য জ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:59:14.000Z",
-      "url": "https://shikshasangbad.com/university/national/29494/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/em.webp"
-    },
-    {
       "category": "ai",
       "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
       "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass",
@@ -384,16 +414,6 @@
     },
     {
       "category": "student",
-      "title": "কিশোরগঞ্জে হাসপাতাল থেকে চুরি হওয়া নবজাতক উদ্ধার",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: কিশোরগঞ্জ ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতাল থেকে চুরি হওয়া একদিন বয়সী এক নবজাতককে উদ্ধার করেছে পুলিশ। এ ঘটনায় মীম (৩৮) নামে এক নারীকে গ্রেফতার করা হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টার দিকে কিশোরগঞ্জের পাকুন্দিয়া পৌরসভার সৈয়দগাঁও এলাকায় অভিযান চালিয়ে মী",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:46:20.000Z",
-      "url": "https://shikshasangbad.com/others/29489/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Netrocona-1.webp"
-    },
-    {
-      "category": "student",
       "title": "শরীয়তপুরে পরিত্যক্ত ঘরে বিস্ফোরণে আহত তরুণ মারা গেছেন, জানাল পুলিশ",
       "summary": "শরীয়তপুরের নড়িয়া উপজেলার একটি পরিত্যক্ত ঘরে বিস্ফোরণে আহত এক যুবকের মৃত্যু হয়েছে। গতকাল বুধবার রাতে ঢাকা মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি মারা যান।",
       "source": "প্রথম আলো",
@@ -401,16 +421,6 @@
       "datetime": "2026-12-17T16:43:19.000Z",
       "url": "https://www.prothomalo.com/bangladesh/district/6g576gi5bd",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/m8zorskk/WhatsApp-Image-2026-12-17-at-10.29.37-PM.jpeg"
-    },
-    {
-      "category": "student",
-      "title": "ম্যালেরিয়া নিয়ন্ত্রণে বড় সাফল্য বাংলাদেশের",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: ম্যালেরিয়া নিয়ন্ত্রণে উল্লেখযোগ্য সাফল্য অর্জন করেছে বাংলাদেশ। বিশ্ব স্বাস্থ্য সংস্থার (ডব্লিউএইচও) সদ্য প্রকাশিত ‘ওয়ার্ল্ড ম্যালেরিয়া রিপোর্ট ২০২৬’ অনুযায়ী, ২০১৫ সালের তুলনায় ২০২৫ সালে দেশে ম্যালেরিয়ায় আক্রান্তের হার ও মৃত্যুহার—উভয়ই অন্তত ৭৫ শতাংশ ক",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:31:32.000Z",
-      "url": "https://shikshasangbad.com/others/29487/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/WHO.webp"
     },
     {
       "category": "ai",
@@ -433,16 +443,6 @@
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/84byf1t8/gazipurdh071620261217sreepur-book-2.jpg"
     },
     {
-      "category": "student",
-      "title": "ওসমান হাদি হ/ত্যা: খু/নি/দে/র ফেরত চায় জাতীয় বিপ্লবী পরিষদ",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: ইনকিলাব মঞ্চের আহ্বায়ক শহীদ শরীফ ওসমান বিন হাদি হত্যাকাণ্ডে জড়িত ব্যক্তিদের ভারত থেকে দেশে ফিরিয়ে এনে বিচারের মাধ্যমে সর্বোচ্চ শাস্তি নিশ্চিত করার দাবি জানিয়েছে জাতীয় বিপ্লবী পরিষদ। একই সঙ্গে হাদির নিরাপত্তা নিশ্চিত করতে ব্যর্থতা এবং হত্যাকাণ্ডের পর অভিযুক্তদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:01:51.000Z",
-      "url": "https://shikshasangbad.com/others/29482/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/osman-hadi.webp"
-    },
-    {
       "category": "ai",
       "title": "Your Meta Quest is getting HBO Max, Paramount+, and over 20 3D Peacock movies",
       "summary": "This upgrade sets the stage for Meta’s VR Glasses launch next spring.",
@@ -463,16 +463,6 @@
       "image": "https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg"
     },
     {
-      "category": "student",
-      "title": "নতুন উপাচার্যকে ঘিরে বাউবিতে পরিচিতি সভা",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের (বাউবি) নবনিযুক্ত উপাচার্য অধ্যাপক ড. মুহাম্মদ মেজবাহ্-উল-ইসলামের সাথে বিশ্ববিদ্যালয়ের শিক্ষক, কর্মকর্তা ও কর্মচারীদের এক পরিচিতি ও মতবিনিময় সভা অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বাউবি কেন্দ্রীয় সম্মেলন ও প্রশিক্ষণ কেন",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:43:11.000Z",
-      "url": "https://shikshasangbad.com/university/public/29481/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/BOU.webp"
-    },
-    {
       "category": "ai",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
@@ -481,16 +471,6 @@
       "datetime": "2026-12-17T15:21:16.000Z",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষায় আগ্রহ বাড়াতে শিশুদের হাতে স্কুল ব্যাগ তুলে দিল ওয়ার্ল্ড ভিশন",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: শিশুদের লেখাপড়ায় উদ্বুদ্ধ করা ও শিক্ষাপ্রতিষ্ঠানে অংশগ্রহণ বৃদ্ধির লক্ষ্যে ওয়ার্ল্ড ভিশন বাংলাদেশ’র আয়োজনে ৯ শতাধিক শিশুর মাঝে স্কুল ব্যাগ বিতরণ কার্যক্রমের উদ্বোধন করা হয়েছে। প্রথম দিন ১০০ শিশুর হাতে ব্যাগ তুলে দেওয়া হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টা",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:21:05.000Z",
-      "url": "https://shikshasangbad.com/others/29478/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/bag.webp"
     },
     {
       "category": "ai",
@@ -521,16 +501,6 @@
       "datetime": "2026-12-17T15:00:00.000Z",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
-    },
-    {
-      "category": "student",
-      "title": "কর্মস্থলে অনুপস্থিতি, এনবিআরের কর্মকর্তা ইরফান চৌধুরী চাকরিচ্যুত",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: অনুমতি ছাড়াই দীর্ঘদিন কর্মস্থলে অনুপস্থিত থাকা এবং ‘পলায়ন’-এর অভিযোগ প্রমাণিত হওয়ায় জাতীয় রাজস্ব বোর্ডের (এনবিআর) এক কর্মকর্তাকে চাকরি থেকে অপসারণ করা হয়েছে। অপসারিত কর্মকর্তা হলেন- কুমিল্লার কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেটের সহকারী রাজস্ব কর্মকর্তা ইরফ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:50:33.000Z",
-      "url": "https://shikshasangbad.com/others/29476/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/NBR-Shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -734,16 +704,6 @@
     },
     {
       "category": "ai",
-      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "summary": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
-      "source": "Engadget",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T20:46:19.000Z",
-      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
-      "image": "https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg"
-    },
-    {
-      "category": "ai",
       "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "source": "WIRED · AI",
@@ -801,6 +761,46 @@
       "datetime": "2026-12-16T18:30:00.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch",
+      "source": "The Verge · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T18:20:59.000Z",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T18:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
+    },
+    {
+      "category": "ai",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:39:53.000Z",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+    },
+    {
+      "category": "ai",
+      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:27:15.000Z",
+      "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
     }
   ]
 }
