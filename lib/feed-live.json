@@ -1,7 +1,57 @@
 {
-  "fetchedAt": "2026-12-17T19:29:14.156Z",
+  "fetchedAt": "2026-12-17T20:06:31.622Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+      "summary": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translati",
+      "source": "The Decoder",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:02:05.000Z",
+      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png"
+    },
+    {
+      "category": "student",
+      "title": "কাল মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা, প্রার্থীদের জন্য পাঁচ জরুরি নির্দেশনা",
+      "summary": "কাল মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা, প্রার্থীদের জন্য পাঁচ জরুরি নির্দেশনা Eimattro",
+      "source": "Eimattro",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:55:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CNWluU01NTmxlbWtSYUtHZnFHOU8xNnJxV0JNTFUxRjQzelh6bGE2UUI2X2UyU3BXTkNWNkx2bmtkNVpScHV0VklFRDBObWUzMmhWWXY2bDBLMlBuZUxKWk13?oc=5",
+      "image": "https://api.eimattro.com/uploads/dda07bb5-d63b-4110-a27d-98bbfba01fe3.jpg"
+    },
+    {
+      "category": "student",
+      "title": "কাল মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা, ৯৩ হাজার ৫১৯ পরীক্ষার্থীর লড়াই আসনপ্রতি সাতজনের",
+      "summary": "কাল মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা, ৯৩ হাজার ৫১৯ পরীক্ষার্থীর লড়াই আসনপ্রতি সাতজনের Eimattro",
+      "source": "Eimattro",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:55:52.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKV1JhZ2ZfemlYY3BVVVRhWlhsaFBEUEJyMnlVTXVWbkJJVlY0ay14X0pvblMtdklYWTk5R2Vzbjh5dVpzQ19fcTg0Wm53a3lxbll3WkFWSDJCam81QUlkdnVB?oc=5",
+      "image": "https://api.eimattro.com/uploads/47ab1cf2-4bb0-4fff-9cf2-6f2e0a848685.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:55:41.000Z",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+    },
+    {
+      "category": "ai",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities e",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T19:30:32.000Z",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
+    },
     {
       "category": "ai",
       "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
@@ -104,23 +154,13 @@
     },
     {
       "category": "student",
-      "title": "কেনিয়ায় অ্যানথ্রাক্সে আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, ভর্তি ২০",
-      "summary": "কেনিয়ায় অ্যানথ্রাক্সে আক্রান্ত জলহস্তীর মাংস খেয়ে ৫ জনের মৃত্যু, ভর্তি ২০ https://www.dailysakalbela.com/",
+      "title": "জাপানের অভিজ্ঞতা কাজে লাগিয়ে প্রাথমিক শিক্ষায় সংস্কার আনবে সরকার",
+      "summary": "জাপানের অভিজ্ঞতা কাজে লাগিয়ে প্রাথমিক শিক্ষায় সংস্কার আনবে সরকার https://www.dailysakalbela.com/",
       "source": "https://www.dailysakalbela.com/",
       "date": "2026-12-18",
-      "datetime": "2026-12-17T18:08:41.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQmlLNDFieXM0bjh6QnZMVW5qYmFBNjFOZjhuN2NxdFlEUjhpZmhiWmRrTUgwMEJpRUFwQWxteGg0ano3dHZaaUxFdzV0Rk03QWFrU2xnLTlkckxPUjI4RzlOVGlyZ1ZJMVFkVTFndEZKWG02SS1DWVFNNGVFUEQ4MjNiNXFvR01XaV9idENGQWpfWW45OGd3VWtXT3ZYZExnR3MxSDI2LUlnSXl2YzZXVU1LS0tCdGtmOWxR?oc=5",
-      "image": "https://www.dailysakalbela.com/assets/images/post/1797496810Qj13btJb.webp"
-    },
-    {
-      "category": "student",
-      "title": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’",
-      "summary": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’ bdnews24.com",
-      "source": "bdnews24.com",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T18:06:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeTNhbTZFbjNSc0FOT0lmWk1UOV9ZVHBFSFlYWjBxVHR4VXVfRk4zSEFBeXNlRlNnT0I5MzhPM0hFaXFESHlVUVdDVEhLMDM4dmRsNUxR?oc=5",
-      "image": "https://media.assettype.com/bdnews24/2026-12-17/vya1t9ja/Komol-dadar-pathshalathumb17122026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
+      "datetime": "2026-12-17T18:09:14.000Z",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVVl4SVhDZF9XZ0lRcndULVpfcFdoaV9kX3lLU0VXckxQRURLRmpxWVM5TThRLVdGWDFteWUzNGZOTndzNTNnSWRhaFIwMTJra1FnSUdsbWtKQzV2Q013X1FYdTVsTEctOHh2NTZGNm5HclF4MEJ4dVZUMkxXb0tieWE0eG8?oc=5",
+      "image": "https://www.dailysakalbela.com/assets/images/post/1782295958d6uFk0nF.webp"
     },
     {
       "category": "ai",
@@ -201,6 +241,16 @@
       "datetime": "2026-12-17T17:48:28.000Z",
       "url": "https://www.prothomalo.com/bangladesh/2gfhagi52j",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/dnk9jqx3/Teachers-Network.jpg"
+    },
+    {
+      "category": "student",
+      "title": "Leveraging families as assets in promoting secondary school success in Bangladesh",
+      "summary": "Leveraging families as assets in promoting secondary school success in Bangladesh Brookings",
+      "source": "Brookings",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:47:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjY1LUREU0NqVkVLd2hJZmNjYmlQOEFvRHNnM1VBdHRWUWF5WXRZRFk2RlFhUHc4WHhqeXRiYmRPZmZaR01LQjlKMmZOcVFXOHJVZ21yc1dUdHFNRXA0Y0xpU1BLZ2hMSlpLN2RQay1xRU9vWHV4S1B5WkhTckhNdFhmTU5BTXhJcHhQcFNmdUYwN205bmZiS0RpM1ZETWRDblROd0h2UnNSME9odE9yaFg1ajFvMFEz?oc=5",
+      "image": "https://www.brookings.edu/wp-content/uploads/2026/12/change-sprints-family-engagement-vid-bangladesh.jpg"
     },
     {
       "category": "ai",
@@ -403,16 +453,6 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg"
     },
     {
-      "category": "student",
-      "title": "ইউরোপে পড়ুন বিনা খরচে: রোমানিয়া সরকারি বৃত্তি ২০২৬",
-      "summary": "ইউরোপে পড়ুন বিনা খরচে: রোমানিয়া সরকারি বৃত্তি ২০২৬ ঢাকা ডায়েরি",
-      "source": "ঢাকা ডায়েরি",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:55:22.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdV9Ua0lXNkE0bWJkQzBtUkJCSmR5SHBQMDRmQk02bS1JX19DQmNBaUZBYVFhZ3R3cHktWWVGVTJyU3ZwQ1pKY2R1aDl5bXZQUEZBRE1PVGV5TEswcDYxaWs4VEVOcDhFRG45WXBBRlBKQ3Vwb193RGVXMHBLZHJnSmhBdGxOb0JLQWd4c0F5aFZxUFBTNzNQcQ?oc=5",
-      "image": "https://thedhakadiary.com/storage/combined/combined_1790294975_6ab5bbbf43dae.jpg"
-    },
-    {
       "category": "ai",
       "title": "LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason",
       "summary": "Because gamers really need AI tips on demand.",
@@ -574,18 +614,8 @@
     },
     {
       "category": "ai",
-      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place",
-      "source": "The Decoder",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T11:56:38.000Z",
-      "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/gemini_4_logo_wall.png"
-    },
-    {
-      "category": "ai",
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check.",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "source": "WIRED · AI",
       "date": "2026-12-17",
       "datetime": "2026-12-17T11:45:00.000Z",
@@ -771,36 +801,6 @@
       "datetime": "2026-12-16T18:30:00.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch",
-      "source": "The Verge · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T18:20:59.000Z",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T18:00:00.000Z",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
-    },
-    {
-      "category": "ai",
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T17:39:53.000Z",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "image": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
     }
   ]
 }
