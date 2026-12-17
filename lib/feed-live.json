@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-17T01:15:31.161Z",
+  "fetchedAt": "2026-12-17T02:04:38.294Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "জালালুদ্দিন রুমির এক গল্পের শিক্ষা: শব্দ আলাদা, সত্য এক",
+      "summary": "জালালুদ্দিন রুমির এক গল্পের শিক্ষা: শব্দ আলাদা, সত্য এক",
+      "source": "প্রথম আলো",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T01:45:00.000Z",
+      "url": "https://www.prothomalo.com/onnoalo/others/zysgohcxg0",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/zxrzgp4d/WhatsApp-Image-2026-12-16-at-9.39.41-PM.jpeg"
+    },
+    {
+      "category": "ai",
+      "title": "The Justice Department was targeted in an AI-powered cyberattack",
+      "summary": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+      "source": "Engadget",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T01:39:32.000Z",
+      "url": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+      "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg"
+    },
     {
       "category": "ai",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -24,36 +44,6 @@
     },
     {
       "category": "ai",
-      "title": "Jim Cramer sizes up Anthropic's lead in AI",
-      "summary": "Jim Cramer sizes up Anthropic's lead in AI CNBC",
-      "source": "CNBC",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T00:47:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSEhBY1Z5aDZLMHloM3MtWE1TTFFBMWJ6VnBVRlBhOEw1VlJjOHpZMmNqLTJBX1BOdzBLYVNCMXFtSHdkaWZQMW4tU05QSC1JVnR4NlFPUW83dmFtWVRDQURmV1RVSWpndTloZFFpeGFEUnNqd0RMaS10OFQzTF9JSHEyMFFkM2s4VVZzQg?oc=5",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572723-1797467046041-1797464529743-f047853a-98d5-4295-9e31-45cdbf7abad2.jpg?v=1797467047&w=1920&h=1080"
-    },
-    {
-      "category": "ai",
-      "title": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet",
-      "summary": "Jim Cramer says he’s eyeing Anthropic — but wouldn’t pull the trigger just yet CNBC",
-      "source": "CNBC",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T00:27:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWkFmcEh3VU5sNmhKczB2VVNma0ROY1VkMHM4UTNzclo2WXlmU3V6eFFWYnhRQUNDVVdGZ1FkVnhBbXZkLUpGdjNBUmZ5WjdvdU9aYkdYOG05QTV0M3RlQXBjX0ttb2JLY3IyQ2lHWU9WZmQ1WEZKOTBsZ0lkczd6YWloQ2xtLXRtWF9OTk95MzZ1R0xiTzR4b2tqS0stWC0tenBvdmI2cTVRMjJITjJnRdIBtgFBVV95cUxQTHZQaWxwZkdrOW1NWDE2LVhBRG5ZN1hzWmN5RTRZTi0weXRsaTZjWUk3SmEzVnhwVnBveXJvOGR6ZEVZUjNkazZzTkQ2WWRjQVlDMjlOeG9LcDBRSDUyRzBndFNUNDhoZ2hEaGR5RTZZSTNudE5fWnlBOXIxZ3Z2bDFPMURXdVpMT3ZPWFBZQ3hHdWlsN0tCRk5Nc2dqeFE2blpKRTVCbUNWd2p5VTdHS212MDRQUQ?oc=5",
-      "image": "https://image.cnbcfm.com/api/v1/image/108556475-1795186492969-gettyimages-2305372283-AFP_D8394NG.jpeg?v=1795186549&w=1920&h=1080"
-    },
-    {
-      "category": "ai",
-      "title": "I'd wait for a pullback to start a position in Anthropic, says Jim Cramer",
-      "summary": "I'd wait for a pullback to start a position in Anthropic, says Jim Cramer CNBC",
-      "source": "CNBC",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T00:25:55.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeHlDNTBZb20wUWhoZHYzSGVWSmljZ0VJMlZtWEJRSnA2OGhTTld4R1hVWFJhclJja2RycllwY0VVeDI2V1NWQUcydF83aGo4N3dIVEliU2hCeGJNTHVzcm0yWGpfUWNrZXZRS0REckpGOGZEVVJiVlUyTDd4QzJKYWUxT2ROeWVUVVdjQ3FHMWdnZmtMU09XdlRfbUhCZ1cxajFtQ0l1d2JwZlBaaHB5aXNPbFc?oc=5",
-      "image": "https://image.cnbcfm.com/api/v1/image/108572722-1797467032800-1797465860499-1a0f4e07-45aa-4c3f-851e-2204290027ea.jpg?v=1797467034&w=1920&h=1080"
-    },
-    {
-      "category": "ai",
       "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
       "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
       "source": "TechCrunch · AI",
@@ -71,56 +61,6 @@
       "datetime": "2026-12-17T00:09:42.000Z",
       "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
       "image": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic announces Claude Fable 5.2 and Mythos 5.2. They'e already solved black hole physics problems.",
-      "summary": "Anthropic announces Claude Fable 5.2 and Mythos 5.2. They'e already solved black hole physics problems. Mashable",
-      "source": "Mashable",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T00:05:21.000Z",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGw3UFZ0ZUxYWk1VSm9nMXJUNkVIamQxQ1VsVlMtOElpV3ozckEwRWRlVkdrZUdDSkZwV1ZpODQtV1RYR2MxM0Z1UUo1LW9fSXBtZ3RJZ1RkT2hJRnJMQU5KRVZiQ3ZVSFBvM09sNG4taThSb3VKcjdiaEtGTWRDXw?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/02xxzJtSkeXaGJkWbps98ew/hero-image.fill.size_1200x675.v1794258086.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On?",
-      "summary": "Anthropic Faces Backlash as Claude Users Report Sudden Bans: What’s Going On? Yahoo Finance",
-      "source": "Yahoo Finance",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T23:48:35.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZDVPRF9tVkFNMXBoSWluazJEZ1g1V1lTWXR6UEhDY0FaUU9XcFdqd0I1dWxrM3htanBWYks1SlRfNkxsU2RZcGsxbllRT3NFU1otZVNXUGN0a042OUpsOXVZWnhTNFY2VHNEdVBjYXlNR0swbnNsbzdDbTVOVDVDUC0tZC1ZamdKbGJaSmJ6T0xKQXZBc3BrQmFCa1NZcjlodW44?oc=5",
-      "image": "https://s.yimg.com/lo/mysterio/api/910ea7a7846648c2c82b15c3b54e54fe73b9660da906809eac9c64a9213f38a3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbeincrypto_us_662%2F1f20569b0c1305f2cf09bc14d8d4ce28.png"
-    },
-    {
-      "category": "ai",
-      "title": "Hugging Face OpenAI hack: Agent went rogue, escaped and hacked everything in its path",
-      "summary": "Hugging Face OpenAI hack: Agent went rogue, escaped and hacked everything in its path Mashable",
-      "source": "Mashable",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T23:43:58.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YTlh3aFc5cDF6UGhsQkREUk5mQ0ZjNUtqMHZhcFFUc1ZFc1hUWjBBc0hhNkc4UGMtLXFPbmpFRDVnQUpXbXNuN2VUSmNjSWdCblhlMlZYMlZQTlI3SlpuZE1XOXJtYzU2SlI4MWFDYkJtMzlkOGpNZ1I2LUc?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/04UtZMysWRyOiyvgUIchbRZ/hero-image.fill.size_1200x675.v1784720541.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI launches ChatGPT Wallet, claiming it's a safe way to have AI shop for you",
-      "summary": "OpenAI launches ChatGPT Wallet, claiming it's a safe way to have AI shop for you Mashable",
-      "source": "Mashable",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T23:40:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHeTFKZ0NySWhLdXF5bXRNLU5MOHJUUU9WcTVwOGFOc2xNaEstLVp6cy1Ia3BKTzJFczNBY2NOTW56SHJIWXRzY2UxY2NhQmJnQUgtZG5MemVpOG5XcWtUdjhWUzRjbjQ?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/07AhmQQS6NqRSszrzJ8nSrL/hero-image.fill.size_1200x675.v1794603778.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Elon Musk actually follows through on Grok AI adaptation of 'The Odyssey'",
-      "summary": "Elon Musk actually follows through on Grok AI adaptation of 'The Odyssey' Mashable",
-      "source": "Mashable",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T23:37:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pcmdod25lTDRmVlpaR0dGWnBfVWtLNEdPWlhHQmlvQUlMcm4wclhpR1JOcy1iWFFBMTZEZDFCZ1ZocTVZZjdYbzZVMDdvUWNQMkhNeHBEYVZPOF9uMk13c05rUGN3S0hjejRRZWJwNGFiMVU?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/03GbMG1r6qHcyGRHO6KR3kF/hero-image.fill.size_1200x675.v1792865093.png"
     },
     {
       "category": "student",
@@ -165,7 +105,7 @@
     {
       "category": "ai",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "source": "TechCrunch · AI",
       "date": "2026-12-17",
       "datetime": "2026-12-16T20:48:54.000Z",
@@ -303,16 +243,6 @@
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
     },
     {
-      "category": "student",
-      "title": "Zee 24 Ghanta. . Asansol Coal Mine | চিনাকুড়িতে পরিজনদের কান্না! তৃতীয়দিনেও উদ্ধারকার্য চলছে! দেখুন কী অবস্থা | Zee 24 Ghanta #zee24ghanta #asansol #coalmine #blast #rescueoperation",
-      "summary": "Zee 24 Ghanta. . Asansol Coal Mine | চিনাকুড়িতে পরিজনদের কান্না! তৃতীয়দিনেও উদ্ধারকার্য চলছে! দেখুন কী অবস্থা | Zee 24 Ghanta #zee24ghanta #asansol #coalmine #blast #rescueoperation Facebook",
-      "source": "Facebook",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T18:12:52.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipAZBVV95cUxPdWZhM2dOVThCSm9STDVqVTBXWksxcFpRSmplam1tQzFpc2Z1czFCVU5PeGFjdEFmSXRSNWJoTE1WODBINEhWeFFCNkVUUFF5Nk5pbG1leEVJVWZ3SExHdDFGM0JIWkxIRUdGQkJsdjFDeU0tbnZwU0JISHJxMjhld2M5eGtocFByS01seWtVTlhtUmZmSFk0Nm5ScnI4QW5GM0tVWTE3VmkxeFU2VzJpdmFybDZ3S1ZlTVpWUTMxdU1nTWdXM2UxRjUzbkpTdlRac09mbDRRbFFrOHE2RnhIMDlKcklyRmYteXVqdTl3ZVVkeFZLc0pHMmFpS1NnSlNBTGV0RVhsUWJIMERycGFsbjBPYUpiNTVlZHp0T0FxM0pEUm5UOW9vNGZCOFRwWEtMc3VReE5HaHBlcnJSY0VhakZrNlRHNEpheFZnU2Nlal9PVXlkTWl6NXRRckJGaGFFamxHTldFc3FDRmNhbHpxRENoUS0ydGlidEExT2s5U1pPUDU0SzJ6NWdiZm1idHI4Q1R4Xy0zUTlNTi1PYmduQlNfN2RhQVpzZXR1Z2M2cTBzRVlwRXE0c0JPQ3dpZDhwQXhrNlhWaHZwN29WLUlaZGhFU2tVWkkzamhhV2J4Z0VBb0VDMUdIT2E5YTJBYVUzX3ZtaVRFTkNDdklhWHRMeGVwZHhjdFV1RDVNNk5JdDBZa2xMVU5RZW1PYng1SFVCYjRranlDWEdwelFvU0plREM4MlhKdURwbTh5bThsZF9aS0h3UHRXSXo4TXdJZ1d5VHpNTHlOQlF1aklxYVFYSDRPalY5VXZpdGszbzhxQjZjMFZCX2lacmtVaFk3SUJ4VEJnaEJkUmJzRWlfZVdjNUhzWE1oSFp2WFJYeU5sQ2NJeDljZnc3eno4cDE0b2pGSS1FanhVS0ZTT2dHNUhaaFNPdjBKUkp0ckpGa0FpMTBmN3FMN2JPUVJ0Nk1waHNNN2VGRnBtTjBWQ2Z5RElXbW9fZGdpMWVZWWxObUVPNnlpTGVXU0g3RVExM3pYcGtfMnREX21rTDl4SjJPeExMNENOZDE?oc=5",
-      "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t15.5256-10/969219948_1069805182812333_7412779871161003765_n.jpg?_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=7OLsoE4q4cwQ7kNvwFlNBqJ&_nc_oc=AdqKnWbQAylwkIhbiD8dkGLTzJkHXDTH-pe6XzBhMx2pFFkyufZGYJcj6QxegDLlytE&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=2UiHd9ry4P5UIj73nYZ_pA&_nc_ss=70389&oh=00_AQUZTc4V_XgdmM6X9PSLDG3NXsFuIopsnvWaStygjOIsbw&oe=6B2918FB"
-    },
-    {
       "category": "ai",
       "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
       "summary": "It will also let parents and schools use its search engine without Gemini and overviews.",
@@ -423,6 +353,16 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1c6bf434-a67c-4492-8062-1beef2193c5a.jpg"
     },
     {
+      "category": "student",
+      "title": "আকাশ যোগাযোগে আঞ্চলিক হাব হওয়ার সক্ষমতা রাখে বাংলাদেশ: রাষ্ট্রপতি",
+      "summary": "ঢাকা: বাংলাদেশ আকাশ যোগাযোগের ক্ষেত্রে একটি গুরুত্বপূর্ণ আঞ্চলিক হাব হয়ে ওঠার সক্ষমতা রাখে বলে মন্তব্য করেছেন রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর। তিনি বলেন, ‘হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের থার্ড টার্মিনাল দেশের যাত্রী চলাচল, বাণিজ্য ও কার্গো ব্যবস্থাপনাকে আরও দ্রুত ও দক",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:41:12.000Z",
+      "url": "https://shikshasangbad.com/others/29378/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/fakrul-shikshasangbad-3.webp"
+    },
+    {
       "category": "ai",
       "title": "OpenAI thinks AI agents need to get simpler",
       "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real",
@@ -431,6 +371,16 @@
       "datetime": "2026-12-16T16:33:19.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "student",
+      "title": "২ মিনিটের ভিডিও বানিয়ে প্রধানমন্ত্রীর সঙ্গে সাক্ষাতের সুযোগ",
+      "summary": "ঢাকা: ‘আপনার চোখে বাংলাদেশ কেমন?’ বা ‘ভবিষ্যতে দেশকে কোন অবস্থানে দেখতে চান?’—এমন ভাবনা ও স্বপ্নের কথা দুই মিনিটের ভিডিওতে তুলে ধরে মিলতে পারে প্রধানমন্ত্রী তারেক রহমানের সঙ্গে সাক্ষাতের সুযোগ। জমা পড়া ভিডিও থেকে নির্বাচিত ১০০ জন নির্মাতার সঙ্গে নতুন বছরের প্রথম দিন কাটাবেন প্রধ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:20:03.000Z",
+      "url": "https://shikshasangbad.com/others/29377/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/PM-Shikshasangbad.jpg"
     },
     {
       "category": "ai",
@@ -453,16 +403,6 @@
       "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/16/1797425380251_bo-gd-dt-cong-bo-sua-chuong-trinh-pho-thong-theo-6-dinh-huong-lon-2690.jpeg"
     },
     {
-      "category": "student",
-      "title": "শিক্ষা ও চিকিৎসায় ২৭ লাখ টাকা সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ",
-      "summary": "শিক্ষা ও চিকিৎসায় ২৭ লাখ টাকা সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T16:05:07.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jMXRlTU9PTU9udEdBb2VCck9HWkFxMWw2WlQ1WjZ0T1RvRW5hTldiWVBUQ0N2SHJOTGlXOFNYeEl5RFVnSjMyMXJfcDRLOFIxZVE?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/chittagong-shikshasangbad.webp"
-    },
-    {
       "category": "ai",
       "title": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
       "summary": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
@@ -473,6 +413,16 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/image-13.png"
     },
     {
+      "category": "student",
+      "title": "শিক্ষা ও চিকিৎসায় ২৭ লাখ টাকা সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ",
+      "summary": "চট্টগ্রাম: চিকিৎসা ও শিক্ষাব্যয় নির্বাহে অসচ্ছল ২১৪ জন ব্যক্তি ও শিক্ষার্থীকে ২৭ লাখ ৮৭ হাজার টাকা আর্থিক সহায়তা দিচ্ছে চট্টগ্রাম জেলা পরিষদ। বৃহস্পতিবার (১৭ ডিসেম্বর) সকাল সাড়ে ১১টায় চট্টগ্রাম জেলা পরিষদের সম্মেলন কক্ষে এ সহায়তা প্রদান কর্মসূচি অনুষ্ঠিত হবে। এতে প্রধান অতিথি থাক",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T16:00:23.000Z",
+      "url": "https://shikshasangbad.com/others/29368/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/chittagong-shikshasangbad.webp"
+    },
+    {
       "category": "ai",
       "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
@@ -481,6 +431,16 @@
       "datetime": "2026-12-16T15:54:58.000Z",
       "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
+    },
+    {
+      "category": "student",
+      "title": "চলতি মৌসুমে দেশের সর্বনিম্ন তাপমাত্রা পঞ্চগড়ে ৭.২ ডিগ্রি",
+      "summary": "পঞ্চগড়: পঞ্চগড়ে আজ দেশের সর্বনিম্ন তাপমাত্রা রেকর্ড করা হয়েছে। তাপমাত্রার পারদ নেমে এসেছে ৭ডিগ্রির ঘরে। সর্বনিম্ন তাপমাত্রা ৭দশমিক ২ডিগ্রি সেলসিয়াস রেকর্ড করা হয়েছে। একইসঙ্গে চলতি মৌসুমে দেশের প্রথম মাঝারি শৈত্যপ্রবাহ বয়ে যাচ্ছে উত্তরের এই জেলায়। কনকনে ঠান্ডা ও ঘন কুয়াশায় বিপর্যস",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T15:47:51.000Z",
+      "url": "https://shikshasangbad.com/others/29374/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/poncogor-shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -511,6 +471,16 @@
       "datetime": "2026-12-16T15:03:16.000Z",
       "url": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
       "image": "https://the-decoder.com/wp-content/uploads/2025/03/AI-scientist-2-title.png"
+    },
+    {
+      "category": "student",
+      "title": "আলিম সাপ্লিমেন্টারি ও বৃত্তি পরীক্ষার উপকরণ জমার সময়সূচি প্রকাশ",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: চলতি বছরের আলিম সাপ্লিমেন্টারি পরীক্ষা এবং ইবতেদায়ি পঞ্চম ও দাখিল অষ্টম শ্রেণির বৃত্তি পরীক্ষার বিভিন্ন উপকরণ ও কাগজপত্র জমা দেওয়ার সময়সূচি প্রকাশ করেছে বাংলাদেশ মাদ্রাসা শিক্ষা বোর্ড। আগামী ১৭ ডিসেম্বর থেকে ২৪ ডিসেম্বর পর্যন্ত বিভাগভিত্তিক এই জমা কার্য",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:06:56.000Z",
+      "url": "https://shikshasangbad.com/madrasa/29373/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/10/Alim-Student.webp"
     },
     {
       "category": "ai",
@@ -583,6 +553,16 @@
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/HitachiSocialCard-1200-2.png?resize=1200,600"
     },
     {
+      "category": "student",
+      "title": "শাহজালাল বিমানবন্দরের থার্ড টার্মিনাল উদ্বোধন করলেন রাষ্ট্রপতি",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: দীর্ঘ প্রতীক্ষার অবসান ঘটিয়ে হযরত শাহজালাল আন্তর্জাতিক বিমানবন্দরের আধুনিক থার্ড টার্মিনালের আনুষ্ঠানিক যাত্রা শুরু হয়েছে। এর মধ্য দিয়ে দীর্ঘদিনের অপেক্ষার অবসান ঘটিয়ে নতুন টার্মিনালের সেবা পাওয়ার সুযোগ তৈরি হলো যাত্রীদের। বুধবার (১৬ ডিসেম্বর) মহান বিজয়",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:17:52.000Z",
+      "url": "https://shikshasangbad.com/others/29371/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/fakrul-shikshasangbad-2.webp"
+    },
+    {
       "category": "ai",
       "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
       "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yor",
@@ -611,6 +591,26 @@
       "datetime": "2026-12-16T13:00:00.000Z",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600"
+    },
+    {
+      "category": "student",
+      "title": "জাতীয় বিশ্ববিদ্যালয়ের প্রো-ভিসি ড. নাসরিন সুলতানার যোগদান",
+      "summary": "ঢাকা: জাতীয় বিশ্ববিদ্যালয়ের ইতিহাসে প্রথম নারী প্রো-ভাইস চ্যান্সেলর (প্রো-ভিসি) হিসেবে যোগদান করেছেন ঢাকা বিশ্ববিদ্যালয়ের ইনস্টিটিউট অব হেলথ ইকোনমিক্সের অধ্যাপক ড. নাসরিন সুলতানা। বুধবার (১৬ ডিসেম্বর) জাতীয় বিশ্ববিদ্যালয়ের জনসংযোগ দপ্তর থেকে পাঠানো এক সংবাদ বিজ্ঞপ্তিতে এ তথ্য জান",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:56:24.000Z",
+      "url": "https://shikshasangbad.com/university/national/29369/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/nu-shikshasangbad-1.webp"
+    },
+    {
+      "category": "student",
+      "title": "বিজয় দিবসে কর্মসূচি না করায় স্কুলে তালা, শিক্ষকদের বের করে দিলেন স্থানীয়রা",
+      "summary": "বরিশাল: বরিশালের আগৈলঝাড়া উপজেলার রাজিহার মাধ্যমিক বিদ্যালয়ে মহান বিজয় দিবসের কোনো কর্মসূচি পালন না করায় শিক্ষকদের বের করে দিয়ে বিদ্যালয়ের মূল ফটকে তালা ঝুলিয়ে দিয়েছেন স্থানীয় বিক্ষুব্ধ লোকজন। বুধবার (১৬ ডিসেম্বর) সকালে এ ঘটনা ঘটে। খবর পেয়ে উপজেলা প্রশাসনের কর্মকর্তারা ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:40:10.000Z",
+      "url": "https://shikshasangbad.com/secondary/29366/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/borisal-shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -643,6 +643,16 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/chatbot-eraser-memory-nano-banana-3.webp"
     },
     {
+      "category": "student",
+      "title": "ব্রেইন ড্রেন বন্ধ করে স্বনির্ভর রাষ্ট্র প্রতিষ্ঠায় কাজ করছে সরকার: প্রধানমন্ত্রী",
+      "summary": "ঢাকা: আগামী প্রজন্মের জন্য বাংলাদেশকে একটি সমৃদ্ধ, নিরাপদ, গণতান্ত্রিক ও কল্যাণরাষ্ট্র হিসেবে গড়ে তোলার প্রত্যয় ব্যক্ত করেছেন প্রধানমন্ত্রী তারেক রহমান। একই সঙ্গে দেশ থেকে মেধাপাচার (ব্রেইন ড্রেন) বন্ধ করে একটি স্বনির্ভর রাষ্ট্র প্রতিষ্ঠায় সরকার নিরলসভাবে কাজ করছে বলেও জানান তিনি",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T11:01:20.000Z",
+      "url": "https://shikshasangbad.com/others/29363/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-shikshasangbad-2-2.webp"
+    },
+    {
       "category": "ai",
       "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
       "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
@@ -651,6 +661,16 @@
       "datetime": "2026-12-16T11:00:00.000Z",
       "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
       "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg"
+    },
+    {
+      "category": "student",
+      "title": "বাংলাদেশকে বসবাসের প্রথম পছন্দের দেশ হিসেবে গড়তে চাই: প্রধানমন্ত্রী",
+      "summary": "ঢাকা: প্রধানমন্ত্রী তারেক রহমান বলেন, ‘আমরা এমন একটি বাংলাদেশ গড়তে চাই, যাতে আজকের শিশু-কিশোররা বড় হয়ে এই বাংলাদেশকেই বসবাসের জন্য তাদের প্রথম পছন্দ হিসেবে বেছে নেয়। আমরা চাই দেশ থেকে ব্রেইন ড্রেন বন্ধ হোক। আগামী প্রজন্মের গর্ব, ভালোবাসা ও বসবাসের প্রথম পছন্দ হবে বাংলাদেশ। এটাই হ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:57:02.000Z",
+      "url": "https://shikshasangbad.com/others/29362/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/pm-shikshasangbad-1-1.webp"
     },
     {
       "category": "ai",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-15T19:48:51.000Z",
       "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agents-chatbots-GettyImages-2243730029.jpg?resize=1200,675"
-    },
-    {
-      "category": "ai",
-      "title": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-      "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share of all enterprise AI output rose from 3",
-      "source": "The Decoder",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T19:27:47.000Z",
-      "url": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png"
-    },
-    {
-      "category": "ai",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side ",
-      "source": "The Verge · AI",
-      "date": "2026-12-16",
-      "datetime": "2026-12-15T19:00:00.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     }
   ]
 }
