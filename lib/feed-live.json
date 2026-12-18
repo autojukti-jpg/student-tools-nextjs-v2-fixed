@@ -1,26 +1,76 @@
 {
-  "fetchedAt": "2026-12-18T09:18:55.457Z",
+  "fetchedAt": "2026-12-18T10:08:37.853Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
+      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup ",
+      "source": "The Decoder",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:03:32.000Z",
+      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg"
+    },
+    {
+      "category": "student",
+      "title": "দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল",
+      "summary": "দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল Bangla Affairs",
+      "source": "Bangla Affairs",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T09:41:10.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxObUExUXRoemF0bDB1dTNqemZnLXJSSU5QY0JpZDZId1NHOHhGZkJiaVdTeTUzOWlzSDhqeVNFN002Z245bmlsSThDOWdGSElUSFU1Wm5rUnNyTC11d1dFMkpJNXREZ3lmcFl1MWZRNU0yZklXX1lwVHN5U29xM1Z1OERpT2hnZFdHYW8wSWJuemdyZXlHNFZjakt6VkN6S20wV1M1ZlJYdE14cFE1VlZYSFZodEJYNTk2MXBYSzBCbjNKOU9tbHhiUW1LWnpmMExhQ2MzMU1NcjlUM1N4TURCSjBtekt3UkJVMWhOVHZkcENzTHJLaG9wclk5UG9ubjRoLWRQUU9rQ3B5c0JvWW8zVVFCa0Z6cDctQU1NRnFUMzREMUlUZWcwV1ZES19BNmx1b3l5a2JMQkwtU0QtMHNWTlFR?oc=5",
+      "image": "https://banglaaffairs.com/wp-content/uploads/2026/12/image_362548_1797581263.jpg"
+    },
+    {
+      "category": "student",
+      "title": "গজারিয়ায় কিন্ডারগার্টেন অ্যাসোসিয়েশনের বৃত্তি পরীক্ষা",
+      "summary": "গজারিয়ায় কিন্ডারগার্টেন অ্যাসোসিয়েশনের বৃত্তি পরীক্ষা সময়ের কণ্ঠস্বর",
+      "source": "সময়ের কণ্ঠস্বর",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T09:39:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HSmZCd0pmelVPbmRTSGtKN1FPSkpTTkNoOE8tam5ndDlNc3VVcWdQeXZVYjdlRXRvNlV2UjhabXlkbm0tRVpER3VxcHV3bGNMbG1XREQ3R2VxZVZwYmk3eDRXNkpJZnVDZHNuUGZTbw?oc=5",
+      "image": "https://www.somoyerkonthosor.com/share-artical-media-image/135110.png"
+    },
+    {
+      "category": "student",
+      "title": "আগামী দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ",
+      "summary": "আগামী দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ Jaijaidin",
+      "source": "Jaijaidin",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T09:36:43.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XbnpEX1cwZ3dLejJjZy15NjBLeUNPdkw2ZzlEZHppUVBkcVFBaGQ2LWdUellOT2wyd2t3LTBZTlRhdTlXUWxHakdEY2c1Mkk?oc=5",
+      "image": "https://www.jaijaidin.news/2026/12/17/jjd_128.1797586603.jpg"
+    },
+    {
+      "category": "student",
+      "title": "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
+      "summary": "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী দৈনিক সংগ্রাম",
+      "source": "দৈনিক সংগ্রাম",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T09:27:37.000Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQS0FRRlhHOU91ZXlYRFQ1d2FYaDI0OWZQdFBFdmUtS3JXUHE1ZkxaeFdZbWFLVVhOWkpUdDRNLUxfeTEtUVJJdlBWMWRDSmUySWcxMm5vOUJVSlpBMWt3aFpJTWk4STN6TlFCQVRYNA?oc=5",
+      "image": "https://static.dailysangram.com/images/Medica_mFLmPBv.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ফরিদপুরে বিকট শব্দের পর আঘাত হানা ধাতব বস্তু পরীক্ষা করবে বিমানবাহিনী",
+      "summary": "ফরিদপুরের সদরপুরে আকাশ থেকে ছোড়া ধাতব বস্তু পড়ার ঘটনায় পাঁচটি স্থানে পাওয়া আলামত বিমানবাহিনীকে দিয়ে পরীক্ষার অনুমতি দিয়েছেন আদালত।",
+      "source": "প্রথম আলো",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T09:24:33.000Z",
+      "url": "https://www.prothomalo.com/bangladesh/district/t9cgenl1ei",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/ne7zr3ch/faridpur5.jpg"
+    },
     {
       "category": "ai",
       "title": "OpenAI's Dots are now available on the Apple Watch",
       "summary": "OpenAI's Dots are now available on the Apple Watch Mashable",
       "source": "Mashable",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T09:13:08.000Z",
+      "datetime": "2026-12-18T09:13:16.000Z",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tYnRPNWdNUjNBQjIwZm9YWHdvb3ZYYzVjcFlRVXNnNFk3RGZpSkJjX2Y0MGljUFpJblUtRFFNemsyOWlEaENwM3pXQVNIM19YYmpPZEpZWWdQcjBaakE?oc=5",
       "image": "https://helios-i.mashable.com/imagery/articles/05CrAyWLxWPTkzku3RTyDeH/hero-image.fill.size_1200x675.v1797582985.png"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI",
-      "summary": "OpenAI-6.3 Astra and Gemini Titanium Headline a Big Week for Frontier AI PYMNTS.com",
-      "source": "PYMNTS.com",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T09:07:02.000Z",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcl8ybWxxV3hXYVVnUUNJS0V3OEQ0N2ZhMFFyZDFjZzVnaUtGaEsxNTBkTHhIVkxqSXdYWkE3ODAtblZEYm9kTnRtUjFkTnJkVlJidEpzbXRFRVFTMWFieVkzX2JmcnRMaVNYbHJoOTFsczRqX0VlaG9GOUgxbUxHU3ZsNjg5N3pBWlZYUFZvcUtxVFZqdlRmb1NkQXRtcGRGNUlfQlMwOTVGMnQ0dHFBRGJZd2lIdG8?oc=5",
-      "image": "https://www.pymnts.com/wp-content/uploads/2026/12/SB5-AI-model-developments-x1.jpeg"
     },
     {
       "category": "student",
@@ -54,6 +104,16 @@
     },
     {
       "category": "student",
+      "title": "হরিখালী উচ্চ বিদ্যালয়ের প্লাটিনাম জয়ন্তী উদযাপন",
+      "summary": "এম এম মেহেরুল, সোনাতলা (বগুড়া): বর্ণাঢ্য আয়োজন, স্মৃতিচারণ ও আনন্দ-উচ্ছ্বাসের মধ্য দিয়ে বগুড়ার সোনাতলায় হরিখালী উচ্চ বিদ্যালয়ের ৭৫ বছর পূর্তি উদযাপন ও অ্যালামনাই পুনর্মিলনী অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিদ্যালয় প্রাঙ্গণে দিনব্যাপী এ অনুষ্ঠানে প্রাক্তন ও বর্তমান শিক্ষ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T08:53:43.000Z",
+      "url": "https://shikshasangbad.com/secondary/29518/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-27.webp"
+    },
+    {
+      "category": "student",
       "title": "দুই দিনের মধ্যে মেডিক্যাল ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী",
       "summary": "দুই দিনের মধ্যে মেডিক্যাল ভর্তি পরীক্ষার ফল : স্বাস্থ্যমন্ত্রী Daily Naya Diganta",
       "source": "Daily Naya Diganta",
@@ -61,16 +121,6 @@
       "datetime": "2026-12-18T08:42:00.000Z",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5xQTlRbEhSZ1VmWEtmS3VNVUpueUlQM1Z5bWJ3U0Y3OGF3a2wyNWxDbmF3V3FFUzQ5TkpzVk05M3RQYzR0R0hkRHYyOVY2a09BS1pqZWVPckJjSFFt?oc=5",
       "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1797583351_268771cb1301dfb3eef9.webp"
-    },
-    {
-      "category": "student",
-      "title": "মেডিকেল ভর্তি পরীক্ষার ফল দুই দিনের মধ্যে: স্বাস্থ্যমন্ত্রী",
-      "summary": "মেডিকেল ভর্তি পরীক্ষার ফল দুই দিনের মধ্যে: স্বাস্থ্যমন্ত্রী Desh Tv",
-      "source": "Desh Tv",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:40:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EQk92d2x0ejUybFY1cjJTdmw2c2E5VU1vSmpwRURoMTUtdTZiMC1xRGV4WGUycjhlbS1NOE5kVlZ6eGN4bERVRkNPSWI?oc=5",
-      "image": "https://www.desh.tv/image-contents/1200x630x4x1/news-photos/2026/12/18/image-108950-1797583233.jpg"
     },
     {
       "category": "student",
@@ -84,123 +134,33 @@
     },
     {
       "category": "student",
-      "title": "হাজার শিশুর শিক্ষা-চিকিৎসায় ‘ওয়াক ফর হিউম্যানিটি’র পাশে এমপি দীপেন দেওয়ান",
-      "summary": "হাজার শিশুর শিক্ষা-চিকিৎসায় ‘ওয়াক ফর হিউম্যানিটি’র পাশে এমপি দীপেন দেওয়ান NewsNow24",
-      "source": "NewsNow24",
+      "title": "কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উদ্‌যাপন",
+      "summary": "হুমায়ুন কবির, কুষ্টিয়া: দেড় শতাব্দীর গৌরবোজ্জ্বল ঐতিহ্য ও প্রজন্মের বন্ধনকে রাঙিয়ে কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উপলক্ষে ‘সার্ধ শতবর্ষের গৌরবযাত্রা ২০২৬’ শীর্ষক বর্ণাঢ্য পুনর্মিলনী ও উদ্‌যাপন অনুষ্ঠান শুরু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ৯টার দিকে ",
+      "source": "শিক্ষা সংবাদ",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T08:36:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ic012aDhJVG9JTnJ3ejZtTU5uQlR0LWZvaWhyZ1FHSlJlaGVER2t4MDFfSEtMd0kzNUhoVVlZTFdXLXEycUhDUmttY0daNU5xa3pJdlRR?oc=5",
-      "image": "https://backend.newsnow24.com/storage/photos/shares/news/2026/12/18/file_1797582866_lw02y3vh.webp"
+      "datetime": "2026-12-18T08:32:14.000Z",
+      "url": "https://shikshasangbad.com/secondary/29524/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-26.webp"
     },
     {
       "category": "student",
-      "title": "দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ: স্বাস্থ্যমন্ত্রী",
-      "summary": "দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ: স্বাস্থ্যমন্ত্রী Daily Kaler Somaj",
-      "source": "Daily Kaler Somaj",
+      "title": "বিদ্রোহী হলে ঘুমন্ত অবস্থায় শিক্ষার্থীর মৃ/ত্যু",
+      "summary": "শিক্ষা সংবাদ, ডেস্ক: জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ের (জাককানইবি) আবাসিক হলে ঘুমন্ত অবস্থায় এক শিক্ষার্থীর মৃত্যু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকালে বিশ্ববিদ্যালয়ের বিদ্রোহী হলের ৮০৬ নম্বর কক্ষ থেকে ফিন্যান্স অ্যান্ড ব্যাংকিং বিভাগের মাস্টার্সের শিক্ষার্থী আব্দুল করিমে",
+      "source": "শিক্ষা সংবাদ",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T08:12:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IZzBLSk16ZFVDT05XOHdpU2c3bkVLVEZuc3ROUGt3ZlkyZFRqaUdIcEdLY2NZMDRIMHFGZDZtVGlOYUd1MDAzTHdNd2I0TV9kcHIwN004OA?oc=5",
-      "image": "https://www.kalersomaj.com/media/imgAll/2024October/13-20261218081229.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic Offers $100 Million to Test Claude’s Biology Ideas in the Lab",
-      "summary": "Anthropic Offers $100 Million to Test Claude’s Biology Ideas in the Lab www.trendingtopics.eu",
-      "source": "www.trendingtopics.eu",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:10:49.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS0JJbjJXLUZDQTRodlIwNkloeXlOOE5oUE52OGZybVFsSEFtdmZNRDFVWXlnUXNVSVR5TGVjZ1paUUhxb040RnJYdG9ZNkRtN2RmUE1jOWZVUF9ydWhtV2FMZ21zMmlsbW9KRDJuXy1kMWNIS04wNjBjZV9sVjNpSXhtRHhZQQ?oc=5",
-      "image": "https://www.trendingtopics.eu/wp-content/uploads/2026/10/claude-logo-scaled-social.jpg"
+      "datetime": "2026-12-18T07:41:01.000Z",
+      "url": "https://shikshasangbad.com/university/public/29522/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-24.webp"
     },
     {
       "category": "student",
-      "title": "এমপক্স নিয়ে সারাদেশে সতর্কতা জারি",
-      "summary": "এমপক্স নিয়ে সারাদেশে সতর্কতা জারি Amader Shomoy",
-      "source": "Amader Shomoy",
+      "title": "আন্তর্জাতিক অভিবাসী দিবস আজ, বিশ্বে অভিবাসী ৩০ কোটি ৪০ লাখ",
+      "summary": "কামরুন নাহার: আজ ১৮ ডিসেম্বর, আন্তর্জাতিক অভিবাসী দিবস। বিশ্বের বিভিন্ন দেশে ছড়িয়ে থাকা অভিবাসীদের অবদান, অধিকার, মর্যাদা ও নিরাপত্তার বিষয়টি সামনে রেখে প্রতিবছর দিবসটি পালন করা হয়। উন্নত জীবন, কর্মসংস্থান, শিক্ষা, অর্থনৈতিক সচ্ছলতা কিংবা নিরাপত্তার আশায় মানুষ নিজ দেশ ছেড়ে অন্য দ",
+      "source": "শিক্ষা সংবাদ",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T08:08:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1RFRSMm9kUXBENlZJbU1QQUxfdS1xWWVpRUgzaXZ0d1FBdVdwVUtxNUtoNnpqRDUyOWlLYWhVR0I0OGRDZVJINWJHLUtTcGd0ZUpJbVZWSnhod0RMS0U4Rnl4NTBpZw?oc=5",
-      "image": "https://admin.dainikamadershomoy.com/images/large/seo-photo/sticky_news_1797581335931.webp"
-    },
-    {
-      "category": "student",
-      "title": "বিসিএস (সাধারণ শিক্ষা)",
-      "summary": "বিসিএস (সাধারণ শিক্ষা) The Business Standard",
-      "source": "The Business Standard",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:07:26.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNV2xiTk92QTNfWmNVOWdSc0xTYmNXVmxDUVZzazZ1MEZ4VmNsZFFITEFSV1RCZm5mVHhxZzYwODJ5U2tyc3l6MXMzR1lQWTBlMDNvN2ZlaHpFS05jSTR5VWlVd0c2a2tWSm5QU24tQUNMX2Q4Z0pyUWhmazVtWThMTWNFRjJZNUluVXlKbERpTjUtTjNZQzdfU1ZzSHRjSGh1WkpZOV82T3pKVGU1c2poYkpqZUN6VGYyR0FqeFBBdWRsT2tGRVlPX3lzWHNuWGU3RU9ZMGZDSTVYeFYzOWQxVzkyVnZ0WHFvMmJST254N2tJUHEwd2xKelNjOVRhY1A5a3FHNjFYbUNVUUhKaEIwenhhNV9kX2wyaDVWMVpmZkxKYno4aFpz?oc=5",
-      "image": "https://tbsnews.net/sites/all/themes/sloth/banner.png"
-    },
-    {
-      "category": "student",
-      "title": "জন্মাষ্টমী থেকে শিবরাত্রি, পুজোয় অপরিহার্য পঞ্চামৃত দেয় জীবনের এই ৫ জরুরি শিক্ষা",
-      "summary": "জন্মাষ্টমী থেকে শিবরাত্রি, পুজোয় অপরিহার্য পঞ্চামৃত দেয় জীবনের এই ৫ জরুরি শিক্ষা Ei Samay",
-      "source": "Ei Samay",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:02:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLWg4alk3RFhIX3VEaGJ0VlhXTktUOUE0bWNKSTh6Tno5M19RcU5ZWDdQNnVZdmFuWXZVVm1ubDdkbzk2TkRPUVBGLWZBSHNBeGc1THlpVHdvS0pWLUVKRHhyQWdNQXBSaE0zV2N5U0dRdkhOaGRrVUVsX083QWV0dUwyUG5EYXNmenRQX25GOGpfUWVHejJZdC1HMTJoc1hmdzdFTHBCa3hOY2JLeENTSktwOTFYRzVSRXJrbUZoS0RQblFYN3dHZTROZmU4RkRaal9XLWpYa2xJUdIB5wFBVV95cUxQNnVHTkFudjQtSk10R0d3V0hNc3J6LTVzTmlzenFkUmlsZ04yYlZkdzdlbFlSTjIteUxMTGI2aWlMbF9aVEhYWjZ4OWh3ZnJBQUgwNFVNckIxZmR1S3FKdEFuaktPUmFpU3g4VFdQZTI1cXNNS0R6eDBsemEwT1ZYWnQyNjdBbTk0Z0ZmUEhyRmpqRkhSd0Z4Nng2VlA2aWE0SGVsSzg3bzNBSTFRTlZuY0VxZnZ0VGtDSklLdjNTbEx4SnBoSFZqWmpENUhsWENWOERqc0N3SV9xZy1vQXFWWHphQjlMMVk?oc=5",
-      "image": "https://cf-images.assettype.com/eisamay%2F2026-12-18%2F2ca9lfm9%2FPanchamrit.webp?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100"
-    },
-    {
-      "category": "student",
-      "title": "ডাক্তার হওয়ার আশায় মেডিকেল ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী",
-      "summary": "ডাক্তার হওয়ার আশায় মেডিকেল ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী শিক্ষাবার্তা ডট কম",
-      "source": "শিক্ষাবার্তা ডট কম",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:59:11.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPeUdWQU4xay1jY1B2SzJmU2c1U1JrQ3lKcHM5MndpOEFEcEtZUWdBaDI3akxGSGhvbEpWNUFoQl9lOFNfTWtn?oc=5",
-      "image": "https://shikshabarta.com/wp-content/uploads/2024/12/stude.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Pairing Traditional Tools With Artificial Intelligence to Build AI-Ready Accountants",
-      "summary": "Pairing Traditional Tools With Artificial Intelligence to Build AI-Ready Accountants UToledo News",
-      "source": "UToledo News",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:38:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEFsRDZTTXdvYUtaMlYzZExOREU0cm8tTzRwblRDUlNmcS1TbHZLUk9WdV9aTFJtOXJ6YldKeHRFMEcwc0FZSElnaERYcTRzQU5SSFkxTk9PbENHaWpBaUozaVIzZ0NEMENOYy1FTkJicWVFZzJWbVJ5c3JsQ1ZNN29Nb21VUnB1NUYzNjZnSE1XS1kwbDJoREhTR3BlcjNLWVhBSTdkS2tHWXgtMVg1MzV5TmtILWhtdklTRk1POHV6NktSblgtUHh3?oc=5",
-      "image": "https://news.utoledo.edu/wp-content/uploads/2026/12/Meng-Huang-Arista-Chakraborty-12102026-8173.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Claude quick write dictates into any app: What Anthropic keeps",
-      "summary": "Claude quick write dictates into any app: What Anthropic keeps Notebookcheck",
-      "source": "Notebookcheck",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:37:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPekNMM2NZeDFKZjJqeFpvNFB1UGVnTnY2U3psQlpfVkQtVHhmcldJUzRlZ0RrZS0yZXJjM0RDbUlvZVluRVNqSHdCWVE0VXljYnN2MEIwVnpHQ3pjUUdlWnlndWhjTE12OWRCRWxidEdEZWVSakVuMXpfd1ZGSFlHblhfampBYTZWcWJndUVVUGtGMXNsdUpMcVhjYVctMnRuOHlYWjNILWtKUQ?oc=5",
-      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/claude-quick-write-teaser.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Lawsuit Accuses Grok Of Encouraging Gambling And Giving Suicide Instructions",
-      "summary": "Lawsuit Accuses Grok Of Encouraging Gambling And Giving Suicide Instructions Engadget",
-      "source": "Engadget",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:09:56.000Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzdRbDZ5RkxpeHc3cmk0RmU2QS1waC05ejBzQ0EyZVpPMjJENDFLMFJDWlhFZUlKTjROSEZCeW1SbTVuUjlXNVpqNnVrVHctdF9ObHBQck41RFMySEJSWjJ5aEx0RkkwcVIwUEJ3TzBuQXRPN2dibDdSMU9BY29SV1MtdGNuV1cxcGNKeXhGbnlSaVpITmptYTF5THZOdENYd1pNZkhn?oc=5",
-      "image": "https://www.engadget.com/img/gallery/lawsuit-accuses-grok-of-encouraging-gambling-and-giving-suicide-instructions/l-intro-1797577673.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Artificial intelligence as assistive infrastructure for urban resilience",
-      "summary": "Artificial intelligence as assistive infrastructure for urban resilience Nature",
-      "source": "Nature",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:02:51.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRUJxSTJpQlJZdUY2TGtSQzFyT3NoUnRyWGdDaVk0NnNqc2VUdV9DQVB2a2RyRXI1aG03cUFKSXpYWWpLY1VsREU5UnlGaC1tUnRJQndIQ3JlbVUwT1RZ?oc=5",
-      "image": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs42949-026-00516-9/MediaObjects/42949_2026_516_Fig1_HTML.png"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic offers up to $100M to test Claude's biology ideas",
-      "summary": "Anthropic offers up to $100M to test Claude's biology ideas Mashable",
-      "source": "Mashable",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T06:55:02.000Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1MHQ3d0VEM1ViUkoxWkJiYUtpRXkzRFZXaEhRbkVRemhxbGVQZXQxMnhyczU2ZVE3ZHpObGxSRGdsOFhWZG1JZ1VITEJSaWxfVVc4Y1RPOXZZY1dOTUZrZ190N1VhRVRGaVZHeV9ENDg1RTlJMzMwbg?oc=5",
-      "image": "https://helios-i.mashable.com/imagery/articles/04RTeTykTDQ86zoBLzhFAPA/hero-image.fill.size_1200x675.v1797540739.jpg"
+      "datetime": "2026-12-18T07:30:53.000Z",
+      "url": "https://shikshasangbad.com/others/29507/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-18.webp"
     },
     {
       "category": "student",
@@ -213,14 +173,64 @@
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/2iece2o6/Japan.avif"
     },
     {
-      "category": "ai",
-      "title": "Videos of OpenAI’s new flagship model are creating privacy headaches",
-      "summary": "Videos of OpenAI’s new flagship model are creating privacy headaches Morning Brew",
-      "source": "Morning Brew",
+      "category": "student",
+      "title": "মেডিকেল ভর্তি পরীক্ষা: প্রশ্ন নিয়ে মিশ্র প্রতিক্রিয়া, কঠিন লেগেছে পদার্থবিজ্ঞান-ইংরেজি",
+      "summary": "আফসানা অনু: সারা দেশে একযোগে অনুষ্ঠিত হয়েছে ২০২৬-২৭ শিক্ষাবর্ষের সরকারি ও বেসরকারি মেডিকেল এবং ডেন্টাল কলেজের এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা। শুক্রবার (১৮ ডিসেম্বর) সকাল ১০টায় শুরু হয়ে ১ ঘণ্টা ১৫ মিনিটের এ পরীক্ষা শেষ হয় বেলা ১১টা ১৫ মিনিটে। পরীক্ষা শেষে রাজধানীর ঢাকা বিশ্ববিদ্য",
+      "source": "শিক্ষা সংবাদ",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T06:13:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVJnV0toLVM3NUJqWm84Q0thUDY3TWhyY0duOG5TNF9WZzM5MnFyQWtIbnlxVkxDd0ZScUhPalNLNjh4aG9NNGN2WUZxT0V2WktPa2k4UWZ3MHJGa2I3dDRHQ1pLYUE5aTBQeXdmMkVjNE1pZklkMmRtQVI5SXhEeElid2thb283Umx2RmlZYlpwMkhESGhqSVpDY2loY3dwQ2x6ME9sblVZSTkxMEpR?oc=5",
-      "image": "https://morningbrew.com/cdn-cgi/image/fit=cover,format=png,width=1200,height=630,trim=213;0;212;0/https://storage.morningbrew.com/image/2026-12-17/image-02889f48c2ded3dbf3186fe3415874250fbeaeca-3000x2000-png/MBD_20261217_GPTSHRED_02.png"
+      "datetime": "2026-12-18T06:22:59.000Z",
+      "url": "https://shikshasangbad.com/health-education/medical-college/29519/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-23.webp"
+    },
+    {
+      "category": "student",
+      "title": "ওসমান হাদির প্রথম মৃত্যুবার্ষিকী আজ, বিচার শুরু হয়নি এক বছরেও",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ইনকিলাব মঞ্চের মুখপাত্র ও জুলাই গণ-অভ্যুত্থানের অন্যতম পরিচিত সংগঠক শহীদ শরীফ ওসমান হাদির প্রথম মৃত্যুবার্ষিকী আজ। ২০২৫ সালের ১২ ডিসেম্বর রাজধানীর বিজয়নগরে গুলিবিদ্ধ হওয়ার ছয় দিন পর ১৮ ডিসেম্বর সিঙ্গাপুর জেনারেল হাসপাতালে চিকিৎসাধীন অবস্থায় মারা যান তিনি। ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T05:19:26.000Z",
+      "url": "https://shikshasangbad.com/others/29511/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/hadi.webp"
+    },
+    {
+      "category": "student",
+      "title": "বরিশাল বিশ্ববিদ্যালয়ের শিক্ষার্থী সাকিবের মৃত্যু",
+      "summary": "শিক্ষা সংবাদ, ডেস্ক: বরিশাল বিশ্ববিদ্যালয়ের (ববি) ম্যানেজমেন্ট স্টাডিজ বিভাগের ২০২২-২৩ শিক্ষাবর্ষের শিক্ষার্থী মোল্লা সাকিব আলম মারা গেছেন। দীর্ঘদিন ধরে ফুসফুসজনিত সমস্যায় ভুগে চিকিৎসাধীন অবস্থায় শুক্রবার (১৮ ডিসেম্বর) সকালে নিজ বাড়িতে শেষনিশ্বাস ত্যাগ করেন তিনি। তাঁর মৃত্যুতে বি",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T04:54:08.000Z",
+      "url": "https://shikshasangbad.com/university/autonomous/29516/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-20.webp"
+    },
+    {
+      "category": "student",
+      "title": "চুয়েটে বায়োকেমিক্যাল ও পরিবেশ গবেষণাগার উদ্বোধন",
+      "summary": "শিক্ষা সংবাদ, ডেস্ক: চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়ে (চুয়েট) বায়োকেমিক্যাল ও পরিবেশ গবেষণাগার (বিসিইআরএল) উদ্বোধন করা হয়েছে। বিশ্ববিদ্যালয়ের রসায়ন বিভাগের উদ্যোগে হিট প্রকল্পের আওতায় প্রতিষ্ঠিত এ গবেষণাগারে আধুনিক যন্ত্রপাতির পাশাপাশি জীববিজ্ঞান ও রসায়ন বিষয়ে গবেষণার",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T04:16:09.000Z",
+      "url": "https://shikshasangbad.com/university/public/29510/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-19.webp"
+    },
+    {
+      "category": "student",
+      "title": "মৃত্যুর কয়েক ঘণ্টা আগেও গবেষণায় নিমগ্ন ছিলেন সুরেন্দ্রনাথ দাশগুপ্ত",
+      "summary": "কামরুন নাহার: জীবনের শেষ দিনেও যাঁর কলম থামেনি, মৃত্যুর কয়েক ঘণ্টা আগেও যিনি গবেষণায় নিমগ্ন ছিলেন, তিনি অধ্যাপক সুরেন্দ্রনাথ দাশগুপ্ত। ভারতীয় দর্শনচর্চার ইতিহাসে এক উজ্জ্বল নাম তিনি। সংস্কৃত ভাষা ও প্রাচীন ভারতীয় দর্শনে গভীর পাণ্ডিত্য, নিরলস গবেষণা এবং প্রাচ্য ও পাশ্চাত্য দর্শনের",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T03:07:55.000Z",
+      "url": "https://shikshasangbad.com/others/29502/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/New-Project-39.webp"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল-ডেন্টাল ভর্তি পরীক্ষা আজ, প্রতি আসনে লড়বেন ৭ জন",
+      "summary": "কামরুন নাহার: সারা দেশে আজ শুক্রবার (১৮ ডিসেম্বর) একযোগে অনুষ্ঠিত হচ্ছে ২০২৬-২৭ শিক্ষাবর্ষের সরকারি ও বেসরকারি মেডিকেল এবং ডেন্টাল কলেজের এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা। সকাল ১০টায় শুরু হওয়া ১ ঘণ্টা ১৫ মিনিটের এ পরীক্ষা চলবে বেলা ১১টা ১৫ মিনিট পর্যন্ত। স্বাস্থ্য শিক্ষা অধিদপ্তর ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T03:07:43.000Z",
+      "url": "https://shikshasangbad.com/health-education/medical-college/29500/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-17.webp"
     },
     {
       "category": "ai",
@@ -664,26 +674,6 @@
     },
     {
       "category": "ai",
-      "title": "What to expect at CES 2027",
-      "summary": "Expect to see more AI hardware, huge TVs and a few robots in Las Vegas.",
-      "source": "Engadget",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:00:00.000Z",
-      "url": "https://www.engadget.com/2348055/what-to-expect-at-ces-2027/",
-      "image": "https://www.engadget.com/img/gallery/what-to-expect-at-ces-2027/l-intro-1797437960.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help ",
-      "source": "The Decoder",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T12:47:00.000Z",
-      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/nsa_quantum_cryptography.png"
-    },
-    {
-      "category": "ai",
       "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
       "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "source": "WIRED · AI",
@@ -801,6 +791,16 @@
       "datetime": "2026-12-16T18:20:59.000Z",
       "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:27:15.000Z",
+      "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
     }
   ]
 }
