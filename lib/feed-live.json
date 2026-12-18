@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-18T15:36:39.577Z",
+  "fetchedAt": "2026-12-18T16:17:43.039Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "ChatGPT's voice mode can see now too",
+      "summary": "The feature won't automatically turn on your camera.",
+      "source": "Engadget",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:03:45.000Z",
+      "url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
+      "image": "https://www.engadget.com/img/gallery/chatgpts-voice-mode-can-see-now-too/l-intro-1797609704.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "source": "WIRED · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:00:00.000Z",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "image": "https://media.wired.com/photos/6b24834a4d7c4c8e68ef2f4f/master/pass/Backchannel-Chips-Lutnick-Business-2309636392.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:00:00.000Z",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
+    },
+    {
+      "category": "student",
+      "title": "মতলব উত্তরে কিন্ডারগার্টেন এসোসিয়েশন বৃত্তি পরীক্ষা অনুষ্ঠিত",
+      "summary": "মতলব উত্তরে কিন্ডারগার্টেন এসোসিয়েশন বৃত্তি পরীক্ষা অনুষ্ঠিত Chandpur Times",
+      "source": "Chandpur Times",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:58:12.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNeXF0S0lPYWpSSGZIcXVYSmN0eHFfRkJLLXRtRWI5LXAxbWZWUjFpUGh6Y0dza21sV01VTE9RWEN2OHNWbUlROG1GUllMcFg5dHFlQWdXYjN2Sk5kWVlTdFV0dFdWak9pV3pqYVpVaTVEZ19mcmgwVndOZjBiV2ZDRnVsQjR6ZGxLVW1ncE12dnh1MFl1WVo5aVkyMnFPOWxsMVl2amUzMnhEejY0NVJiY3EtemhaclcyQWREZlljMnR6NFNrOF9JbEVHX2d5WmFkd21HX3cwY0h5eDZ3LXBPZmFJSE1Mc0FOM19CV1pGWEZQUjRiR052M1NLZ0MtSTJvekRTcjVLUU4wNWh1azdVeXd1TkM2RGo3QlFWOW1HY2pBc1pqcUc3OGFtbU5PRkZvQVE?oc=5",
+      "image": "https://chandpurtimes.com/wp-content/uploads/2026/12/16-3.jpg"
+    },
+    {
+      "category": "student",
+      "title": "রংপুরে মেডিকেল ভর্তি পরীক্ষায় প্রক্সি দিতে গিয়ে আটক, যুবকের ৬ মাসের কারাদণ্ড",
+      "summary": "রংপুরে মেডিকেল ভর্তি পরীক্ষায় প্রক্সি দিতে গিয়ে আটক, যুবকের ৬ মাসের কারাদণ্ড ঢাকা ডায়েরি",
+      "source": "ঢাকা ডায়েরি",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:47:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXJRSHVJYmdIczdhMmFTYnFRd0hqWnhSOG1oUlg3UndKdG5VU1ZMS3BkU2syQURnR05xMGtEVU5qOEZEaUpXVWFxZjRZcEpDb3VLa1ByVy1sZFZtcmlZNUdOSWw4cHdLelpZbGdlNF9vQjRxVGJFak1sNW9NM1RwUW5pazF4U2hPSFpsYVBuOXlWQVBtU29QUjV2U0g4Z3ozYkN5MnlaNnFDR2d4Ti1N?oc=5",
+      "image": "https://thedhakadiary.com/storage/combined/cmfwCmoFmKdxd6XbvJXaHBoglq2flEWVR6dYmj9x.jpg"
+    },
+    {
+      "category": "student",
+      "title": "আইইউবিএটিতে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা শুরু, লড়ছে ২৭৬ দল",
+      "summary": "ঢাকা: রাজধানীর উত্তরায় ইন্টারন্যাশনাল ইউনিভার্সিটি অব বিজনেস এগ্রিকালচার অ্যান্ড টেকনোলজিতে (আইইউবিএটি) আজ শুরু হয়েছে দুই দিনব্যাপী আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা ‘আইসিপিসি এশিয়া ঢাকা রিজিওনাল কনটেস্ট-২০২৬’। শুক্রবার (১৮ ডিসেম্বর) সকালে উদ্বোধনী অনুষ্ঠান ও ট্রফি উন্মোচনের মধ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:37:53.000Z",
+      "url": "https://shikshasangbad.com/university/private/29546/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/iubat-shikshasangbad.webp"
+    },
     {
       "category": "student",
       "title": "চাঁদপুরে বেসরকারি প্রাথমিক ও জুনিয়র বৃত্তি পরীক্ষা অনুষ্ঠিত",
@@ -34,6 +94,16 @@
     },
     {
       "category": "student",
+      "title": "ভূরুঙ্গামারীতে মাকসুদা আজিজ বৃত্তি পরীক্ষা -২০২৬ অনুষ্ঠিত",
+      "summary": "ভূরুঙ্গামারীতে মাকসুদা আজিজ বৃত্তি পরীক্ষা -২০২৬ অনুষ্ঠিত Daily Tritiya Matra",
+      "source": "Daily Tritiya Matra",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:50:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxOMGxtVWVtRkg4WjNTVVY3ckhXRFdBUXlMdmN5QjdISHp2T3RDcnQ4WHVOSmhVY091UHA4Ry1jQnlqcEY2WWFRN2d4WGhzamc4dXRsdlgxY3k2bnVfZ2VQazFqRVZ3Ry1CdjF2VS1kWm1sQ05ETW41b0pZQ0VHaXZ4Z0VlNHpualFXVkNmeG10dVA1SHNHem9IeW9Lcl9iOE1VMzd5N0hFemQxZWREV1NxYjJ5ZGwyaWlMS2FsNlRLall3dmJHS3AzOVg2c19BeGUyVlFWd29yN3hDVmhHN3RjcGVRXzZLVURGX3dBd0lCUlBxNjVENEpndXQ0R29BMGQ0VEhYVUJHMkxJRHRnOWx1MUx5UkpYNlVZdHNpQnhkZHBiTlByeTdGM2RWd2JpZjJOQ0dIWExIaGZ6MUlSdHFvVDU0SWxqaGk3YlNXWkJ5S1ZoS00tYUt3cjlIT09vcUR0NGxDRV8tNE85cWVfZmp3dFlieEtzd2dLeTVFekl6Y2JHZXd0MFFTYWwzYXZBYjE2WGZXZTNsSjJLMXU4TzVodW5aV3JQLUpQSWZ2TUIxaTlvazJqQ0tSSFlKTFZVUjY5ZjA4eXY0T2p6T09WTWx0X2hYRjdYdm5LLWpzcTFEZkdWRlhOcTU1TDg0Umh5ZWs5R0tpZzgtdkdXVWhMMmZfcW1qZmF1b2pfUk1Cd3RKa2FQa1I0aWZRemtSUWRJYTZLanE3blVrWXUxaVUxSVdJWnU2emJmQUVqYXRidHBkb0VLVkJyV0E3Q0NEaEdVTXBoV0pvUWp0cXpobDE4V2drMDhPenlpOXJVOWFjUEtWRG5aRlM5aTlNbFRkdGlHLUV4clJIN2lOWEtIWXY5NTJJUXRDX2drcWY0ek9KZ1gxVjlScGhfb012c0ROQVdmN1dnN0E?oc=5",
+      "image": "https://www.tritiyamatra.com/images/news/62742.jpg"
+    },
+    {
+      "category": "student",
       "title": "শিক্ষার্থীদের উপবৃত্তির ব্লকড ও বাউন্সড ব্যাক অ্যাকাউন্ট সংশোধনের নির্দেশ",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: কারিগরি শিক্ষাপ্রতিষ্ঠানের ২০২৫-২৬ ও ২০২৬-২৭ অর্থবছরের উপবৃত্তির জন্য নির্বাচিত ৩৪ হাজার ১৬৯ জন শিক্ষার্থীর ব্লকড ও ইএফটি বাউন্সড ব্যাক ব্যাংক ও মোবাইল ব্যাংকিং অ্যাকাউন্ট আগামী ২৮ ডিসেম্বরের মধ্যে সংশোধনের নির্দেশনা দেওয়া হয়েছে। নির্ধারিত সময়ের মধ্যে অ্যা",
       "source": "শিক্ষা সংবাদ",
@@ -51,6 +121,16 @@
       "datetime": "2026-12-18T14:36:29.000Z",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvTUh0eGFvRU04LVVXXzhVQUo3SW96cVd0TGVoWUZReHJLQkdmX0VYa18wczBpNjVLY3Q4aWdQamZvSnlCY01lWUwtNjFHUjg?oc=5",
       "image": "https://www.jaijaidin.news/2026/12/18/jjd_124.1797604589.JPG"
+    },
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে ২৪ ঘণ্টায় মৃত্যু ১, নতুন রোগী ভর্তি ২১৮",
+      "summary": "ডেঙ্গুতে ২৪ ঘণ্টায় মৃত্যু ১, নতুন রোগী ভর্তি ২১৮ Ntvbd",
+      "source": "Ntvbd",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:35:40.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1R2JSNnZ0MmRrZVNYdGtRdjh0dHZNRlo1ODh4aEs3c3dVVWlBRHFaM2s1ZWJtNTV3WHBnTEIyU1RoRk1SZm9CX1lWV2tvX3dvREMw?oc=5",
+      "image": "https://ncdn.ntvbd.com/sites/default/files/styles/social_gpi_ntv_game_fb_share_17nov2024/public/images/2026/12/18/ddenggu_phaail.jpg"
     },
     {
       "category": "student",
@@ -164,16 +244,6 @@
     },
     {
       "category": "student",
-      "title": "১৭ কর্মকর্তাকে জেলা প্রাথমিক শিক্ষা অফিসার পদে পদায়ন",
-      "summary": "১৭ কর্মকর্তাকে জেলা প্রাথমিক শিক্ষা অফিসার পদে পদায়ন শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T12:42:45.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55SHRyMk45eVgzVTNGNWdoOHNEbTRvV2VuZWtLMEd1c1VSVlBVWTl1WEhkV2JwVkNwdHc5OGlieENzZWswWWhLcXg4dDlvemxVbjlz?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/mopme.webp"
-    },
-    {
-      "category": "student",
       "title": "১৭ কর্মকর্তাকে জেলা প্রাথমিক শিক্ষা অফিসার পদে পদায়ন",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: প্রাথমিক শিক্ষা অধিদপ্তরের আওতাধীন সহকারী পরিচালক ৫ জন ও জেলা প্রাথমিক শিক্ষা অফিসার পদে ১৭ জন কর্মকর্তাকে চলতি দায়িত্ব প্রদান করে নতুন কর্মস্থলে পদায়ন করা হয়েছে। জ্যেষ্ঠতার ক্রমানুযায়ী ও নির্ধারিত শর্তসাপেক্ষে তাদের এই পদায়ন দেওয়া হয়েছে বলে সংশ্লিষ",
       "source": "শিক্ষা সংবাদ",
@@ -181,16 +251,6 @@
       "datetime": "2026-12-18T12:41:45.000Z",
       "url": "https://shikshasangbad.com/primary/29541/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/mopme.webp"
-    },
-    {
-      "category": "student",
-      "title": "ডাক্তার হওয়ার আশায় মেডিকেল ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী",
-      "summary": "ডাক্তার হওয়ার আশায় মেডিকেল ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী শিক্ষাবার্তা ডট কম",
-      "source": "শিক্ষাবার্তা ডট কম",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T12:34:33.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPeUdWQU4xay1jY1B2SzJmU2c1U1JrQ3lKcHM5MndpOEFEcEtZUWdBaDI3akxGSGhvbEpWNUFoQl9lOFNfTWtn?oc=5",
-      "image": "https://shikshabarta.com/wp-content/uploads/2024/12/stude.jpg"
     },
     {
       "category": "student",
@@ -231,26 +291,6 @@
       "datetime": "2026-12-18T11:49:29.000Z",
       "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ফিটনেস টেস্টে পাস নাহিদ রানা, এখন ফেরার পথ কী",
-      "summary": "এবার মাঠে ফেরার পথে বড় বাধা পেরিয়েছেন তিনি। আজ মিরপুরে হওয়া ফিটনেস পরীক্ষায় পাস করেছেন নাহিদ। ফলে প্রতিযোগিতামূলক ক্রিকেটে ফেরার ছাড়পত্রও পেয়েছেন এই পেসার।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T11:36:25.000Z",
-      "url": "https://www.prothomalo.com/sports/cricket/pwai2sl4r7",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-16/ybaaju6d/Nahid-Rana-during-before-start-1st-odi-match-1.jpg"
-    },
-    {
-      "category": "student",
-      "title": "সাদত স্মৃতি পল্লীতে নভেম্বরে স্বাস্থ্য সেবা, বৃত্তি ও নানা প্রশিক্ষণ",
-      "summary": "সাদত স্মৃতি পল্লীতে নভেম্বরে স্বাস্থ্য সেবা, বৃত্তি ও নানা প্রশিক্ষণ",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T11:30:00.000Z",
-      "url": "https://trust.prothomalo.com/activities/relief-fund/rxietxph7q",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-17/nd15153o/WhatsApp-Image-2026-12-01-at-3.15.55-PM.jpeg"
     },
     {
       "category": "ai",
@@ -391,16 +431,6 @@
       "datetime": "2026-12-18T08:53:43.000Z",
       "url": "https://shikshasangbad.com/secondary/29518/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-27.webp"
-    },
-    {
-      "category": "student",
-      "title": "কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উদ্‌যাপন",
-      "summary": "হুমায়ুন কবির, কুষ্টিয়া: দেড় শতাব্দীর গৌরবোজ্জ্বল ঐতিহ্য ও প্রজন্মের বন্ধনকে রাঙিয়ে কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উপলক্ষে ‘সার্ধ শতবর্ষের গৌরবযাত্রা ২০২৬’ শীর্ষক বর্ণাঢ্য পুনর্মিলনী ও উদ্‌যাপন অনুষ্ঠান শুরু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ৯টার দিকে ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:32:14.000Z",
-      "url": "https://shikshasangbad.com/secondary/29524/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-26.webp"
     },
     {
       "category": "ai",
@@ -771,36 +801,6 @@
       "datetime": "2026-12-17T13:00:00.000Z",
       "url": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/39a3dfd9-5903-42f7-9a39-436520fbae92.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T11:45:00.000Z",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T10:00:00.000Z",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c",
-      "source": "MIT Technology Review",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T09:40:09.000Z",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
     }
   ]
 }
