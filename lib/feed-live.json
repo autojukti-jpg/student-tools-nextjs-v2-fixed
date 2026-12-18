@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-18T10:53:22.067Z",
+  "fetchedAt": "2026-12-18T11:30:22.949Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে প্রাণ গেল আরও একজনের, হাসপাতালে ভর্তি ২১৮",
+      "summary": "ডেঙ্গুতে প্রাণ গেল আরও একজনের, হাসপাতালে ভর্তি ২১৮ protifolon",
+      "source": "protifolon",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:15:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2wRBVV95cUxOdS1YUFRISzZCODZrdDAyNkZZeVdONGNuU2F2d0liTG5PUGMzeGRPazdNTTRmVU1SMzlKM2FmcjBsMkpfN3doZkxyVjMyZ2JKUjEtMjVLZjVCMGZ6bDdsODNNYkphbnpSQTBtM3ZUVG41Tm5GRnpDOXBXeUpXUFU2VzF0b3Y2U2JLOExjemhXTXVQRlpzWTUtcFQyNmZaMFVjcWo2dlVGd0pBV0dJZVQ2VDZuakNHRU5kQzBublk0UDVnVXpOVzQ1R1AyY09uNFRwU1hfNGNUWEgtcmQ4LXVVZHZ2QTRlWFpKQnk2UmVQRDVBdEo4Ul9iMWY0cG0xSFRFMEM2dmFwOUo4TV9tb3ZVdDVIeVFrblBwbWZDNlhnZUdPQWVpZWZQb2J6V3NYSE51czlkMHVsdGVtSVY3OGdmUElzdTB3NnpyaFVaTnRpRWkxQmtJQ2pyR0Ryc0Y2U002ZTVPTjNPR05CbjA4R2lmT3JCOTliWmpVemNVVTd0M2pYWWwzazlVNkhqTFVKU0ExUnQ4VGVXZlY4cDd2YXZwOE1pTEM0cmxpUGFoVXc2WnUyZjVOcTlnQXNYUUUwM3pzaW1RVmdJWm9hOUdlemd0eFpMaFFSdXd5WS1ldjFuaUkzNVMzdVdENjU4dHpUQnctUElzWVNxc3J0Q05KM3RlLXhwRjliUEpzeUhVMXhvcURYZXc4VTl4S1RJYUZTcFpRak1WZ0VVemhHYXV5RzFPMUpXOFg0V1VPV2x5MHplLXhfRTgyWVpSQU5BelczRTZseFpwVnY4Sm03Ulk?oc=5",
+      "image": "https://www.protifolon.com/media/imgAll/2026December/dengou-1797592368.jpg"
+    },
+    {
+      "category": "student",
+      "title": "মাধবদীতে ৪২ শিক্ষা প্রতিষ্ঠানের ১ হাজার ৪৮৫ শিক্ষার্থীর বৃত্তি পরীক্ষা সম্পন্ন",
+      "summary": "মাধবদীতে ৪২ শিক্ষা প্রতিষ্ঠানের ১ হাজার ৪৮৫ শিক্ষার্থীর বৃত্তি পরীক্ষা সম্পন্ন nagorik tv",
+      "source": "nagorik tv",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:14:39.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aNm1XcE83ZzhweVZScjk1VktKZWFWQU1ibk5ucVlFVjRmeFNHN29RN20tTVdSR1p6c1pRa0s3aEc?oc=5",
+      "image": "https://nagorik.com/wp-content/uploads/2026/12/narsingdhi-7.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
+      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
+      "source": "The Decoder",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:05:32.000Z",
+      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png"
+    },
+    {
+      "category": "student",
+      "title": "প্রাথমিক বৃত্তি পরীক্ষা, মডেল টেস্ট: গণিত- ২৫টি বহুনির্বাচনি, সঠিক উত্তরে টিক দাও",
+      "summary": "মডেল টেস্ট: প্রাথমিক গণিত",
+      "source": "প্রথম আলো",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:03:00.000Z",
+      "url": "https://www.prothomalo.com/education/examination/u9o11atj9e",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/b5jd5ja5/Untitled-2.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
+      "source": "WIRED · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:00:00.000Z",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ঢাকা থেকে বাড়িতে বেড়াতে গিয়ে গোসলে নামেন নদে, বিশ্ববিদ্যালয় শিক্ষার্থীসহ তিন ভাইয়ের মৃত্যু",
+      "summary": "ঝিনাই নদে গোসল করতে নেমে তিনজন নিখোঁজ হন। প্রথমে নদ থেকে আতিকুলের মরদেহ উদ্ধার করা হয়। এরপর বাকি দুজনের মরদেহ উদ্ধার করা হয়।",
+      "source": "প্রথম আলো",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:48:15.000Z",
+      "url": "https://www.prothomalo.com/bangladesh/district/bclfo9q8ny",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-07-26/uygmaajh/WhatsApp-Image-2026-07-26-at-12.51.18.jpeg"
+    },
     {
       "category": "ai",
       "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
@@ -11,6 +71,16 @@
       "datetime": "2026-12-18T10:39:24.000Z",
       "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও একজনের মৃত্যু, হাসপাতালে ভর্তি ২১৮",
+      "summary": "ডেঙ্গুতে আরও একজনের মৃত্যু, হাসপাতালে ভর্তি ২১৮ Daily Times Of Bangladesh",
+      "source": "Daily Times Of Bangladesh",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:35:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQmw1ZDRfZzVMbm5HRlRGbFoxVXp0c1V1eGV5RDIxbUdfazUtMkRKYzVPdGxSdzNJZC1CVmtoWThJTU8wckFvZlpjQV9ZVnJkX1gybXBncUJ2VWE2WUxEendPSVp6LXFLUkVnM0w3cmVsVHZwWVFaUGhCWjBCak40R0sycW5rZmttbUh4MlV2cVU2R0d1MEVjS2d5SS1ZRnVyREZrVlM3eDdIUG4yWl9DQ2J2aTJjNkJXSVZoYW42SEVHclV2TktqQkYzUm53bFlrYU5KRHc3NGc3TmpWblVpMjVmNkxhcW5IdzE4Y3pUXzlONkpjQ1BjU0l6OXRtZi1RV3ZVOHpzS2tSWGs3UFBSSjBWaGhnZzZLdEF1MV9jYnA4STNKRFpCLVFJcWZ1OHRjMkVrYlpTalh4bXBvSFBHN05B?oc=5",
+      "image": "https://bangla.tob.news/wp-content/uploads/2026/10/dengue-2-1024x576.jpg"
     },
     {
       "category": "student",
@@ -53,16 +123,6 @@
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/dg-sohel-shikshasangbad-1.webp"
     },
     {
-      "category": "ai",
-      "title": "Musk, SpaceXSI sued over allegations Grok drove man to gambling addiction, suicide",
-      "summary": "Musk, SpaceXSI sued over allegations Grok drove man to gambling addiction, suicide Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:25:31.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdlpNQnQzXzUyRzlYTXhUUy0wX000dnk2MlRweEpuN3JxcDF1S1dSRTAxQ1Y2NERwYnNxNnlmdnlad3YtN3h6OTNEblltYjRQNnlHR1BHVHAwMnBjWlVRb1hwN3hPeTNpTUg5eUJ1cTc2dnh4OVlPVFduU1hDeWFLVldEVzhreWJqWVNLWklITm9yaEpLalZqRW1YUUR5SWw0LW9nN3FPREw5aXhRSVdiYi1TeDNGWlNTV0t6emg0dw?oc=5",
-      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/18/thumbs_b_c_68586f3ba3603e44d659f5694ec42be3.jpg"
-    },
-    {
       "category": "student",
       "title": "দুর্নীতি: মাউশি ডিজি অধ্যাপক সোহেলকে জেরা ২৩ ডিসেম্বর",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তরের (মাউশি)’র মহাপরিচালক প্রফেসর ড.খান মঈনুদ্দীন আল মাহমুদ সোহেল এর বিরুদ্ধে শিক্ষা সংবাদ’সহ বিভিন্ন সংবাদ মাধ্যমে প্রকাশিত দুর্নীতির অভিযোগে জেরা করবে শিক্ষা মন্ত্রণালয় সম্পর্কিত স্থায়ী কমিটি। এই লক্ষ্যে আগামী বুধবার (২৩ ডিসেম",
@@ -71,16 +131,6 @@
       "datetime": "2026-12-18T10:23:50.000Z",
       "url": "https://shikshasangbad.com/college/29530/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/dg-sohel-shikshasangbad-1.webp"
-    },
-    {
-      "category": "ai",
-      "title": "OpenAI's first AI speaker could tap into Dots and Skydive, but its launch is reportedly delayed",
-      "summary": "OpenAI's first AI speaker could tap into Dots and Skydive, but its launch is reportedly delayed Android Authority",
-      "source": "Android Authority",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:22:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GcTJtQmRXWEdyQTF4dkZCd3pMeDRJWFlEZEQ4b1Zvak5EcVdPaWw0MGRuSUlkM3g1Y0draEVZN0VaUFNBLXZHVkRaNFBfa1lOSFlBNkxrQTZ5eFZrUnlLVDRsVFVFaS1BdXF6WjFJODdiMEY0dzJwUlRlUVg?oc=5",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/09/ugreen-smart-speaker-1.jpg"
     },
     {
       "category": "student",
@@ -121,6 +171,16 @@
       "datetime": "2026-12-18T10:03:32.000Z",
       "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/hermes-mobile-01-hero.jpg"
+    },
+    {
+      "category": "student",
+      "title": "গজারিয়া উপজেলা কিন্ডারগার্টেন এসোসিয়েশনের বৃত্তি পরীক্ষা অনুষ্ঠিত",
+      "summary": "গজারিয়া উপজেলা কিন্ডারগার্টেন এসোসিয়েশনের বৃত্তি পরীক্ষা অনুষ্ঠিত দৈনিক সংগ্রাম",
+      "source": "দৈনিক সংগ্রাম",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:00:08.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wYk1PdVBVcHJkcmlreUI2cmRiVFhfcDlKcFZsZ084bFlNUEFBZXJPQjNXZjZ1Q0RTRmVEdnhFcFJWRi05RXNHcWM1WHExeExfZ3B1TjJQZ0hJcHJmZHFBTDNmVy03RVBvS2pYSG9jeVBJaTVD?oc=5",
+      "image": "https://static.dailysangram.com/images/04b4d6.2e16d0ba.fill-1200x630.format-jpeg.jpegquality-80.jpg"
     },
     {
       "category": "student",
@@ -221,16 +281,6 @@
       "datetime": "2026-12-18T07:30:53.000Z",
       "url": "https://shikshasangbad.com/others/29507/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-18.webp"
-    },
-    {
-      "category": "student",
-      "title": "জাপানের বিশ্ববিদ্যালয়ে শিক্ষার্থী ভর্তিতে ‘পুরুষ কোটা’ চালু",
-      "summary": "টোকিও কাসেই গাকুইন ইউনিভার্সিটিতে নতুন চালু হওয়া ‘পুরুষ কোটায়’ প্রথম বছরেই ২২ জন ছাত্র ভর্তির সুযোগ পেয়েছেন। বিশ্ববিদ্যালয়টিতে গার্হস্থ্য অর্থনীতির মতো বিশেষায়িত বিষয় পড়ানো হয়।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T06:36:57.000Z",
-      "url": "https://www.prothomalo.com/world/asia/j67hd0x6du",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/2iece2o6/Japan.avif"
     },
     {
       "category": "student",
@@ -614,16 +664,6 @@
     },
     {
       "category": "ai",
-      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searche",
-      "source": "The Decoder",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:19:58.000Z",
-      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_shakespeare.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
       "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte",
       "source": "The Verge · AI",
@@ -761,46 +801,6 @@
       "datetime": "2026-12-16T20:48:54.000Z",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
-    },
-    {
-      "category": "ai",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T20:45:00.000Z",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Strava’s new chatbot will discuss your fitness data with you",
-      "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T19:47:11.000Z",
-      "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, ",
-      "source": "The Verge · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T18:30:00.000Z",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch",
-      "source": "The Verge · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-16T18:20:59.000Z",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
     }
   ]
 }
