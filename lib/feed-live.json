@@ -1,7 +1,47 @@
 {
-  "fetchedAt": "2026-12-18T18:10:41.866Z",
+  "fetchedAt": "2026-12-18T19:00:57.564Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The artic",
+      "source": "The Decoder",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T18:34:29.000Z",
+      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png"
+    },
+    {
+      "category": "student",
+      "title": "নার্সিং ও বিশ্ববিদ্যালয় ভর্তিতে ‘পুরুষ কোটা’ চালু | শিক্ষা | সর্বশেষ সংবাদ | আজকের খবর",
+      "summary": "নার্সিং ও বিশ্ববিদ্যালয় ভর্তিতে ‘পুরুষ কোটা’ চালু | শিক্ষা | সর্বশেষ সংবাদ | আজকের খবর বাংলাদেশ বুলেটিন",
+      "source": "বাংলাদেশ বুলেটিন",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T18:21:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QSDhMeDVzaGpsSEJjeF9YRGxZTm16c0JiNk1TQ2xNVUlsUFdVelc4Tm1JWGxoWmhtOXN3QkRPbzBjMWd0SHFRQlY4SkUxb0s4SjFvMkd3?oc=5",
+      "image": "https://www.bd-bulletin.com/cache-images/news_photos/2026/12/19/resize-600x315x1x0-image-17449-1797618139.webp"
+    },
+    {
+      "category": "student",
+      "title": "চট্টগ্রামে সরকারি স্কুলে ভর্তি পরীক্ষা শনিবার, অংশ নেবে সাড়ে ২৮ হাজার শিক্ষার্থী",
+      "summary": "চট্টগ্রামে সরকারি স্কুলে ভর্তি পরীক্ষা শনিবার, অংশ নেবে সাড়ে ২৮ হাজার শিক্ষার্থী চাটগাঁ নিউজ",
+      "source": "চাটগাঁ নিউজ",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T18:19:48.000Z",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNd0JNWHY2SkxQY000NzczZXBaQ1JrdHJucGtwaktpMUphc0lscmx2ek00YWFrRl91ZjhWdlVmdEtIQVQzUzB3MG5DdjJ5UjhtYi1aWjI5Y3c3NVRyOE9YZEtkTmxTeUxEVDM0cmFqYy0yaENQMURWSW0wN09SMTl1bDB1Q0tkVGpNY3FlaF84QnFhcndodUNCMGhZdTFjVzdEMHpUM1Z1UFBZRlhycjJIR2dBSGo1eXRxYWRaYThrejgxMGp6ZHNHRTFhdUdlU1hZNXdEenJiRnZmWkcwNy1HaWx4a0lnSEdzRUR4czJoY3haT3AtZWpzVlZRcFd2Q3Izejh4X2dNaVppVnpFdzhTSVZpTkIwbk92RWxLNXFrVElpczlEX0VWWTlCc2NjM2t3QVdLSmg3eGxGa0VJUEowNnk4LS1lSlk?oc=5",
+      "image": "https://chatganews.com/wp-content/uploads/2026/12/ctg-photo-2-6.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T17:52:09.000Z",
+      "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/openaiabstractGettyImages-2280120585.jpg"
+    },
     {
       "category": "ai",
       "title": "I gave my iPhone a classic iPod makeover – try it for free",
@@ -45,7 +85,7 @@
     {
       "category": "ai",
       "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
-      "summary": "Here’s how to access it, and why it could spell trouble for Siri AI.",
+      "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
       "source": "ZDNet · AI",
       "date": "2026-12-18",
       "datetime": "2026-12-18T16:54:16.000Z",
@@ -214,33 +254,13 @@
     },
     {
       "category": "student",
-      "title": "ডেঙ্গুতে একজনের মৃত্যু, হাসপাতালে ভর্তি ২১৮",
-      "summary": "ডেঙ্গুতে একজনের মৃত্যু, হাসপাতালে ভর্তি ২১৮ Daily Naya Diganta",
-      "source": "Daily Naya Diganta",
+      "title": "ডেঙ্গুতে ২৪ ঘণ্টায় মৃত্যু ১, নতুন রোগী ভর্তি ২১৮",
+      "summary": "ডেঙ্গুতে ২৪ ঘণ্টায় মৃত্যু ১, নতুন রোগী ভর্তি ২১৮ Ntvbd",
+      "source": "Ntvbd",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T14:22:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EdzZJaEkzWjZJQkRTeVFKNnpfSEhJZkVXNEJFMmMxOHAtUUJwQ0lLVmhVZHgxRVJXUkRPSzdIVUR0VEI4clhaaXFNa0pWOFdFc1ZMd1h5QVJyOE9S?oc=5",
-      "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1797603770_3d3e1227c4ca515c0347.webp"
-    },
-    {
-      "category": "student",
-      "title": "নিখোঁজ হওয়ার তিন দিন পর মাদ্রাসাছাত্রের লাশ উদ্ধার, শরীরে ছুরিকাঘাতের চিহ্ন",
-      "summary": "নিখোঁজ হওয়ার তিন দিন পর মাদ্রাসাছাত্রের লাশ উদ্ধার, শরীরে ছুরিকাঘাতের চিহ্ন",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T14:13:46.000Z",
-      "url": "https://www.prothomalo.com/video/bangladesh/1v3zz9genw",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/zmus2g1f/WEB.jpg"
-    },
-    {
-      "category": "student",
-      "title": "চট্টগ্রামে সাড়ে ২৮ হাজার ৫২৮ শিক্ষার্থীর অংশগ্রহণে সরকারি স্কুলে ভর্তি পরীক্ষা শনিবার",
-      "summary": "চট্টগ্রামে সাড়ে ২৮ হাজার ৫২৮ শিক্ষার্থীর অংশগ্রহণে সরকারি স্কুলে ভর্তি পরীক্ষা শনিবার NewsNow24",
-      "source": "NewsNow24",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T14:10:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KQmhEcTJCX1RTTy1QUlU0MXYzdFRZbDFEODdvLWtoVHRFUW11akthQjJoYjBreWZqZ0dNSlFWdEtsSGRCamRJTFZ2dEdNbURibzN4NV9KZ3Y5MWRL?oc=5",
-      "image": "https://backend.newsnow24.com/storage/photos/shares/news/2026/12/18/file_1797603010_kcqoefka.webp"
+      "datetime": "2026-12-18T14:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5temJuUzczX1NmZGd6YWhXa1lFYXhsa3FZRkRYOVZXM3Y0U09HeExlc09IQUFwM0kxT210ZmRjV2huQ1p1Nm1La1FkV3BBSjh0NEJ5eS0yN3k?oc=5",
+      "image": "https://ncdn.ntvbd.com/sites/default/files/styles/social_gpi_ntv_game_fb_share_17nov2024/public/images/2026/12/18/ddenggu_phaail.jpg"
     },
     {
       "category": "student",
@@ -465,7 +485,7 @@
     {
       "category": "ai",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "source": "TechCrunch · AI",
       "date": "2026-12-18",
       "datetime": "2026-12-17T22:16:36.000Z",
@@ -551,16 +571,6 @@
       "datetime": "2026-12-17T19:30:32.000Z",
       "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg?resize=1200,800"
-    },
-    {
-      "category": "ai",
-      "title": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-      "summary": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Depa",
-      "source": "The Decoder",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T19:25:53.000Z",
-      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/10/cybersecurity_kraken-1.png"
     },
     {
       "category": "ai",
@@ -791,16 +801,6 @@
       "datetime": "2026-12-17T11:45:00.000Z",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T10:00:00.000Z",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg"
     }
   ]
 }
