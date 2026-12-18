@@ -427,10 +427,12 @@ export default function AccountPage() {
   }
   const doneCount = courses.filter((_, ci) => !!mergedCourseProg["c" + ci]).length;
   const shownRows = filterRows(rows, filter);
-  const myPoints = rows.reduce(
-    (sum, r) => sum + pointsForActivity(r.action, r.detail || {}),
-    0,
-  );
+  const monthStart = new Date();
+  monthStart.setDate(1);
+  monthStart.setHours(0, 0, 0, 0);
+  const myPoints = rows
+    .filter((r) => new Date(r.created_at) >= monthStart)
+    .reduce((sum, r) => sum + pointsForActivity(r.action, r.detail || {}), 0);
 
   return (
     <section className="mx-auto max-w-[1080px] py-10">
@@ -520,7 +522,7 @@ export default function AccountPage() {
               <div className="mt-0.5 text-[28px] font-extrabold">{toBn(nDl)}</div>
             </div>
             <div className="glass rounded-[16px] px-4 py-3.5">
-              <div className="text-[13px] text-muted">⭐ রেটিং পয়েন্ট</div>
+              <div className="text-[13px] text-muted">⭐ এই মাসের পয়েন্ট</div>
               <div className="mt-0.5 text-[28px] font-extrabold">{toBn(myPoints)}</div>
             </div>
             <div className="glass rounded-[16px] px-4 py-3.5">
