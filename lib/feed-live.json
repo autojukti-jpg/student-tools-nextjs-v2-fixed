@@ -1,7 +1,97 @@
 {
-  "fetchedAt": "2026-12-18T12:13:20.454Z",
+  "fetchedAt": "2026-12-18T13:15:59.202Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
+      "summary": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more CNBC",
+      "source": "CNBC",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T13:09:17.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2pZZmkzemNKUXgwNmE2NTF1RkIzd3FvWmxjTU9HUUxUaDE1NXFncTRuMzhjUzVTNlBrOVhDcnBldDRqV2tvY3o1d0Z4SS1kVHUxOHFiQWUxTkIzQTVtT3NwblY4d083SjgydUFaUU9vVkhUX1Y2REs2ZmJ3UUVEc0lpbDllajBCX2pOZUxR?oc=5",
+      "image": "https://image.cnbcfm.com/api/v1/image/104098790-RTXSHQY.jpg?v=1795020433&w=1920&h=1080"
+    },
+    {
+      "category": "ai",
+      "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+      "summary": "JAMA expresses concern over ‘Havana syndrome’ investigations STAT",
+      "source": "STAT",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T13:03:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcDNYeUxmUnI3NmdrcEFyRVNRbDdzRmpsUGdIZjlQb2p3Y1JidC16THBrejZsTks4VjA4ZE8xQUdmTlBxeFZWYWlZMGVfbTl0cURKZGhJbHVtMng1RFVQTkJJeGJZbGRYNEduSUktQTFRSDVwdWxDZ2JzaFhxV3pLSkNqR0NWZ09yWnBpMG83OWRfRUpFZFR4X1VwSm81VlpDUUE5ODZNM2Y?oc=5",
+      "image": "https://www.statnews.com/wp-content/uploads/2025/06/AI_journals-1024x576.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. ",
+      "source": "The Verge · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T13:00:03.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Claude’s got thousands of biological ‘discoveries’ for scientists to check",
+      "summary": "Claude’s got thousands of biological ‘discoveries’ for scientists to check The Verge",
+      "source": "The Verge",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T13:00:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Stanford student says ChatGPT helped reconstruct shredded Epstein documents",
+      "summary": "Stanford student says ChatGPT helped reconstruct shredded Epstein documents Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:54:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXdHV2JzbGxlQzNKaXJRQVg3NWdTUTZyeE9xT0MyRnhGTXdzZ3lwbnZHSzFJdF9ES3dHcVhuVG0yX244eDBwY0FySGpydE5jSDN0QlRfR19ZRjZiV0hmNlRoTXNaREVWeWJfSUJCUVJXVlRyaUVNSzY2UXFDLWV0R2xZbE1wU29rMTJmaFVHVjhYaGZvcXBYMUJVRjk3RGtrRlJhbGNuMERGYXM3R0wwcE5KNA?oc=5",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/18/thumbs_b_c_f6bcb9e1d5923ef90eb862692b269a9c.jpg"
+    },
+    {
+      "category": "student",
+      "title": "মেডিকেল ভর্তি পরীক্ষার কাট মার্ক ২০২৬–২৭",
+      "summary": "মেডিকেল ভর্তি পরীক্ষার কাট মার্ক ২০২৬–২৭ EyeNews.news",
+      "source": "EyeNews.news",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:51:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuTXkzSm0wSWptUjlpZ0ZkREhCS3N6dVZTRWNSY09yNlljam8waEdUV1pzUDh2Sk1VY216U3diRmVUU2RHTHdFN192ejhyQ2tOZURpLTgzb1pvZF9vcmxJN0dB?oc=5",
+      "image": "https://www.eyenews.news/media/imgAll/2026June/%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B2-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC%E2%80%93%E0%A7%A8%E0%A7%AD-2612181851.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ডাক্তার হওয়ার আশায় মেডিকেল ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী",
+      "summary": "ডাক্তার হওয়ার আশায় মেডিকেল ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী শিক্ষাবার্তা ডট কম",
+      "source": "শিক্ষাবার্তা ডট কম",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:34:33.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPeUdWQU4xay1jY1B2SzJmU2c1U1JrQ3lKcHM5MndpOEFEcEtZUWdBaDI3akxGSGhvbEpWNUFoQl9lOFNfTWtn?oc=5",
+      "image": "https://shikshabarta.com/wp-content/uploads/2024/12/stude.jpg"
+    },
+    {
+      "category": "student",
+      "title": "২৪ ঘণ্টায় ডেঙ্গুতে ১ মৃত্যু, হাসপাতালে ভর্তি ২১৮",
+      "summary": "২৪ ঘণ্টায় ডেঙ্গুতে ১ মৃত্যু, হাসপাতালে ভর্তি ২১৮ RTV News",
+      "source": "RTV News",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:22:09.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pekRPNUY4bmN0Y2tDNnhvaUVNYWRRTE1ScFg2ajg2dzNESFdIeW5zQjdaVmYwYWc0WFNSdDdKSG9nZW5sRDhCNDVCQQ?oc=5",
+      "image": "https://img.rtvonline.com/resize?w=600&h=315&q=100&cmp=RM&img=/media/images/2026/12/18/Web-Image-1797596475-422237_1797596529.jpg"
+    },
+    {
+      "category": "student",
+      "title": "রান্না করে না খেয়েই ঘুমান, গোঙানির শব্দে ঘুম ভাঙে সহপাঠীদের, হাসপাতালে নেওয়ার পর মৃত ঘোষণা",
+      "summary": "আবদুল করিম কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ের ফিন্যান্স অ্যান্ড ব্যাংকিং বিভাগের ২০২০-২১ শিক্ষাবর্ষের শিক্ষার্থী ছিলেন।",
+      "source": "প্রথম আলো",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:19:14.000Z",
+      "url": "https://www.prothomalo.com/bangladesh/district/wjps15r9pg",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/q29psd67/mymensingh.jpg"
+    },
     {
       "category": "student",
       "title": "বিশ্ববিদ্যালয়ে পুরুষ কোটা চালু করল জাপান",
@@ -24,13 +114,13 @@
     },
     {
       "category": "student",
-      "title": "বিশ্ববিদ্যালয়ে পুরুষ কোটা চালু করল জাপান",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: জাপানের কয়েকটি বিশ্ববিদ্যালয়ে শিক্ষার্থীদের মধ্যে লিঙ্গ ভারসাম্য আনতে পুরুষদের জন্য বিশেষ ভর্তি কোটা চালু করা হচ্ছে। বিজ্ঞান ও প্রকৌশল অনুষদে নারীদের জন্য এ ধরনের কোটা চালুর প্রচলন থাকলেও, এবার পুরুষ আবেদনকারীদের জন্যও আসন সংরক্ষণ করছে কিছু বিশ্ববিদ্যালয়। বৃহ",
-      "source": "শিক্ষা সংবাদ",
+      "title": "ডেঙ্গুতে আরও একজনের মৃত্যু; হাসপাতালে নতুন ভর্তি ২১৮ জন",
+      "summary": "ডেঙ্গুতে আরও একজনের মৃত্যু; হাসপাতালে নতুন ভর্তি ২১৮ জন এখন টিভি",
+      "source": "এখন টিভি",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T12:03:08.000Z",
-      "url": "https://shikshasangbad.com/university/29540/",
-      "image": "https://i0.wp.com/shikshasangbad.com/wp-content/uploads/2025/09/shiksha-sangbad.webp?fit=1600%2C840&quality=100&ssl=1"
+      "datetime": "2026-12-18T12:03:25.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SUWFfc2Y5Sm9ZekJFWnYzalRBQm04MHJncjQ1Yjhlcm9uYVBnZW1FcWVLVTZtYjFtc21tZEdJS093RkEyZmFQXzRLRHo4OTA1SWVmZGo0WnVGbk5z?oc=5",
+      "image": "https://images.ekhon.tv/Dengue-18-1200x630.webp"
     },
     {
       "category": "student",
@@ -64,26 +154,6 @@
     },
     {
       "category": "student",
-      "title": "মেডিক্যাল ভর্তি পরীক্ষার ফল দুই দিনের মধ্যে প্রকাশ: স্বাস্থ্যমন্ত্রী",
-      "summary": "মেডিক্যাল ভর্তি পরীক্ষার ফল দুই দিনের মধ্যে প্রকাশ: স্বাস্থ্যমন্ত্রী বিজনেস জার্নাল",
-      "source": "বিজনেস জার্নাল",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T11:46:12.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQMHc4allZLWdZSVBtUWRrUEttajR6SnFlVkFwdHh5SUlFdWUxcHNuRS05TWpzcGx2akJzeU9UMFdsNnA0YXQ0RlRkZ2pfdFd6WVBQd0hHWW92RzY4ZmlqVm0tUmJmeUFoQ2t2dlpXLUhXQ1h2b2Fuczd6aFkxNFAtTkIydF85OUszWnlSNVROdUVsNXlLa2hfUmtwZEk2SF9UMVBESHN4dDRpcmo5TkhvalVaRDI5RnczUzdsMjZiSmMtOTFzZWZNRWtPWkxTRnN0VFpieFpuaDFmVHZaT3VMS29zQ2h5c3JEY0xaSy0xTTVtUi1ueHpqM3JpMjJ1Qks5dmpnVXlBRW1XaHJnU3ZueVpsLUNaY1dJcG9QdTNxMGR3Z1I5ZUtNdFI3NEpDejBtdkp5YklmcUs5WDExdjFiaTZJSHN6c3pMOVB0SnlJOU0?oc=5",
-      "image": "https://businessjournal24.com/wp-content/uploads/2026/12/5dd8482df2146593c53566d01729b81b.jpg"
-    },
-    {
-      "category": "student",
-      "title": "দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ: স্বাস্থ্যমন্ত্রী :: এটিএন নিউজ",
-      "summary": "দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ: স্বাস্থ্যমন্ত্রী :: এটিএন নিউজ ATN News",
-      "source": "ATN News",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T11:43:17.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0WWF0ekdCaHdScElRSkFYVmU5NzRIZ0UzOEpKS0pNXzM1aVg0Ul9FenRoRVRyTkt3ZldOMEJFM2ZNTW5lWlVlRkFPOXlnMFlG?oc=5",
-      "image": "https://www.atnnewstv.com/assets/img/full/35038.webp"
-    },
-    {
-      "category": "student",
       "title": "Bangladesh signs $795m in development loans and a $50m education grant",
       "summary": "Bangladesh signs $795m in development loans and a $50m education grant London Daily News",
       "source": "London Daily News",
@@ -91,6 +161,16 @@
       "datetime": "2026-12-18T11:37:16.000Z",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTQ3bDNYalI0RTFHclFfS2dHY0ZxQ0E2UHVxTlZ6VlB2aUZ4MzVSNXdrZllGdTIzeV9JSzRqYnRiYW5tWXhNa05FM1dzR1N1d3ZwOERBLU1xaUZDSGk2Vm1Od1I1WHZtU016cGxyZzJfRWlENnVjbTNIZkZKWmtmUHlwNDQ3bWNScFpneVBlaGRILVJpM3o2T2RaZzBLSzQ?oc=5",
       "image": "https://d2fryjlmubyuuh.cloudfront.net/wp-content/uploads/2026/12/18075022/south-central-asia-003.jpg"
+    },
+    {
+      "category": "student",
+      "title": "দুই দিনেই মেডিকেল ভর্তির ফল, জানালেন মন্ত্রী",
+      "summary": "দুই দিনেই মেডিকেল ভর্তির ফল, জানালেন মন্ত্রী dailysakalbela.com",
+      "source": "dailysakalbela.com",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:36:28.000Z",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlZUZWIxeW1yWHBodVJ4LS1Wd3IzMFJzczNYUzNZcV9hSmltUU5vckJkaGg2X1NOeVpIeE01ZUo3UHQ1SjVOeDVzLW5oaHFRaDZXMF9VeW1tdGoyLVF6UjFxTnpzVllIZ0NFYkJIYWFsWkgyNVB0SjFBMDhPN3lfMTlfZXNFQ2RlU0RMMWt3?oc=5",
+      "image": "https://dailysakalbela.com/assets/images/post/1797583052uQ8CLo57.webp"
     },
     {
       "category": "student",
@@ -174,26 +254,6 @@
     },
     {
       "category": "student",
-      "title": "ডেঙ্গুতে আরও একজনের মৃত্যু, হাসপাতালে ভর্তি ২১৮",
-      "summary": "ডেঙ্গুতে আরও একজনের মৃত্যু, হাসপাতালে ভর্তি ২১৮ Daily Times Of Bangladesh",
-      "source": "Daily Times Of Bangladesh",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:35:36.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQQmw1ZDRfZzVMbm5HRlRGbFoxVXp0c1V1eGV5RDIxbUdfazUtMkRKYzVPdGxSdzNJZC1CVmtoWThJTU8wckFvZlpjQV9ZVnJkX1gybXBncUJ2VWE2WUxEendPSVp6LXFLUkVnM0w3cmVsVHZwWVFaUGhCWjBCak40R0sycW5rZmttbUh4MlV2cVU2R0d1MEVjS2d5SS1ZRnVyREZrVlM3eDdIUG4yWl9DQ2J2aTJjNkJXSVZoYW42SEVHclV2TktqQkYzUm53bFlrYU5KRHc3NGc3TmpWblVpMjVmNkxhcW5IdzE4Y3pUXzlONkpjQ1BjU0l6OXRtZi1RV3ZVOHpzS2tSWGs3UFBSSjBWaGhnZzZLdEF1MV9jYnA4STNKRFpCLVFJcWZ1OHRjMkVrYlpTalh4bXBvSFBHN05B?oc=5",
-      "image": "https://bangla.tob.news/wp-content/uploads/2026/10/dengue-2-1024x576.jpg"
-    },
-    {
-      "category": "student",
-      "title": "মেধার ভিত্তিতেই শিক্ষার্থীরা ভর্তির সুযোগ পাবে: স্বাস্থ্য প্রতিমন্ত্রী",
-      "summary": "ঢাকা: কোনো ধরনের প্রভাব খাটিয়ে মেডিকেল ভর্তি পরীক্ষার ফলাফল পরিবর্তনের সুযোগ নেই বলে জানিয়েছেন স্বাস্থ্য ও পরিবার কল্যাণ প্রতিমন্ত্রী ড. এম এ মুহিত। তিনি বলেছেন, আমরা একটি মেধাভিত্তিক সমাজ A, তাই মেধার ভিত্তিতেই শিক্ষার্থীরা মেডিকেল কলেজে ভর্তির সুযোগ পাবে। শুক্রবার (১৮ ডিসেম্বর)",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:34:00.000Z",
-      "url": "https://shikshasangbad.com/admission/29538/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/medical-admission-shikshasangbad.webp"
-    },
-    {
-      "category": "student",
       "title": "সংবাদ উপস্থাপনায় চ্যালেঞ্জ ও কিছু বাস্তব অভিজ্ঞতা",
       "summary": "যে আমি বিশ্ববিদ্যালয়ের শ্রেণিকক্ষে প্রেজেন্টেশনে সব সময় কম নম্বর পেতাম, সেই আমিই আজ সংবাদ উপস্থাপনা করছি, তাও একে একে দেশের সেরা তিনটি সংবাদভিত্তিক টেলিভিশন চ্যানেলে!",
       "source": "প্রথম আলো",
@@ -211,46 +271,6 @@
       "datetime": "2026-12-18T10:30:00.000Z",
       "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
       "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg"
-    },
-    {
-      "category": "student",
-      "title": "দুর্নীতি: মাউশি ডিজি অধ্যাপক সোহেলকে জেরা বুধবার",
-      "summary": "দুর্নীতি: মাউশি ডিজি অধ্যাপক সোহেলকে জেরা বুধবার শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:27:48.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aQldybC1YbmUyQWh5TFRGcXFLSXdOWWNGQ3k2N2VqN3V4c1lMbWZ0OXZ0MURoUU13MDR3bm5uMGdOcVRwMy1kNWdOTlpYeVpiZm9J?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/dg-sohel-shikshasangbad-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "দুর্নীতি: মাউশি ডিজি অধ্যাপক সোহেলকে জেরা ২৩ ডিসেম্বর",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তরের (মাউশি)’র মহাপরিচালক প্রফেসর ড.খান মঈনুদ্দীন আল মাহমুদ সোহেল এর বিরুদ্ধে শিক্ষা সংবাদ’সহ বিভিন্ন সংবাদ মাধ্যমে প্রকাশিত দুর্নীতির অভিযোগে জেরা করবে শিক্ষা মন্ত্রণালয় সম্পর্কিত স্থায়ী কমিটি। এই লক্ষ্যে আগামী বুধবার (২৩ ডিসেম",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:23:50.000Z",
-      "url": "https://shikshasangbad.com/college/29530/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/dg-sohel-shikshasangbad-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "‘সুলতান’স ডাইনের’ তেহারি খেয়ে বিশ্ববিদ্যালয়ের ২৬ শিক্ষার্থী অসুস্থ",
-      "summary": "সিলেট: সিলেটের জিন্দাবাজারে ‘সুলতান’স ডাইনের’ মাটন তেহারি খেয়ে সিলেট কৃষি বিশ্ববিদ্যালয়ের (সিকৃবি) ২৬ জন শিক্ষার্থী অসুস্থ হয়ে পড়েছেন বলে অভিযোগ উঠেছে। জ্বর, তীব্র পেটব্যথা ও ডায়রিয়ায় আক্রান্ত হয়ে শিক্ষার্থীদের অনেকেই শয্যাশায়ী হয়ে পড়েছেন; এমনকি দুটি পরীক্ষাও বাতিল করতে হয়েছে বলে",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:18:38.000Z",
-      "url": "https://shikshasangbad.com/university/public/29535/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/sultan-dine-shikshasangbad.webp"
-    },
-    {
-      "category": "student",
-      "title": "দুই দিনের মধ্যে মেডিকেলে ভর্তি পরীক্ষার ফল: স্বাস্থ্যমন্ত্রী",
-      "summary": "ঢাকা: আগামী দুই দিনের মধ্যে মেডিকেল ভর্তি পরীক্ষার ফল প্রকাশ করা হবে বলে জানিয়েছেন স্বাস্থ্য ও পরিবার কল্যাণ মন্ত্রী সরদার মো. সাখাওয়াত হোসেন। তিনি বলেন, নিরবচ্ছিন্নভাবে পরীক্ষা দিচ্ছেন শিক্ষার্থীরা। আগামী দুই দিনের মধ্যে পরীক্ষার ফল প্রকাশ করা হবে। শুক্রবার (১৮ ডিসেম্বর) সকালে র",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:08:11.000Z",
-      "url": "https://shikshasangbad.com/admission/29531/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/health-minister-shikshasangbad-1.webp"
     },
     {
       "category": "ai",
@@ -273,16 +293,6 @@
       "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-12/ne7zr3ch/faridpur5.jpg"
     },
     {
-      "category": "student",
-      "title": "প্রাথমিকের পর শিক্ষার্থী কমে যাওয়ার নেপথ্যের কারণ খুঁজতে হবে",
-      "summary": "দুই বছরের মোট শিক্ষার্থীসংখ্যা বিয়োগ করে দ্বিতীয় প্রশ্নের উত্তর পাওয়া যায় না। আবার এক বছরের মোট শিক্ষার্থীসংখ্যা কমার হিসাব দিয়ে ঝরে পড়ার হার বেড়েছে বলাও যায় না।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T09:02:19.000Z",
-      "url": "https://www.prothomalo.com/opinion/column/olkahh3wbk",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/cy2qxb8i/Capture.PNG"
-    },
-    {
       "category": "ai",
       "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
       "summary": "OpenAI has rolled out ChatGPT for the Apple Watch, which brings Dots to your wrist.",
@@ -301,56 +311,6 @@
       "datetime": "2026-12-18T08:55:23.000Z",
       "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png"
-    },
-    {
-      "category": "student",
-      "title": "হরিখালী উচ্চ বিদ্যালয়ের প্লাটিনাম জয়ন্তী উদযাপন",
-      "summary": "এম এম মেহেরুল, সোনাতলা (বগুড়া): বর্ণাঢ্য আয়োজন, স্মৃতিচারণ ও আনন্দ-উচ্ছ্বাসের মধ্য দিয়ে বগুড়ার সোনাতলায় হরিখালী উচ্চ বিদ্যালয়ের ৭৫ বছর পূর্তি উদযাপন ও অ্যালামনাই পুনর্মিলনী অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিদ্যালয় প্রাঙ্গণে দিনব্যাপী এ অনুষ্ঠানে প্রাক্তন ও বর্তমান শিক্ষ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:53:43.000Z",
-      "url": "https://shikshasangbad.com/secondary/29518/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-27.webp"
-    },
-    {
-      "category": "student",
-      "title": "কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উদ্‌যাপন",
-      "summary": "হুমায়ুন কবির, কুষ্টিয়া: দেড় শতাব্দীর গৌরবোজ্জ্বল ঐতিহ্য ও প্রজন্মের বন্ধনকে রাঙিয়ে কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উপলক্ষে ‘সার্ধ শতবর্ষের গৌরবযাত্রা ২০২৬’ শীর্ষক বর্ণাঢ্য পুনর্মিলনী ও উদ্‌যাপন অনুষ্ঠান শুরু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ৯টার দিকে ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T08:32:14.000Z",
-      "url": "https://shikshasangbad.com/secondary/29524/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-26.webp"
-    },
-    {
-      "category": "student",
-      "title": "বিদ্রোহী হলে ঘুমন্ত অবস্থায় শিক্ষার্থীর মৃ/ত্যু",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: জাতীয় কবি কাজী নজরুল ইসলাম বিশ্ববিদ্যালয়ের (জাককানইবি) আবাসিক হলে ঘুমন্ত অবস্থায় এক শিক্ষার্থীর মৃত্যু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকালে বিশ্ববিদ্যালয়ের বিদ্রোহী হলের ৮০৬ নম্বর কক্ষ থেকে ফিন্যান্স অ্যান্ড ব্যাংকিং বিভাগের মাস্টার্সের শিক্ষার্থী আব্দুল করিমে",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:41:01.000Z",
-      "url": "https://shikshasangbad.com/university/public/29522/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-24.webp"
-    },
-    {
-      "category": "student",
-      "title": "আন্তর্জাতিক অভিবাসী দিবস আজ, বিশ্বে অভিবাসী ৩০ কোটি ৪০ লাখ",
-      "summary": "কামরুন নাহার: আজ ১৮ ডিসেম্বর, আন্তর্জাতিক অভিবাসী দিবস। বিশ্বের বিভিন্ন দেশে ছড়িয়ে থাকা অভিবাসীদের অবদান, অধিকার, মর্যাদা ও নিরাপত্তার বিষয়টি সামনে রেখে প্রতিবছর দিবসটি পালন করা হয়। উন্নত জীবন, কর্মসংস্থান, শিক্ষা, অর্থনৈতিক সচ্ছলতা কিংবা নিরাপত্তার আশায় মানুষ নিজ দেশ ছেড়ে অন্য দ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T07:30:53.000Z",
-      "url": "https://shikshasangbad.com/others/29507/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-18.webp"
-    },
-    {
-      "category": "student",
-      "title": "মেডিকেল ভর্তি পরীক্ষা: প্রশ্ন নিয়ে মিশ্র প্রতিক্রিয়া, কঠিন লেগেছে পদার্থবিজ্ঞান-ইংরেজি",
-      "summary": "আফসানা অনু: সারা দেশে একযোগে অনুষ্ঠিত হয়েছে ২০২৬-২৭ শিক্ষাবর্ষের সরকারি ও বেসরকারি মেডিকেল এবং ডেন্টাল কলেজের এমবিবিএস ও বিডিএস ভর্তি পরীক্ষা। শুক্রবার (১৮ ডিসেম্বর) সকাল ১০টায় শুরু হয়ে ১ ঘণ্টা ১৫ মিনিটের এ পরীক্ষা শেষ হয় বেলা ১১টা ১৫ মিনিটে। পরীক্ষা শেষে রাজধানীর ঢাকা বিশ্ববিদ্য",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T06:22:59.000Z",
-      "url": "https://shikshasangbad.com/health-education/medical-college/29519/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-23.webp"
     },
     {
       "category": "ai",
@@ -744,16 +704,6 @@
     },
     {
       "category": "ai",
-      "title": "The new Apple products and services you can expect in 2027",
-      "summary": "In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it'll be even bigger.",
-      "source": "Engadget",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:15:00.000Z",
-      "url": "https://www.engadget.com/2348841/apple-new-products-services-2027/",
-      "image": "https://www.engadget.com/img/gallery/the-new-apple-products-and-services-you-can-expect-in-2027/l-intro-1797474807.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Oura’s year-end report reveals the workout that dominated 2026",
       "summary": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
       "source": "ZDNet · AI",
@@ -801,6 +751,56 @@
       "datetime": "2026-12-17T04:53:24.000Z",
       "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760"
+    },
+    {
+      "category": "ai",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T01:09:22.000Z",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T00:21:58.000Z",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+    },
+    {
+      "category": "ai",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T22:01:11.000Z",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+    },
+    {
+      "category": "ai",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:48:54.000Z",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+    },
+    {
+      "category": "ai",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "source": "WIRED · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:45:00.000Z",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
     }
   ]
 }
