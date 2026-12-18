@@ -1,86 +1,16 @@
 {
-  "fetchedAt": "2026-12-18T22:13:29.078Z",
+  "fetchedAt": "2026-12-18T22:52:16.618Z",
   "count": 80,
   "items": [
     {
       "category": "ai",
-      "title": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful",
-      "summary": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful The Motley Fool",
-      "source": "The Motley Fool",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"rev",
+      "source": "The Verge · AI",
       "date": "2026-12-19",
-      "datetime": "2026-12-18T22:00:02.000Z",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWDZDV3VkSWRIamhCLVBUMXNYblRDV2cxZTRtdGkxTXB3WXA5TDRtTHY2VnpMYlpCX2swNF9pXzE1b0hGNGxKSUhaNWpjclRKanRhMlAwb1BVYUtQMFhGT2s5ck41aDZGVzJVc1pjZXhDNG1lcnF4eG5rRjhFZ2p5clV0bG96X2Q2dF8zNjlvYUcxRWVxTXBTQ05HR0JOb0c4SkdzcVVWa0V0MmhLekJ4V3hRV3FScUVBRXVMLQ?oc=5",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb777ca9affcc44f336b1c3f984d525207e814498-1300x867.jpg&w=1200&op=resize"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq",
-      "summary": "Anthropic Offers $100M to Test AI Discoveries as Company Set to Join Nasdaq Newsweek",
-      "source": "Newsweek",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:45:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16ZnctRXNMRjRpQW5ZZFBlbUN6U1lOcG1nakNHdVBaSnN1c2dMT2tzSVE2ZlVCenlCeTdaclJrSS1UN0ZFOGZrS0U2bmtBRjlNY1hOUm5GODF4SWtJUUtlVC16SEJkQ21vNU95UkM1UFpySXVLcFZF?oc=5",
-      "image": "https://assets.newsweek.com/wp-content/uploads/2026/12/GettyImages-2309819010.jpg?w=1200&crop=1"
-    },
-    {
-      "category": "ai",
-      "title": "Chinese AI researcher banned from ChatGPT after he claimed discovery that could break the internet",
-      "summary": "Chinese AI researcher banned from ChatGPT after he claimed discovery that could break the internet New York Post",
-      "source": "New York Post",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:35:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOLXJzZDNncjRZRDRNRGNWdG03T204dXMxcWJZVlpSd3RpaGs1YW9jOFBTYmFKeHNyU2lla1hvX0RNZDU5dHBFcEllOTBLYW9Ja0VxR3BFZ1hYSVQ5VXBQNUV1Tmw5QzZUUXJyY25hUEdSY2lmWV9CYmtWSVFKSm9DM21tVlBfeEJOeDUzTTlkRjU0ejRCLTBxOERoV2VPTGVJZmxXcHlQRFYzRWJMUGN0a3lhRzhpU2pNYmRvRXEzbTR0RS13TnFIQi1vMnBzcVREVnBGLTZyT0xkWV9tS3NDdUhn?oc=5",
-      "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152582534.jpg?quality=75&strip=all&w=1024"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "summary": "Anthropic soars 12% to close above $2 trillion market cap for the first time CNBC",
-      "source": "CNBC",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:24:04.000Z",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
-      "image": "https://image.cnbcfm.com/api/v1/image/108555352-1797630502350-108555352-17951019042026-11-19t145814z_563319887_rc21roaktnjs_rtrmadp_0_anthropic-ipo-debut.jpeg?v=1797630527&w=1920&h=1080"
-    },
-    {
-      "category": "ai",
-      "title": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT)",
-      "summary": "Anthropic gains 12% as Nasdaq 100 inclusion approaches (ANT) Seeking Alpha",
-      "source": "Seeking Alpha",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:15:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckF6cGt3VTZlWXRZTmJiT1FqeUlWR3oyUGV0TkRWMjVNZGY0eV91SEVOekJoYnFYeUVWUkpxa1NONEpGTmJVNFNNNVBJQkEyRkk2cjdQU183eXppZjRpdE9BN3RUUkR2YXNUZUstWVBKS0ZKakRtR0RqYzVsV2NCNzRteE9WdVhZcUxvOEtPUEQxZERfZ1E?oc=5",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/2260474979/image_2260474979.jpg?io=getty-c-og"
-    },
-    {
-      "category": "ai",
-      "title": "15 Artificial Intelligence Companies in Barcelona",
-      "summary": "15 Artificial Intelligence Companies in Barcelona Built In",
-      "source": "Built In",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:14:50.000Z",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVVRCQ1J5bElWdkNCVVpYTlZLVl9fbFFmMHB4QW9Sel9SalpXUW8wSkNmN1J5RUs2R0JPaXVDRng0WFhsRU9Bc0c4WjRjSndncmFXRE85aDlkdzBRZlFTXzY3c0VSbDllRHpya29mOHJyZWozZUpEODl0NXM4Q3dSLWpCekg?oc=5",
-      "image": "https://static.builtin.com/cdn-cgi/image/f=auto,fit=cover,w=1600,h=836,q=90/article-images/1b0764ee-8635-4028-90fc-41e80b881c3c/ai-companies-barcelona.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Rihanna home shooting suspect allegedly used ChatGPT, Google to help plan attack",
-      "summary": "Rihanna home shooting suspect allegedly used ChatGPT, Google to help plan attack ABC7 Los Angeles",
-      "source": "ABC7 Los Angeles",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:03:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBHMjV4bjhZcGs0U0J2TnlvRlhaS2gxeENHTXNrdmVXUm1Hd2lyUUFfUU9zeWJOanR1NDFBSDJvVDBhTFozWERJTkVKVEM?oc=5",
-      "image": "https://cdn.abcotvs.com/dip/images/20176155_vert-121826-kabc-rihanna-home-shots-fired-vid.jpg?w=1600"
-    },
-    {
-      "category": "ai",
-      "title": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit",
-      "summary": "Grok Pulled a Man Into Gambling Addiction, Destroyed His Life, Then Gave Him Detailed Instructions for Suicide, According to a New Lawsuit Futurism",
-      "source": "Futurism",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T21:02:40.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnpObUtvaWRmVExyUUN4U1plX1A1Zk0tNmxTamhFS1pGNW5EdWlMcXdFQktPMXdYbC1DMW9lSFZoU19ZMmZSWU42cWhSdkdHTXRUbEN6NmRDV09MQzM0a1NSV3hJakNaZHV5VWhiMzJuODI2T1U2NXpFOEhoOXZ5NWVfUWZIZWlwLVBCWA?oc=5",
-      "image": "https://futurism.com/wp-content/uploads/2026/12/grok-man-addiction-suicide.jpg?w=1200"
+      "datetime": "2026-12-18T22:37:33.000Z",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
     },
     {
       "category": "student",
@@ -88,9 +18,19 @@
       "summary": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন AwaazBD",
       "source": "AwaazBD",
       "date": "2026-12-19",
-      "datetime": "2026-12-18T20:58:38.000Z",
+      "datetime": "2026-12-18T22:28:38.000Z",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYWJIOU81dE5uNldoc0k3RXpqSHlTb1NUQTNtSUlORVlYMDBiRnpRU2pLei1DWDY3NzctZ0toNENqMDNXRDI5SGFlRW5xdWdHaThmbE14cktObWJZNFR2Z0d0dFJCQVZGTWY2T0ZTZEU0STlwLUU5dHRQTHRxTFU?oc=5",
       "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "ai",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T22:19:44.000Z",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
     },
     {
       "category": "ai",
@@ -101,16 +41,6 @@
       "datetime": "2026-12-18T20:48:26.000Z",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
-    },
-    {
-      "category": "ai",
-      "title": "York Students Explore Readiness for Artificial Intelligence",
-      "summary": "York Students Explore Readiness for Artificial Intelligence York College",
-      "source": "York College",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T20:35:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVEMtMkFkRTI2eUJJdjZRZzc5Ylota2lFbXJSNjZ6SHhidHRoM1JSemNCWGlZaHF3MGJPanhDaXZqNC1RY0JudkYzUlFfY2xDZUs4bXd3Zl9GUWpKRkdQamdjZ2VGWVpncnZsQUpzVEJHbktRaE5PVndDaExtYmpRYzlFNWZvRTRRU1hpUEhOVmdXQ01O?oc=5",
-      "image": "https://www.york.cuny.edu/news/york-students-explore-readiness-for-artificial-intelligence/@@images/image-800-87bdd58877db15554498aa623bdd5f40.webp"
     },
     {
       "category": "ai",
@@ -151,16 +81,6 @@
       "datetime": "2026-12-18T20:20:51.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84VENZWnctNXI2M3dBai0xZ3JjVHR6ZjJJZnJCczg5REtoLThEVUoxYWVrb0V3YlRqR0otaWVPRjd0dU92MzhWWGRrWE91RFpkUnBTR3VsMm94SndhZV9SX1RB?oc=5",
       "image": "https://api.eimattro.com/uploads/95b9a73e-e437-4fd7-981f-b2556393b697.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summary": "Introducing GPT-Live-1.2 with full-duplex video OpenAI",
-      "source": "OpenAI",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T20:10:59.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill"
     },
     {
       "category": "ai",
@@ -263,6 +183,16 @@
       "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1797615122_e8d80f513f4fd7561e8f.webp"
     },
     {
+      "category": "student",
+      "title": "হাসান আলী সরকারি উবি ভর্তি পরীক্ষার ফল দ্রুত প্রকাশের দাবি অভিভাবকদের",
+      "summary": "হাসান আলী সরকারি উবি ভর্তি পরীক্ষার ফল দ্রুত প্রকাশের দাবি অভিভাবকদের Daily Chandpur Khobor",
+      "source": "Daily Chandpur Khobor",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T17:16:27.000Z",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQdWR2YU5BZXNCTktWa09FTEhDX2NvREZhdHdMck15UlFWeVN5TWpTdF9uWm9QZkx4S0NXMGVROGhQejRxeTdESF9sTGk4RS1LZHdLZ3dDeHJoZDlvNXFlb3pLZTRyemU2clBRUXdFVGdTYS1DMnUwTEdlWTRxdmNkbXhSUEtnSWxzM1gzdUJicU9nRENUbVFUdDZhLWJtZDM2bjFVaExYelBXMng2QjhHTXYyaXlvZFctR0FMblRSSW1QV09VOU5XdWFwcFdWTkl2UzgtMzdZUmxaNjktdndwTlpzZ0RfdElRVDJzSnN5ak83VHdsT3RtNmVIV21kYndzSHNfeF81UTdhU1NmWnJoYWgzNzR1bFFHWm11dVU5SE9HcVEwSmYzZUczcE1XUVhoU2s0RzBBalVreGI4SXc1LXRaX0pnQVFMbldCcQ?oc=5",
+      "image": "https://chandpurkhobor.com/wp-content/uploads/2026/12/hasan-ali.jpg"
+    },
+    {
       "category": "ai",
       "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks",
       "summary": "Here’s how to access them, and why they could spell trouble for Siri AI.",
@@ -283,6 +213,16 @@
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/rangpur-shikshasangbad.webp"
     },
     {
+      "category": "student",
+      "title": "মেডিকেল ভর্তি পরীক্ষায় প্রক্সি দিতে গিয়ে আটক, যুবকের ৬ মাসের কারাদণ্ড",
+      "summary": "রংপুর: রংপুরে মেডিকেল ভর্তি পরীক্ষায় অন্যের হয়ে প্রক্সি দিতে গিয়ে ডিভাইসসহ আটক হয়েছেন মো. আরিফ নামে এক যুবক। এ ঘটনায় ভ্রাম্যমাণ আদালত তাঁকে ছয় মাসের বিনাশ্রম কারাদণ্ড ও এক হাজার টাকা অর্থদণ্ড দিয়েছেন। শুক্রবার (১৮ ডিসেম্বর) রংপুর পুলিশ লাইন্স স্কুল অ্যান্ড কলেজ কেন্দ্রে এমবিবিএস ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:46:21.000Z",
+      "url": "https://shikshasangbad.com/admission/29550/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/rangpur-shikshasangbad.webp"
+    },
+    {
       "category": "ai",
       "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
       "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
@@ -294,13 +234,13 @@
     },
     {
       "category": "student",
-      "title": "শিক্ষা ও প্রশিক্ষণ মন্ত্রণালয় কেন স্থানীয় শিক্ষাকে আর একটি পৃথক বিষয় না রাখার প্রস্তাব করেছিল?",
-      "summary": "শিক্ষা ও প্রশিক্ষণ মন্ত্রণালয় কেন স্থানীয় শিক্ষাকে আর একটি পৃথক বিষয় না রাখার প্রস্তাব করেছিল? Vietnam.vn",
-      "source": "Vietnam.vn",
+      "title": "দেশের বিশ্ববিদ্যালয়গুলোতে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠা করা হবে: ইউজিসি সদস্য",
+      "summary": "ঢাকা: শিল্পায়ন ত্বরান্বিত করা ও নতুন কর্মসংস্থান সৃষ্টির লক্ষ্যে দেশের বিশ্ববিদ্যালয়গুলোতে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠা করা হবে বলে জানিয়েছেন বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুুরি কমিশনের (ইউজিসি) সদস্য অধ্যাপক ড. আব্দুল্লাহ-আল-মামুন। বৃহস্পতিবার (১৭ ডিসেম্বর) জাহাঙ্গীরনগর বিশ্ববি",
+      "source": "শিক্ষা সংবাদ",
       "date": "2026-12-18",
-      "datetime": "2026-12-18T16:16:57.000Z",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV2pwXzhna0NJb0N0NXZCcEJkWkYtWEdwc2l0a0JJNzhRSmhLTkF4eVB3N3pKNng3V1ZnRnZ2TWlRVnB1RGtrZXNQaTBET0szdFU1eFJKX3RpSGlDZnFwMG1fZUhFNUYtNHZlTWszOW9pU0hTMHpkYkFDMDF3XzMzUlNWRTk1RDVCdHZYOXhmVEMySi1kUWY4TmRlNFk5YUx3NTF2QkhoQm9mVTNN?oc=5",
-      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/18/1797575374706_media-vietnamplus-vn-images-wu9keeg-mvtm86kqbmalhh59gwzpixbviwlcs7wa4tg4pa0ji4f7z5s1it62nt-0amymi9xxixbkcsgx0g79cg-_ong-thai-van-tai.jpeg"
+      "datetime": "2026-12-18T16:31:09.000Z",
+      "url": "https://shikshasangbad.com/university/autonomous/29548/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/ugc-shikshasangbad-4.webp"
     },
     {
       "category": "ai",
@@ -333,6 +273,16 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GPT-Live-translation.jpeg?resize=1200,675"
     },
     {
+      "category": "student",
+      "title": "আইইউবিএটিতে আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা শুরু, লড়ছে ২৭৬ দল",
+      "summary": "ঢাকা: রাজধানীর উত্তরায় ইন্টারন্যাশনাল ইউনিভার্সিটি অব বিজনেস এগ্রিকালচার অ্যান্ড টেকনোলজিতে (আইইউবিএটি) আজ শুরু হয়েছে দুই দিনব্যাপী আন্তর্জাতিক প্রোগ্রামিং প্রতিযোগিতা ‘আইসিপিসি এশিয়া ঢাকা রিজিওনাল কনটেস্ট-২০২৬’। শুক্রবার (১৮ ডিসেম্বর) সকালে উদ্বোধনী অনুষ্ঠান ও ট্রফি উন্মোচনের মধ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:37:53.000Z",
+      "url": "https://shikshasangbad.com/university/private/29546/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/iubat-shikshasangbad.webp"
+    },
+    {
       "category": "ai",
       "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
       "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the r",
@@ -341,6 +291,26 @@
       "datetime": "2026-12-18T15:10:36.000Z",
       "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
+    },
+    {
+      "category": "student",
+      "title": "শিক্ষার্থীদের উপবৃত্তির ব্লকড ও বাউন্সড ব্যাক অ্যাকাউন্ট সংশোধনের নির্দেশ",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: কারিগরি শিক্ষাপ্রতিষ্ঠানের ২০২৫-২৬ ও ২০২৬-২৭ অর্থবছরের উপবৃত্তির জন্য নির্বাচিত ৩৪ হাজার ১৬৯ জন শিক্ষার্থীর ব্লকড ও ইএফটি বাউন্সড ব্যাক ব্যাংক ও মোবাইল ব্যাংকিং অ্যাকাউন্ট আগামী ২৮ ডিসেম্বরের মধ্যে সংশোধনের নির্দেশনা দেওয়া হয়েছে। নির্ধারিত সময়ের মধ্যে অ্যা",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:39:09.000Z",
+      "url": "https://shikshasangbad.com/technical/29545/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/08/techedu-Shikshasangbad-13.webp"
+    },
+    {
+      "category": "student",
+      "title": "রাজস্বখাতভুক্ত গ্রেডভিত্তিক জনবলের তথ্য চাইল ডিপিই",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: প্রাথমিক শিক্ষা অধিদপ্তরের (ডিপিই) আওতাধীন মাঠ পর্যায়ের দপ্তরগুলোর রাজস্বখাতভুক্ত গ্রেডভিত্তিক জনবলের তথ্য সংগ্রহের উদ্যোগ নেওয়া হয়েছে। এ লক্ষ্যে আট বিভাগের উপপরিচালকদের কাছে জরুরি নির্দেশনা পাঠানো হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) প্রাথমিক শিক্ষা অধিদপ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T13:37:00.000Z",
+      "url": "https://shikshasangbad.com/primary/29543/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/07/dpe-9.webp"
     },
     {
       "category": "ai",
@@ -361,6 +331,26 @@
       "datetime": "2026-12-18T13:00:03.000Z",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "student",
+      "title": "১৭ কর্মকর্তাকে জেলা প্রাথমিক শিক্ষা অফিসার পদে পদায়ন",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: প্রাথমিক শিক্ষা অধিদপ্তরের আওতাধীন সহকারী পরিচালক ৫ জন ও জেলা প্রাথমিক শিক্ষা অফিসার পদে ১৭ জন কর্মকর্তাকে চলতি দায়িত্ব প্রদান করে নতুন কর্মস্থলে পদায়ন করা হয়েছে। জ্যেষ্ঠতার ক্রমানুযায়ী ও নির্ধারিত শর্তসাপেক্ষে তাদের এই পদায়ন দেওয়া হয়েছে বলে সংশ্লিষ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:41:45.000Z",
+      "url": "https://shikshasangbad.com/primary/29541/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/mopme.webp"
+    },
+    {
+      "category": "student",
+      "title": "বিশ্ববিদ্যালয়ে পুরুষ কোটা চালু করল জাপান",
+      "summary": "শিক্ষা সংবাদ, ডেস্ক: জাপানের কয়েকটি বিশ্ববিদ্যালয়ে শিক্ষার্থীদের মধ্যে লিঙ্গ ভারসাম্য আনতে পুরুষদের জন্য বিশেষ ভর্তি কোটা চালু করা হচ্ছে। বিজ্ঞান ও প্রকৌশল অনুষদে নারীদের জন্য এ ধরনের কোটা চালুর প্রচলন থাকলেও, এবার পুরুষ আবেদনকারীদের জন্যও আসন সংরক্ষণ করছে কিছু বিশ্ববিদ্যালয়। বৃহ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T12:03:08.000Z",
+      "url": "https://shikshasangbad.com/university/29540/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/japan-shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -423,6 +413,16 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg"
     },
     {
+      "category": "student",
+      "title": "মেধার ভিত্তিতেই শিক্ষার্থীরা ভর্তির সুযোগ পাবে: স্বাস্থ্য প্রতিমন্ত্রী",
+      "summary": "ঢাকা: কোনো ধরনের প্রভাব খাটিয়ে মেডিকেল ভর্তি পরীক্ষার ফলাফল পরিবর্তনের সুযোগ নেই বলে জানিয়েছেন স্বাস্থ্য ও পরিবার কল্যাণ প্রতিমন্ত্রী ড. এম এ মুহিত। তিনি বলেছেন, আমরা একটি মেধাভিত্তিক সমাজ A, তাই মেধার ভিত্তিতেই শিক্ষার্থীরা মেডিকেল কলেজে ভর্তির সুযোগ পাবে। শুক্রবার (১৮ ডিসেম্বর)",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:34:00.000Z",
+      "url": "https://shikshasangbad.com/admission/29538/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/medical-admission-shikshasangbad.webp"
+    },
+    {
       "category": "ai",
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
       "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
@@ -431,6 +431,26 @@
       "datetime": "2026-12-18T10:30:00.000Z",
       "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
       "image": "https://media.wired.com/photos/6b24845fa270127231ddec95/master/pass/Politics_You%20Can%20Be%20A%20Polyamorous%20AI%20Researcher%20With%20A%20Top-Secret%20Clearance,%20Experts%20Say_v1.jpg"
+    },
+    {
+      "category": "student",
+      "title": "দুর্নীতি: মাউশি ডিজি অধ্যাপক সোহেলকে জেরা ২৩ ডিসেম্বর",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: মাধ্যমিক ও উচ্চশিক্ষা অধিদপ্তরের (মাউশি)’র মহাপরিচালক প্রফেসর ড.খান মঈনুদ্দীন আল মাহমুদ সোহেল এর বিরুদ্ধে শিক্ষা সংবাদ’সহ বিভিন্ন সংবাদ মাধ্যমে প্রকাশিত দুর্নীতির অভিযোগে জেরা করবে শিক্ষা মন্ত্রণালয় সম্পর্কিত স্থায়ী কমিটি। এই লক্ষ্যে আগামী বুধবার (২৩ ডিসেম",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:23:50.000Z",
+      "url": "https://shikshasangbad.com/college/29530/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/dg-sohel-shikshasangbad-1.webp"
+    },
+    {
+      "category": "student",
+      "title": "‘সুলতান’স ডাইনের’ তেহারি খেয়ে বিশ্ববিদ্যালয়ের ২৬ শিক্ষার্থী অসুস্থ",
+      "summary": "সিলেট: সিলেটের জিন্দাবাজারে ‘সুলতান’স ডাইনের’ মাটন তেহারি খেয়ে সিলেট কৃষি বিশ্ববিদ্যালয়ের (সিকৃবি) ২৬ জন শিক্ষার্থী অসুস্থ হয়ে পড়েছেন বলে অভিযোগ উঠেছে। জ্বর, তীব্র পেটব্যথা ও ডায়রিয়ায় আক্রান্ত হয়ে শিক্ষার্থীদের অনেকেই শয্যাশায়ী হয়ে পড়েছেন; এমনকি দুটি পরীক্ষাও বাতিল করতে হয়েছে বলে",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T10:18:38.000Z",
+      "url": "https://shikshasangbad.com/university/public/29535/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/sultan-dine-shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-17T13:00:00.000Z",
       "url": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/39a3dfd9-5903-42f7-9a39-436520fbae92.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T11:45:00.000Z",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T10:00:00.000Z",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg"
     }
   ]
 }
