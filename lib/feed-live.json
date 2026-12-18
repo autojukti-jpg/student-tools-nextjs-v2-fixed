@@ -1,7 +1,37 @@
 {
-  "fetchedAt": "2026-12-18T14:56:28.055Z",
+  "fetchedAt": "2026-12-18T15:36:39.577Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "চাঁদপুরে বেসরকারি প্রাথমিক ও জুনিয়র বৃত্তি পরীক্ষা অনুষ্ঠিত",
+      "summary": "চাঁদপুরে বেসরকারি প্রাথমিক ও জুনিয়র বৃত্তি পরীক্ষা অনুষ্ঠিত Daily Kaler Somaj",
+      "source": "Daily Kaler Somaj",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:27:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lRndlaFo2cTJ1RXJRSmwzZWliRTBSejMxSmI3Y1lHV1FDVXlieGUwZFVtX1hVMUJNODRQb2tkUE0xTVhSMDhRS0F0ZUlyZUdYSjFuS2RINEY?oc=5",
+      "image": "https://www.kalersomaj.com/media/imgAll/2024October/07-20261218152708.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+      "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the r",
+      "source": "The Decoder",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:10:36.000Z",
+      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
+    },
+    {
+      "category": "student",
+      "title": "অবকাঠামোতে ব্যয় কমিয়ে শিক্ষা ও স্বাস্থ্যে বিনিয়োগের সুপারিশ",
+      "summary": "অবকাঠামোতে ব্যয় কমিয়ে শিক্ষা ও স্বাস্থ্যে বিনিয়োগের সুপারিশ bdnews24.com",
+      "source": "bdnews24.com",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:05:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VM0FwczlRRy1BQlAwQ1MtYjRxMW83WHBNSWl3cXhDUS1mbTlpeHk5ZE5VRHV2VGpBX1dHckp2bkw1ZUNSV2xhNWMteHpEWkZCY3RkZg?oc=5",
+      "image": "https://media.assettype.com/bdnews24/2026-12-18/zbbil9dd/chattogram-icmba-conference-181226-02.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
+    },
     {
       "category": "student",
       "title": "শিক্ষার্থীদের উপবৃত্তির ব্লকড ও বাউন্সড ব্যাক অ্যাকাউন্ট সংশোধনের নির্দেশ",
@@ -104,6 +134,16 @@
     },
     {
       "category": "student",
+      "title": "কারাগার থেকে মেডিকেলে ভর্তির লড়াইয়ে পরীক্ষার্থী",
+      "summary": "কারাগার থেকে মেডিকেলে ভর্তির লড়াইয়ে পরীক্ষার্থী Ajker Patrika",
+      "source": "Ajker Patrika",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T13:18:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oZXI3d0xDVWJucVhVM21VX1ZDMy1NNFJOTHVRSFJTV2FxOGM0czdjRzhFdXVfLWx6ZzFoZnd2ZkxxZmVQMUpQZEtaX1psQTlTWDAzUFplVVNPU3k2YUdXem9jd2FoVUM2dXJlSUtVRdIBdEFVX3lxTE5FVTExQUpTMUFjbnBhbTNmS3BOS0lRU1JHaU9zcEM4VnJ6bzBEczMtdG5GbV9CWGNnLVpucG93akhHSjFsMEZSTmFhVXRnSXdoTWhDV2NZdlRHaXBQdjEwMEZYczRaZG9GU3FkNUt4Z2E1ZldK?oc=5",
+      "image": "https://images.ajkerpatrika.com/og-images/%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0-15b78b.og-image-overlay-7d5f48.jpg"
+    },
+    {
+      "category": "student",
       "title": "মাধবদী থানা কিন্ডারগার্টেন এসোসিয়েশনের আয়োজনে দুই দিনব্যাপী বৃত্তি পরীক্ষা অনুষ্ঠিত",
       "summary": "মাধবদী থানা কিন্ডারগার্টেন এসোসিয়েশনের আয়োজনে দুই দিনব্যাপী বৃত্তি পরীক্ষা অনুষ্ঠিত Jaijaidin",
       "source": "Jaijaidin",
@@ -151,26 +191,6 @@
       "datetime": "2026-12-18T12:34:33.000Z",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBPeUdWQU4xay1jY1B2SzJmU2c1U1JrQ3lKcHM5MndpOEFEcEtZUWdBaDI3akxGSGhvbEpWNUFoQl9lOFNfTWtn?oc=5",
       "image": "https://shikshabarta.com/wp-content/uploads/2024/12/stude.jpg"
-    },
-    {
-      "category": "student",
-      "title": "চৌদ্দগ্রাম উপজেলা কিন্ডারগার্টেন অ্যাসোসিয়েশন মেধা উন্নয়ন বৃত্তি পরীক্ষা-২০২৬ অনুষ্ঠিত ৩ টি কেন্দ্রে সহস্রাধিক শিক্ষার্থী",
-      "summary": "চৌদ্দগ্রাম উপজেলা কিন্ডারগার্টেন অ্যাসোসিয়েশন মেধা উন্নয়ন বৃত্তি পরীক্ষা-২০২৬ অনুষ্ঠিত ৩ টি কেন্দ্রে সহস্রাধিক শিক্ষার্থী Daily Tritiya Matra",
-      "source": "Daily Tritiya Matra",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T12:32:16.000Z",
-      "url": "https://news.google.com/rss/articles/CBMi6ApBVV95cUxPYV9pbmZ6TU9tclFFU2hhRzJXMEtVNVJGSV9TT09HajBiOFY5R3FJSXdLXzQwNGJtZThWcW5janpxRjlyMmZhaklnSlczTm1EXzUwb0Rfb2lLTmFNNUdldUNwSE11UnpqbElSU0k5QUVCdVQ4WWx6WmhKQVpGSkUwblVqbDF1NFd1ZFpPUXdKVmx5a1o5RU5DczFhbzg5M1NGMDJqSkxMNGZ2U1g1bUJlWi1OX0FjRmtpSXRkRWVNRXJBZHRvZE9ZWFp5dndyaXJmX1ZMMV9xWVpENkZNZlF4VG80VXdLQW1DUFdsRHc0dHJfSVBINC13UHlEaVNfX3NSbDVQT3BmN1BaWUpxUXJpWGc4X1NHTG9WdHR3TFU2eGF5dXJraHVNRUlNZjlVNm1JSW9paF8waEpDaklJQzNQX19rZ2t2NlhVMkRUYXFSZklxbHJyMHh2dGxtajM0XzdRc3hOY1RJYlREcjRyVXNNeUhKU0k4NTdESllyc2EtYVl3d3R6ZEJNdE9YNnRvVFdFQlZuSDVSaV9HcTN1QU1nSkZFNDJYcUhqZ1F2aF93QWF3b214cGdIZF8wQkRaTnRGNm95aVRybnViNWN6N0xfcGc1bHFEQXNSc1puRTRCR25GODV3TEFlQm9FTHAtU0ZTdXk1cXFiUFBaYk1oN3lpNy1QVk1WVWJNU1VpX2I5SUtqNW5jRGxTZ1haSnJETTkzdFNQRnFZT1pXa3ZmRTZhVW1ublREVWtSVVd1T2JVNXFBQXhvT3YwUTFhbVRPaUpSaW1YRlhPQlVVeURNLWx4dHp6WVdqdzBYempFVmlQd0J2RmhUamxxb0prVjNtcElEZ0FTQVlwdk9MU2FoT09tV2JvdlczcnR5SXNoRVl4Tk1ZRW9xYS1ib2FEU1RpQWpXbTlqdGRkNmtiVnN0bE5EZUdyOXcteFpDbjA2cDNuczMzVzNHZk9wOE8wQXhFWDhXSnQ1UW45VWhsSklHdVdnc2dxU2p3VEZEU2NDRnFZZExEdkFseHdVZHlleVdhcGY4RmZBRXNmQkVHNF9FTVlHcjJweTd6VHhDN2pXZTJRUHhUQ01EeHhYNEtiOGdLVWhDN3RfRnBJVlNTejh6MTV2djdTWGZqbUYxcENIVGpZWnhNZjVQYU5iN0NSMURpMVlFYWtRZ3U0VXRGQklpR3JkVF9fX1dWVWVtYWt3N1BqTExfbk5lNzI5bkZJM2o1OUxNRlRwRzM5SFBnTGt1UUhiVXlhbWFES3psUl9lbDg1NTRIeTdCNHg3aldDeE9aN3g4TmhoWUdMSVNOckVPS3dYT3lKTUl6eEdnaS1KRGVIOGFqaEhacWo2bDE3V0RMeUtLeXYzcy1uV3BhemFkcTlPeG5LMklkSzQ1TXE0REtILVBWTzhUVmNZREQ2LXV1aHYxNnR3T1M5TDRvVTB0QVl6SzYtM3pqSDV4R0dfclROQUppT0FYczNqdG1NbWltWl9xMHpuS3l3NVBCOUN0NEN3dk01dFhtdUJyUjY3aTRkZkN1MGtOTEtveC1hWU5mUGtjUGhPdUF2azFtMnF4LWRKNmhHMWlCazQzLXk0VVNfNkR0UFh3V3pJZXN5aFhZckdVSVpIdTQ5TlhDMWloY2dDOWNyVWlWR0xWYWlYUDF0bHRZR0wyMjducmVXTHoyNDJnd3RUa2JVclNzYkVGRHZYNWpkUkhZdE42YjhWakR2Y2tiOGlOZGx4a2pQU2V3UzI5V0RkVk9UUHdGMVJzNFZEZWlNNDBhNnpkVzZTSjFzZkhHLS1UTnIxQWk2Sjh5Tm43bWNYV08zNzRPeF9uaGNKaU1XVWt5QUN0?oc=5",
-      "image": "https://www.tritiyamatra.com/images/news/62734.jpg"
-    },
-    {
-      "category": "student",
-      "title": "২৪ ঘণ্টায় ডেঙ্গুতে ১ মৃত্যু, হাসপাতালে ভর্তি ২১৮",
-      "summary": "২৪ ঘণ্টায় ডেঙ্গুতে ১ মৃত্যু, হাসপাতালে ভর্তি ২১৮ RTV News",
-      "source": "RTV News",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T12:22:09.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pekRPNUY4bmN0Y2tDNnhvaUVNYWRRTE1ScFg2ajg2dzNESFdIeW5zQjdaVmYwYWc0WFNSdDdKSG9nZW5sRDhCNDVCQQ?oc=5",
-      "image": "https://img.rtvonline.com/resize?w=600&h=315&q=100&cmp=RM&img=/media/images/2026/12/18/Web-Image-1797596475-422237_1797596529.jpg"
     },
     {
       "category": "student",
@@ -253,16 +273,6 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/06/meta_logo.png"
     },
     {
-      "category": "student",
-      "title": "প্রাথমিক বৃত্তি পরীক্ষা, মডেল টেস্ট: গণিত- ২৫টি বহুনির্বাচনি, সঠিক উত্তরে টিক দাও",
-      "summary": "মডেল টেস্ট: প্রাথমিক গণিত",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T11:03:00.000Z",
-      "url": "https://www.prothomalo.com/education/examination/u9o11atj9e",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-12-18/b5jd5ja5/Untitled-2.jpg"
-    },
-    {
       "category": "ai",
       "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
       "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
@@ -271,16 +281,6 @@
       "datetime": "2026-12-18T11:00:00.000Z",
       "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
       "image": "https://media.wired.com/photos/6b1b9019023ac831e5b42fab/master/pass/Get-WIRED-Books-Culture.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ঢাকা থেকে বাড়িতে বেড়াতে গিয়ে গোসলে নামেন নদে, বিশ্ববিদ্যালয় শিক্ষার্থীসহ তিন ভাইয়ের মৃত্যু",
-      "summary": "ঝিনাই নদে গোসল করতে নেমে তিনজন নিখোঁজ হন। প্রথমে নদ থেকে আতিকুলের মরদেহ উদ্ধার করা হয়। এরপর বাকি দুজনের মরদেহ উদ্ধার করা হয়।",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:48:15.000Z",
-      "url": "https://www.prothomalo.com/bangladesh/district/bclfo9q8ny",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2026-07-26/uygmaajh/WhatsApp-Image-2026-07-26-at-12.51.18.jpeg"
     },
     {
       "category": "ai",
@@ -381,6 +381,26 @@
       "datetime": "2026-12-18T08:55:23.000Z",
       "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png"
+    },
+    {
+      "category": "student",
+      "title": "হরিখালী উচ্চ বিদ্যালয়ের প্লাটিনাম জয়ন্তী উদযাপন",
+      "summary": "এম এম মেহেরুল, সোনাতলা (বগুড়া): বর্ণাঢ্য আয়োজন, স্মৃতিচারণ ও আনন্দ-উচ্ছ্বাসের মধ্য দিয়ে বগুড়ার সোনাতলায় হরিখালী উচ্চ বিদ্যালয়ের ৭৫ বছর পূর্তি উদযাপন ও অ্যালামনাই পুনর্মিলনী অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিদ্যালয় প্রাঙ্গণে দিনব্যাপী এ অনুষ্ঠানে প্রাক্তন ও বর্তমান শিক্ষ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T08:53:43.000Z",
+      "url": "https://shikshasangbad.com/secondary/29518/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-27.webp"
+    },
+    {
+      "category": "student",
+      "title": "কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উদ্‌যাপন",
+      "summary": "হুমায়ুন কবির, কুষ্টিয়া: দেড় শতাব্দীর গৌরবোজ্জ্বল ঐতিহ্য ও প্রজন্মের বন্ধনকে রাঙিয়ে কুষ্টিয়া সরকারি বালিকা উচ্চ বিদ্যালয়ের ১৫০ বছর পূর্তি উপলক্ষে ‘সার্ধ শতবর্ষের গৌরবযাত্রা ২০২৬’ শীর্ষক বর্ণাঢ্য পুনর্মিলনী ও উদ্‌যাপন অনুষ্ঠান শুরু হয়েছে। শুক্রবার (১৮ ডিসেম্বর) সকাল ৯টার দিকে ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T08:32:14.000Z",
+      "url": "https://shikshasangbad.com/secondary/29524/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Shiksha-Sangbad-26.webp"
     },
     {
       "category": "ai",
@@ -654,16 +674,6 @@
     },
     {
       "category": "ai",
-      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal R",
-      "source": "The Decoder",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:41:20.000Z",
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png"
-    },
-    {
-      "category": "ai",
       "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
       "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
       "source": "WIRED · AI",
@@ -791,16 +801,6 @@
       "datetime": "2026-12-17T09:40:09.000Z",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
-    },
-    {
-      "category": "ai",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T04:53:24.000Z",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760"
     }
   ]
 }
