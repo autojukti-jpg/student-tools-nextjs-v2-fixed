@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-18T20:21:15.239Z",
+  "fetchedAt": "2026-12-18T21:00:23.625Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন",
+      "summary": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T20:58:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYWJIOU81dE5uNldoc0k3RXpqSHlTb1NUQTNtSUlORVlYMDBiRnpRU2pLei1DWDY3NzctZ0toNENqMDNXRDI5SGFlRW5xdWdHaThmbE14cktObWJZNFR2Z0d0dFJCQVZGTWY2T0ZTZEU0STlwLUU5dHRQTHRxTFU?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "ai",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T20:48:26.000Z",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+    },
+    {
+      "category": "ai",
+      "title": "Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking",
+      "summary": "The Soundcore Liberty 5 Pro and Pro Max both offer compelling alternatives to the pricier competition.",
+      "source": "Engadget",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T20:30:00.000Z",
+      "url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+      "image": "https://www.engadget.com/img/gallery/anker-soundcore-liberty-5-pro-and-pro-max-review-clear-calls-and-useful-ai-note-taking/l-intro-1797624160.jpg"
+    },
+    {
+      "category": "student",
+      "title": "School Books: বেসরকারি স্কুলেও এবার বিনামূল্যে বই দেবে সরকার, বড় সিদ্ধান্ত শিক্ষা দফতরের",
+      "summary": "School Books: বেসরকারি স্কুলেও এবার বিনামূল্যে বই দেবে সরকার, বড় সিদ্ধান্ত শিক্ষা দফতরের TV9 Bangla",
+      "source": "TV9 Bangla",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T20:25:57.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbHVLV2drc3Z0N3BkMUwySjBac0hVN1p2U0FVTWxXTUJtNHdCczNTc0Z2dnBWN0dUZWJib0Nlc2kwYjY5RHZBU1NyX3lsZjc5UlNmbFNLZkt5bk9xblQteDh6QjhEc0VxWDVlMWMwMU9lSjE1S3lLRXJ2VE5lT0stTWlOX0VqSGV6UlhrYXZDWEV6c1dGZFFVYzN3OTJHSWVBY0NmVVhfcUNfYTVBRkxCMHVNcW5jdXMtRDdfU0xCLXRjUlB1cUtrNk5WRTNBVnZ1SVFRclVUdVBvc1Ba0gHiAUFVX3lxTE1YcU95MFdJLVRvVGJFZzNhWHR2bDZTQ2Q5RVBwcjNfYUg5VDY1Yk5semQ0ZEF6ZkNiMjlqWVdwRjhiSXVPVjVZLU1Wd3ozSFQxLUNSZHVKZ1Q1MmxFWVdOODlGd1lQeXNNNkwwQTBOaGxCa3NWVzBtN29EWnpwZEYtLTdJenhWVms4d3Z2SjRMWm55RDFqNkRqR0Z1bmpHWXlrUnlTWjhxT0phNmdILXpNeVdUNWFNQ1FyMGhBSkYwQVc2YWMxNEUxcy04b3lTc0pCTFRWQUtBTmh5T2NkdFhmOVE?oc=5",
+      "image": "https://images.tv9bangla.com/wp-content/uploads/2026/11/School-book-1.jpg"
+    },
+    {
+      "category": "student",
+      "title": "মুন্সীগঞ্জে সরকারি মাধ্যমিকে ভর্তি পরীক্ষা সম্পন্ন",
+      "summary": "মুন্সীগঞ্জে সরকারি মাধ্যমিকে ভর্তি পরীক্ষা সম্পন্ন Eimattro",
+      "source": "Eimattro",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T20:25:53.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zejZyZmhfR0x1b0Q0RDZTYjM5c08xQ1hrRUFrVVNrMUhTVGxvNHROTl9jZ0loZmtZNWx4YmpQUUFnMVgybEkyVHJSWkxCQWhUOHRabXdfT0F1WkladVVKUnln?oc=5",
+      "image": "https://api.eimattro.com/uploads/48fc4836-7754-4027-8982-030b5a5af10a.jpg"
+    },
+    {
+      "category": "student",
+      "title": "টাঙ্গাইলে অভিবাসী ও প্রবাসী দিবসে মেলা, বৃত্তি বিতরণ",
+      "summary": "টাঙ্গাইলে অভিবাসী ও প্রবাসী দিবসে মেলা, বৃত্তি বিতরণ Eimattro",
+      "source": "Eimattro",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T20:20:51.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84VENZWnctNXI2M3dBai0xZ3JjVHR6ZjJJZnJCczg5REtoLThEVUoxYWVrb0V3YlRqR0otaWVPRjd0dU92MzhWWGRrWE91RFpkUnBTR3VsMm94SndhZV9SX1RB?oc=5",
+      "image": "https://api.eimattro.com/uploads/95b9a73e-e437-4fd7-981f-b2556393b697.jpg"
+    },
     {
       "category": "ai",
       "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
@@ -11,16 +71,6 @@
       "datetime": "2026-12-18T19:29:17.000Z",
       "url": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/Samsung-tap-to-pay.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন",
-      "summary": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T19:28:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYWJIOU81dE5uNldoc0k3RXpqSHlTb1NUQTNtSUlORVlYMDBiRnpRU2pLei1DWDY3NzctZ0toNENqMDNXRDI5SGFlRW5xdWdHaThmbE14cktObWJZNFR2Z0d0dFJCQVZGTWY2T0ZTZEU0STlwLUU5dHRQTHRxTFU?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
     },
     {
       "category": "ai",
@@ -251,16 +301,6 @@
       "datetime": "2026-12-18T15:10:36.000Z",
       "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
-    },
-    {
-      "category": "student",
-      "title": "অবকাঠামোতে ব্যয় কমিয়ে শিক্ষা ও স্বাস্থ্যে বিনিয়োগের সুপারিশ",
-      "summary": "অবকাঠামোতে ব্যয় কমিয়ে শিক্ষা ও স্বাস্থ্যে বিনিয়োগের সুপারিশ bdnews24.com",
-      "source": "bdnews24.com",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T15:05:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VM0FwczlRRy1BQlAwQ1MtYjRxMW83WHBNSWl3cXhDUS1mbTlpeHk5ZE5VRHV2VGpBX1dHckp2bkw1ZUNSV2xhNWMteHpEWkZCY3RkZg?oc=5",
-      "image": "https://media.assettype.com/bdnews24/2026-12-18/zbbil9dd/chattogram-icmba-conference-181226-02.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
     },
     {
       "category": "student",
@@ -761,46 +801,6 @@
       "datetime": "2026-12-17T13:30:00.000Z",
       "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Oura’s year-end report reveals the workout that dominated 2026",
-      "summary": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:00:00.000Z",
-      "url": "https://www.zdnet.com/tech/oura-year-end-report-top-exercise-2026/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/39a3dfd9-5903-42f7-9a39-436520fbae92.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T11:45:00.000Z",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "image": "https://media.wired.com/photos/6b218a392d32475e8875ca1e/master/pass/culture_fake_celebrity_gossip_ai.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.",
-      "source": "WIRED · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T10:00:00.000Z",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "image": "https://media.wired.com/photos/6b231292e9f5edbd1c777042/master/pass/AI-Therapist-Culture.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c",
-      "source": "MIT Technology Review",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T09:40:09.000Z",
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600"
     }
   ]
 }
