@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import LiveMeta from "@/components/LiveMeta";
 import DeadlineBoard from "@/components/DeadlineBoard";
+import TopChampion from "@/components/TopChampion";
 import AdSlot from "@/components/AdSlot";
 import FaqSection from "@/components/FaqSection";
 import { courses, foreignScholarships, jobs } from "@/lib/site-data";
@@ -249,6 +250,7 @@ export default function Home() {
           </div>
         ))}
       </div>
+      <TopChampion />
       <LiveMeta />
       <AdSlot place="middle" />
 
