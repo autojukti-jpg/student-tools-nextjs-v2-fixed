@@ -51,10 +51,11 @@ export default function Leaderboard({ myId }: { myId?: string | null }) {
     <div className="glass mt-4 rounded-[20px] p-5">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div>
-          <h3 className="text-[18px] font-bold">🏆 লিডারবোর্ড</h3>
+          <h3 className="text-[18px] font-bold">🏆 এই মাসের লিডারবোর্ড</h3>
           <p className="mb-2 text-[13px] text-muted">
             সব শিক্ষার্থীর র‍্যাংকিং — প্রতিটা কাজে রেটিং পয়েন্ট যোগ হয়, বেশি
-            পয়েন্ট মানেই উপরে।
+            পয়েন্ট মানেই উপরে। প্রতি মাসের ১ তারিখে পয়েন্ট রিসেট হয়ে নতুন
+            করে শুরু হয়, আর মাসের টপ শিক্ষার্থীর প্রোফাইল হোম পেজে দেখায়।
           </p>
         </div>
         <button
