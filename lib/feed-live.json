@@ -1,7 +1,37 @@
 {
-  "fetchedAt": "2026-12-18T01:34:02.340Z",
+  "fetchedAt": "2026-12-18T02:20:35.035Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of b",
+      "source": "The Verge · AI",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T02:01:55.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "student",
+      "title": "ঢাকা বিশ্ববিদ্যালয়ে কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটে ভর্তি পরীক্ষা ২০২৬: মডেল টেস্ট–১",
+      "summary": "ঢাকা বিশ্ববিদ্যালয়ের কলা, আইন ও সামাজিক বিজ্ঞান ইউনিট ভর্তির মডেল টেস্ট প্রকাশিত হয়েছে; ১০০ নম্বরে এমসিকিউ ও লিখিত অংশ।",
+      "source": "প্রথম আলো",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T02:00:00.000Z",
+      "url": "https://www.prothomalo.com/education/examination/rt5q8h1nq2",
+      "image": "https://media.prothomalo.com/prothomalo/import/media/2014/08/24/da8693d0c5e5ab229667ed0a19b1e134-1.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Powerful new OpenAI model raises questions about security",
+      "summary": "Powerful new OpenAI model raises questions about security NBC News",
+      "source": "NBC News",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T01:52:33.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMXZfVjZCOHNGaVM5UmxJMFFUMlhrbGlMbjU3MkNoWkEyWHd5WVExSWQ3TmxCRVBZQ0puaGtzeENDR3h0RWd0S2lqYWFMS0haVHIwMW9mX05iVE05bFdKY0FVeUE4QkFIdUU2SUlIbVFpWnpvQW5RMDMtZDM1eU9LYk0zaFFPVEpzWkVoaTlPVG1qM0tqbUxma2wwd3Nnd0lVb1E?oc=5",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1797558530833_now_topstory_openai_model_security_261217_S3_1920x1080-onxdsj.jpg"
+    },
     {
       "category": "ai",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -24,6 +54,16 @@
     },
     {
       "category": "ai",
+      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "summary": "Anthropic's Claude Gains Quick Write Dictation and Live Translation MacRumors",
+      "source": "MacRumors",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T01:10:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxanNFLXdkcWh0N2dYSmlsTWxtQnlFelV6bFRSbTdDV3JZS1FhQmRvU3E1VUJsX0dwemVqV1Zjcm16YnBpbFNoUk9pSHpMUUlkOW5HRE1veEUwV2hfNjdEcWU3cTlEdGR4cUdUS0lFN1k0aXBH?oc=5",
+      "image": "https://images.macrumors.com/t/miP5cemYnLJaXuUhVtW0LMDZCJQ=/1782x/article-new/2025/09/anthopic-claude.jpg"
+    },
+    {
+      "category": "ai",
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
       "source": "TechCrunch · AI",
@@ -34,6 +74,36 @@
     },
     {
       "category": "ai",
+      "title": "Woman accused of shooting at Rihanna’s home asked ChatGPT’s advice on attack, court transcript says",
+      "summary": "Woman accused of shooting at Rihanna’s home asked ChatGPT’s advice on attack, court transcript says Los Angeles Times",
+      "source": "Los Angeles Times",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T01:00:36.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMVhJaFZrQnp5c0pLdWhIMUpoM1l4Wld1cmFjV3JVMFpVWU42NDMwTUFrRkJ2VzNtUThQU3g0UWJYcjEyQ0dlQkRsMmpOdXFhYXhxUlJVY2V1V3E5UXpSSzZ5YlRHWW1qYU9SQ0F0ZUlMWGNOb0lSSHUyUU1UMGl2ZVJUbUp0Z2M5S0tESEJ4M1lLdkMwVk5jUmp6eFJNZ3hCVTRkWEhWeFg?oc=5",
+      "image": "https://ca-times.brightspotcdn.com/dims4/default/52e8bd5/2147483647/strip/true/crop/3936x2066+0+283/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F92%2F15%2F402ea1c641cb81c7d40e41d8e38c%2Frihanna-shots-fired-house-44105.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ADB, Bangladesh sign 795 mln USD in loans to improve education, agriculture, water, rail services",
+      "summary": "ADB, Bangladesh sign 795 mln USD in loans to improve education, agriculture, water, rail services www.nampa.org",
+      "source": "www.nampa.org",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T00:35:49.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wc2l2NkxxMDlFZXZMZHY1U2RrUy1pdXp4WWtMUUg5SmJjd0xCUTByTVVzYUVudHd5N2lKU3hIYUdvaC1oT1o2TVVOcw?oc=5",
+      "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp"
+    },
+    {
+      "category": "student",
+      "title": "ইসলামিক ফাউন্ডেশনে আরবি ভাষা কোর্সে ভর্তি শুরু, আবেদন করবেন যেভাবে",
+      "summary": "ইসলামিক ফাউন্ডেশনে আরবি ভাষা কোর্সে ভর্তি শুরু, আবেদন করবেন যেভাবে NPB News",
+      "source": "NPB News",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T00:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14YnlYQ19JX052VjRRVlptTW1yN2NTQ01nV0tNNUJkWXVFcWc0RE5NOWpaS3huY1BLN0ttR05KLVlGNW9PQzhNbkdBcmkwYXNVdENsYXNkMGN3Zw?oc=5",
+      "image": "https://img.npbnews.com/resize/1200x630x2/assets/news_photos/2026/12/18/image-66265-1797553810.webp"
+    },
+    {
+      "category": "ai",
       "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
       "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
       "source": "Engadget",
@@ -41,6 +111,16 @@
       "datetime": "2026-12-18T00:09:49.000Z",
       "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
       "image": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
+      "summary": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back SiliconANGLE",
+      "source": "SiliconANGLE",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T00:09:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONDREMi1pOUYxeXZwZHQ4cW9iZU5XYVJnMUJjWGpPWldYUEJsZ3FXbHRMeXpXT3E4SUNOWHlmVWtLWDNRZ2d1NGlxWFdpaGF1RWRrTWJmRmUwRV9ERUhQSUx3VDVDTlQ4TDV0UDJUQUJRTFh0Qnk3WmwxbmwtTWJ0ekxkd3hmU2RQUlZOd1pucEEwSE1TLWVZbEtJcU9TZXM1dF9zOGdtTQ?oc=5",
+      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Image-1.png"
     },
     {
       "category": "student",
@@ -81,16 +161,6 @@
       "datetime": "2026-12-17T22:41:17.000Z",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RM09oRktlRzMxbkEyVHBQSHJRY3RVRXMwenFoUUo1d2VTTkVLVFFqX3dlQXVCQXFYR1hMeENqWTd1bW90enpuZmlIYzZrc3B2RmdyMllpdjhIWlYwZzhuZ21n?oc=5",
       "image": "https://api.eimattro.com/uploads/030a4807-2358-4bda-a1b3-69096e7cce91.jpg"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষা, কৃষি, রেল ও পানিতে এডিবির ৭৯৫ মিলিয়ন ডলারের ঋণচুক্তি সই হলো",
-      "summary": "শিক্ষা, কৃষি, রেল ও পানিতে এডিবির ৭৯৫ মিলিয়ন ডলারের ঋণচুক্তি সই হলো Eimattro",
-      "source": "Eimattro",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T22:26:03.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9DWUNJQ1lWUlBqWUFjVGpoRU1ad3lNRWdnLThnVDVLeDk5TzlsbmhCbi1JSFhxRFpkWUFnaGMyWWxKNWtiZVRzc0ZXdHpSdHNHVnl1cUlEc2FxdTZ6WjhIR3dR?oc=5",
-      "image": "https://api.eimattro.com/uploads/1f5449cb-1033-4e99-910c-fe28f951142d.jpg"
     },
     {
       "category": "ai",
@@ -353,26 +423,6 @@
       "image": "https://www.dailysakalbela.com/assets/images/post/1797496810Qj13btJb.webp"
     },
     {
-      "category": "student",
-      "title": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে",
-      "summary": "চাকরির পাশাপাশি এআই নিয়ে মাস্টার্স ঢাকা বিশ্ববিদ্যালয়ে, খরচ ৩ লাখ ১৪ হাজারে প্রথম আলো",
-      "source": "প্রথম আলো",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T18:06:56.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RjRkTzQ1MkxIcHJLNFJtTDNua21wNWZTaFoybkVlOFFzcEpKVnhBTTVSZWhjSElYSlpzdmxEeXQ0NzdFSG1sYmh3bjNzV2pTeDdyVWRVNi1oMGlEWFZkcmRJQU51OW5z0gF2QVVfeXFMUDl6VWlnZ2o3YVBONENxczVsLVdDNHBwdkZpWGhZdEhWTUo4b3BfTGlONXNGUHRMOWtKYUdQY2pyOTFKWXVZZHM1N0t4elpkX3N4TWhraWZaMUlNWXdNVlNDYnVNazJ2ZzZaN2xEclJQNzNmMXgtUQ?oc=5",
-      "image": "https://media.prothomalo.com/prothomalo-bangla%2F2026-12-17%2F6jdlai1s%2F2.%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%8F%E0%A6%86%E0%A6%87-%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%B8-%E0%A6%87%E0%A6%A8%E0%A6%AB%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%95-2.png?rect=0%2C80%2C1536%2C864&w=1200&ar=16%3A9&auto=format%2Ccompress&ogImage=true&mode=crop&overlay=https%3A%2F%2Fmedia.prothomalo.com%2Fprothomalo-bangla%2F2025-11-23%2F1558a7oz%2Fdefaultog.webp&overlay_position=bottom&overlay_width_pct=1"
-    },
-    {
-      "category": "student",
-      "title": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’",
-      "summary": "ক্ষুদ্র নৃ-গোষ্ঠীর শিশুদের মধ্যে শিক্ষার আলো ছড়াচ্ছে ‘কমল দাদার পাঠশালা’ bdnews24.com",
-      "source": "bdnews24.com",
-      "date": "2026-12-18",
-      "datetime": "2026-12-17T18:06:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeTNhbTZFbjNSc0FOT0lmWk1UOV9ZVHBFSFlYWjBxVHR4VXVfRk4zSEFBeXNlRlNnT0I5MzhPM0hFaXFESHlVUVdDVEhLMDM4dmRsNUxR?oc=5",
-      "image": "https://media.assettype.com/bdnews24/2026-12-17/vya1t9ja/Komol-dadar-pathshalathumb17122026.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=https%3A%2F%2Fmedia.assettype.com%2Fbdnews24%2F2026-06-27%2Fm5wwkbzf%2F1024-bdnews-1725269350-1730989838.jpg&overlay_position=bottom&overlay_width=100"
-    },
-    {
       "category": "ai",
       "title": "Meta’s Muse wants to be the voice of your app",
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
@@ -413,26 +463,6 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1237940023_9561fc.jpg"
     },
     {
-      "category": "student",
-      "title": "পুনঃভর্তি ফি ও সহায়ক বইয়ের বিরুদ্ধে কুমিল্লায় অনশন",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: শিক্ষার্থীদের কাছ থেকে পুনঃভর্তি ফি আদায় এবং ডোনেশনের মাধ্যমে সহায়ক বই পাঠ্য করার প্রতিবাদে কুমিল্লা শিক্ষাবোর্ডের সামনে অবস্থান কর্মসূচি ও প্রতীকী অনশন পালন করা হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) কুমিল্লা শিক্ষাবোর্ডের সামনে কুমিল্লা বাঁচাও মঞ্চের উদ্যোগে এ কর",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:50:11.000Z",
-      "url": "https://shikshasangbad.com/secondary/29503/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/cumilla.webp"
-    },
-    {
-      "category": "student",
-      "title": "পিচ্ছিল মাঠে হ্যান্ডবল, আহত জাবির একাধিক খেলোয়াড়",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: বৃষ্টিতে ভেজা ও পিচ্ছিল মাঠে জোর করে আন্তঃহল হ্যান্ডবল ম্যাচ আয়োজনের অভিযোগ উঠেছে জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের (জাবি) শারীরিক শিক্ষা অফিসের বিরুদ্ধে। এতে একাধিক খেলোয়াড় আহত হয়েছেন, যাদের মধ্যে এক খেলোয়াড় গুরুতর আহত অবস্থায় হাসপাতালে চিকিৎসাধীন রয়েছেন। এ ঘটনায় ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:49:52.000Z",
-      "url": "https://shikshasangbad.com/university/autonomous/29505/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Jahangirnagar-UNI.webp"
-    },
-    {
       "category": "ai",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
@@ -451,16 +481,6 @@
       "datetime": "2026-12-17T17:41:20.000Z",
       "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ckaude_mhs_robots.png"
-    },
-    {
-      "category": "student",
-      "title": "বিশ্ববিদ্যালয়ে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠা করবে ইউজিসি",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: শিল্পায়ন ত্বরান্বিত করা এবং নতুন কর্মসংস্থানের সুযোগ তৈরির লক্ষ্যে দেশের বিশ্ববিদ্যালয়গুলোতে উদ্যোক্তা বিকাশ কেন্দ্র প্রতিষ্ঠার উদ্যোগ নেওয়া হবে বলে জানিয়েছেন বাংলাদেশ বিশ্ববিদ্যালয় মঞ্জুরি কমিশনের (ইউজিসি) সদস্য অধ্যাপক ড. আব্দুল্লাহ-আল-মামুন। তাঁর মতে, বিশ্",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T17:25:29.000Z",
-      "url": "https://shikshasangbad.com/university/public/29491/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/13.webp"
     },
     {
       "category": "ai",
@@ -493,16 +513,6 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg?resize=1200,675"
     },
     {
-      "category": "student",
-      "title": "মানুষের বাকস্বাধীনতা রয়েছে, তবে কারও চরিত্র হননের অধিকার নেই: শিক্ষামন্ত্রী",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: শিক্ষা এবং প্রাথমিক ও গণশিক্ষামন্ত্রী ড. আ ন ম এহসানুল হক মিলন বলেছেন, মানুষের বাকস্বাধীনতা রয়েছে, তবে কারও চরিত্র হননের অধিকার নেই। সব অধিকারেরই কিছু সীমাবদ্ধতা রয়েছে। অনেকেই জানেন না তাদের কী কী অধিকার রয়েছে। বিগত সময়ে কারও সন্তান কোথায় গুম হয়েছেন, সে তথ্য জ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:59:14.000Z",
-      "url": "https://shikshasangbad.com/university/national/29494/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/em.webp"
-    },
-    {
       "category": "ai",
       "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
       "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass",
@@ -513,26 +523,6 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_hardware.png"
     },
     {
-      "category": "student",
-      "title": "কিশোরগঞ্জে হাসপাতাল থেকে চুরি হওয়া নবজাতক উদ্ধার",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: কিশোরগঞ্জ ২৫০ শয্যাবিশিষ্ট জেনারেল হাসপাতাল থেকে চুরি হওয়া একদিন বয়সী এক নবজাতককে উদ্ধার করেছে পুলিশ। এ ঘটনায় মীম (৩৮) নামে এক নারীকে গ্রেফতার করা হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টার দিকে কিশোরগঞ্জের পাকুন্দিয়া পৌরসভার সৈয়দগাঁও এলাকায় অভিযান চালিয়ে মী",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:46:20.000Z",
-      "url": "https://shikshasangbad.com/others/29489/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Netrocona-1.webp"
-    },
-    {
-      "category": "student",
-      "title": "ম্যালেরিয়া নিয়ন্ত্রণে বড় সাফল্য বাংলাদেশের",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: ম্যালেরিয়া নিয়ন্ত্রণে উল্লেখযোগ্য সাফল্য অর্জন করেছে বাংলাদেশ। বিশ্ব স্বাস্থ্য সংস্থার (ডব্লিউএইচও) সদ্য প্রকাশিত ‘ওয়ার্ল্ড ম্যালেরিয়া রিপোর্ট ২০২৬’ অনুযায়ী, ২০১৫ সালের তুলনায় ২০২৫ সালে দেশে ম্যালেরিয়ায় আক্রান্তের হার ও মৃত্যুহার—উভয়ই অন্তত ৭৫ শতাংশ ক",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:31:32.000Z",
-      "url": "https://shikshasangbad.com/others/29487/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/WHO.webp"
-    },
-    {
       "category": "ai",
       "title": "The fastest way to delete Android apps you don’t need – and why you must",
       "summary": "There are two sure-fire ways to remove unwanted apps safely and quickly. I’ll walk you through each method.",
@@ -541,16 +531,6 @@
       "datetime": "2026-12-17T16:29:12.000Z",
       "url": "https://www.zdnet.com/tech/how-to-delete-unused-android-apps-fast/",
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/unusedhero.jpg"
-    },
-    {
-      "category": "student",
-      "title": "ওসমান হাদি হ/ত্যা: খু/নি/দে/র ফেরত চায় জাতীয় বিপ্লবী পরিষদ",
-      "summary": "শিক্ষা সংবাদ, ডেস্ক: ইনকিলাব মঞ্চের আহ্বায়ক শহীদ শরীফ ওসমান বিন হাদি হত্যাকাণ্ডে জড়িত ব্যক্তিদের ভারত থেকে দেশে ফিরিয়ে এনে বিচারের মাধ্যমে সর্বোচ্চ শাস্তি নিশ্চিত করার দাবি জানিয়েছে জাতীয় বিপ্লবী পরিষদ। একই সঙ্গে হাদির নিরাপত্তা নিশ্চিত করতে ব্যর্থতা এবং হত্যাকাণ্ডের পর অভিযুক্তদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T16:01:51.000Z",
-      "url": "https://shikshasangbad.com/others/29482/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/osman-hadi.webp"
     },
     {
       "category": "ai",
@@ -573,16 +553,6 @@
       "image": "https://www.engadget.com/img/gallery/lgs-new-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/l-intro-1797522696.jpg"
     },
     {
-      "category": "student",
-      "title": "নতুন উপাচার্যকে ঘিরে বাউবিতে পরিচিতি সভা",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: বাংলাদেশ উন্মুক্ত বিশ্ববিদ্যালয়ের (বাউবি) নবনিযুক্ত উপাচার্য অধ্যাপক ড. মুহাম্মদ মেজবাহ্-উল-ইসলামের সাথে বিশ্ববিদ্যালয়ের শিক্ষক, কর্মকর্তা ও কর্মচারীদের এক পরিচিতি ও মতবিনিময় সভা অনুষ্ঠিত হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বাউবি কেন্দ্রীয় সম্মেলন ও প্রশিক্ষণ কেন",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:43:11.000Z",
-      "url": "https://shikshasangbad.com/university/public/29481/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/BOU.webp"
-    },
-    {
       "category": "ai",
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
@@ -591,16 +561,6 @@
       "datetime": "2026-12-17T15:21:16.000Z",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
-      "category": "student",
-      "title": "শিক্ষায় আগ্রহ বাড়াতে শিশুদের হাতে স্কুল ব্যাগ তুলে দিল ওয়ার্ল্ড ভিশন",
-      "summary": "শিক্ষা সংবাদ, ঢাকা: শিশুদের লেখাপড়ায় উদ্বুদ্ধ করা ও শিক্ষাপ্রতিষ্ঠানে অংশগ্রহণ বৃদ্ধির লক্ষ্যে ওয়ার্ল্ড ভিশন বাংলাদেশ’র আয়োজনে ৯ শতাধিক শিশুর মাঝে স্কুল ব্যাগ বিতরণ কার্যক্রমের উদ্বোধন করা হয়েছে। প্রথম দিন ১০০ শিশুর হাতে ব্যাগ তুলে দেওয়া হয়েছে। বৃহস্পতিবার (১৭ ডিসেম্বর) বিকেল ৩টা",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:21:05.000Z",
-      "url": "https://shikshasangbad.com/others/29478/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/bag.webp"
     },
     {
       "category": "ai",
@@ -631,16 +591,6 @@
       "datetime": "2026-12-17T15:00:00.000Z",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
-    },
-    {
-      "category": "student",
-      "title": "কর্মস্থলে অনুপস্থিতি, এনবিআরের কর্মকর্তা ইরফান চৌধুরী চাকরিচ্যুত",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: অনুমতি ছাড়াই দীর্ঘদিন কর্মস্থলে অনুপস্থিত থাকা এবং ‘পলায়ন’-এর অভিযোগ প্রমাণিত হওয়ায় জাতীয় রাজস্ব বোর্ডের (এনবিআর) এক কর্মকর্তাকে চাকরি থেকে অপসারণ করা হয়েছে। অপসারিত কর্মকর্তা হলেন- কুমিল্লার কাস্টমস, এক্সাইজ ও ভ্যাট কমিশনারেটের সহকারী রাজস্ব কর্মকর্তা ইরফ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:50:33.000Z",
-      "url": "https://shikshasangbad.com/others/29476/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/NBR-Shikshasangbad.webp"
     },
     {
       "category": "ai",
@@ -801,6 +751,56 @@
       "datetime": "2026-12-16T20:48:54.000Z",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+    },
+    {
+      "category": "ai",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+      "source": "WIRED · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T20:45:00.000Z",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "Strava’s new chatbot will discuss your fitness data with you",
+      "summary": "No longer just a social media app for runners, Strava now has an AI chatbot.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T19:47:11.000Z",
+      "url": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/dsc09906_710fb1.jpg"
+    },
+    {
+      "category": "ai",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, ",
+      "source": "The Verge · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T18:30:00.000Z",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sch",
+      "source": "The Verge · AI",
+      "date": "2026-12-17",
+      "datetime": "2026-12-16T18:20:59.000Z",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+    },
+    {
+      "category": "ai",
+      "title": "Want to run lightweight local AI? This Linux distro requires no GPU",
+      "summary": "Herizon Linux is a new Debian-based distro with serious promise – and a built-in chatbot to answer your Linux questions.",
+      "source": "ZDNet · AI",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:27:15.000Z",
+      "url": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/herizonhero.jpg"
     }
   ]
 }
