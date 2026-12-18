@@ -1,7 +1,17 @@
 {
-  "fetchedAt": "2026-12-18T23:20:34.837Z",
+  "fetchedAt": "2026-12-18T23:54:17.376Z",
   "count": 80,
   "items": [
+    {
+      "category": "ai",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "source": "TechCrunch · AI",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T23:43:27.000Z",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+    },
     {
       "category": "ai",
       "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -161,6 +171,16 @@
       "datetime": "2026-12-18T18:19:48.000Z",
       "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNd0JNWHY2SkxQY000NzczZXBaQ1JrdHJucGtwaktpMUphc0lscmx2ek00YWFrRl91ZjhWdlVmdEtIQVQzUzB3MG5DdjJ5UjhtYi1aWjI5Y3c3NVRyOE9YZEtkTmxTeUxEVDM0cmFqYy0yaENQMURWSW0wN09SMTl1bDB1Q0tkVGpNY3FlaF84QnFhcndodUNCMGhZdTFjVzdEMHpUM1Z1UFBZRlhycjJIR2dBSGo1eXRxYWRaYThrejgxMGp6ZHNHRTFhdUdlU1hZNXdEenJiRnZmWkcwNy1HaWx4a0lnSEdzRUR4czJoY3haT3AtZWpzVlZRcFd2Q3Izejh4X2dNaVppVnpFdzhTSVZpTkIwbk92RWxLNXFrVElpczlEX0VWWTlCc2NjM2t3QVdLSmg3eGxGa0VJUEowNnk4LS1lSlk?oc=5",
       "image": "https://chatganews.com/wp-content/uploads/2026/12/ctg-photo-2-6.jpg"
+    },
+    {
+      "category": "student",
+      "title": "প্রাথমিক বৃত্তি পরীক্ষার প্রস্তুতি : বাংলা",
+      "summary": "প্রাথমিক বৃত্তি পরীক্ষার প্রস্তুতি : বাংলা Daily Naya Diganta",
+      "source": "Daily Naya Diganta",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T18:01:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Cdk1JZ3FwRHBCVnc5LVFQbkRVR0tEdGhEU09acjBfTm1mbjAyTk1oeG5CbDZOVHBxSXg1OWZodDE4YVFWWXliTDh1THN4Ym40dzZYWVcxeW9MSEk?oc=5",
+      "image": "https://file.dailynayadiganta.com/assets/img/202612/og_1797631485_df9ea901ac75526e281e.webp"
     },
     {
       "category": "ai",
@@ -534,16 +554,6 @@
     },
     {
       "category": "ai",
-      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
-      "summary": "Parents told the company in 2023 they were worried about the effect AI could have on their kids.",
-      "source": "Engadget",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T00:09:49.000Z",
-      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/",
-      "image": "https://www.engadget.com/img/gallery/google-was-reportedly-aware-schools-wouldnt-like-gemini-being-forced-on-children/l-intro-1797552368.jpg"
-    },
-    {
-      "category": "ai",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "source": "TechCrunch · AI",
@@ -685,7 +695,7 @@
     {
       "category": "ai",
       "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "source": "TechCrunch · AI",
       "date": "2026-12-18",
       "datetime": "2026-12-17T18:00:08.000Z",
@@ -791,16 +801,6 @@
       "datetime": "2026-12-17T14:30:22.000Z",
       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
-    },
-    {
-      "category": "ai",
-      "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
-      "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:57:54.000Z",
-      "url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg"
     }
   ]
 }
