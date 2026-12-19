@@ -95,7 +95,7 @@ export const TOOLS: ToolEntry[] = [
   },
   {
     title: "SSC/HSC MCQ Exam Test",
-    desc: "বোর্ডের আসল MCQ প্রশ্নে পরীক্ষা — বিষয়, বোর্ড, সাল বেছে নাও",
+    desc: "SSC/HSC MCQ প্রশ্নে পরীক্ষা — বিষয়, বোর্ড/মডেল টেস্ট, সাল বেছে নাও",
     href: "/ssc-hsc-mcq",
     keywords:
       "ssc hsc mcq exam test বোর্ড প্রশ্ন পরীক্ষা মাধ্যমিক উচ্চমাধ্যমিক board question",
