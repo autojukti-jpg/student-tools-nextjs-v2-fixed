@@ -14,7 +14,9 @@ export default function HomePopup() {
   const thursday = examThursday();
   const subjects = weekSubjects(thursday);
   const live = isLiveNow();
-  const news = feedItems.filter((n) => n.image).slice(0, 4);
+  const todayDhaka = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
+  const todays = feedItems.filter((n) => n.image && n.date === todayDhaka);
+  const news = (todays.length ? todays : feedItems.filter((n) => n.image)).slice(0, 4);
 
   useEffect(() => {
     const today = new Date().toISOString().slice(0, 10);
