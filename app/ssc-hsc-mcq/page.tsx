@@ -16,6 +16,7 @@ interface McqQuestion {
   explanation?: string;
 }
 interface McqSet {
+  title?: string;
   subject: string;
   subjectEn?: string;
   year: number;
@@ -28,7 +29,66 @@ interface BoardMcq {
 }
 
 type ExamKind = "ssc" | "hsc";
-type SourceKind = "board" | "school";
+type SourceKind = "board" | "model";
+
+
+// মডেল টেস্ট: স্কুলের প্রশ্ন নয় — বইয়ের কঠিন প্রশ্ন (উদ্দীপক, হিসাবভিত্তিক,
+// লম্বা প্রশ্ন) বেছে সাজানো। SSC ২৫টি + HSC ২৫টি = মোট ৫০টি মডেল টেস্ট।
+const MODEL_COUNT: Record<ExamKind, Record<string, number>> = {
+  ssc: {
+    "পদার্থবিজ্ঞান": 3, "রসায়ন": 3, "জীববিজ্ঞান": 3, "গণিত": 3,
+    "উচ্চতর গণিত": 2, "ICT": 3, "বাংলা": 2, "ইংরেজি": 1,
+    "বাংলাদেশ ও বিশ্বপরিচয়": 3, "ইসলাম ও নৈতিক শিক্ষা": 2,
+  },
+  hsc: {
+    "পদার্থবিজ্ঞান": 3, "রসায়ন": 3, "জীববিজ্ঞান": 2, "উচ্চতর গণিত": 3,
+    "ICT": 4, "বাংলা": 2, "ইংরেজি": 1, "হিসাববিজ্ঞান": 3,
+    "অর্থনীতি": 2, "পৌরনীতি ও সুশাসন": 2,
+  },
+};
+function baseSubject(subject: string): string {
+  return subject.replace(/ [১২]য় পত্র$/, "").replace(/ [১২]ম পত্র$/, "");
+}
+function hardScore(q: McqQuestion): number {
+  let score = q.q.length;
+  if (q.q.includes("উদ্দীপক")) score += 220;
+  score += (q.q.match(/[0-9০-৯]/g) || []).length * 9;
+  if (/কোনটি সঠিক|নিচের কোন|i, ii|১, ২|সঠিক উত্তর/.test(q.q)) score += 90;
+  score += Math.min(120, (q.explanation || "").length);
+  return score;
+}
+function makeModelTests(exam: ExamKind, subject: string, sets: McqSet[]): McqSet[] {
+  const base = baseSubject(subject);
+  const count = MODEL_COUNT[exam][base] || 2;
+  const seen = new Set<string>();
+  const pool: McqQuestion[] = [];
+  for (const set of sets) {
+    if (baseSubject(set.subject) !== base) continue;
+    for (const q of set.questions) {
+      if (seen.has(q.q)) continue;
+      seen.add(q.q);
+      pool.push(q);
+    }
+  }
+  pool.sort((a, b) => hardScore(b) - hardScore(a));
+  const target = Math.min(25, pool.length);
+  return Array.from({ length: count }, (_, mi) => {
+    const picked: McqQuestion[] = [];
+    const used = new Set<number>();
+    let idx = pool.length ? (mi * 7) % pool.length : 0;
+    while (picked.length < target && used.size < pool.length) {
+      if (!used.has(idx)) { used.add(idx); picked.push(pool[idx]); }
+      idx = (idx + 3) % pool.length;
+    }
+    return {
+      title: `মডেল টেস্ট ${bn(mi + 1)} (কঠিন)`,
+      subject: base,
+      year: 2026,
+      board: `মডেল টেস্ট ${bn(mi + 1)}`,
+      questions: picked,
+    };
+  });
+}
 
 export default function SscHscMcqPage() {
   const [data, setData] = useState<BoardMcq | null>(null);
@@ -57,6 +117,10 @@ export default function SscHscMcqPage() {
     () => sets.filter((s) => s.subject === subject),
     [sets, subject]
   );
+  const modelSets = useMemo(
+    () => (exam && subject ? makeModelTests(exam, subject, sets) : []),
+    [exam, subject, sets]
+  );
 
   const back = () => {
     if (chosen) setChosen(null);
@@ -75,8 +139,8 @@ export default function SscHscMcqPage() {
         SSC/HSC MCQ Exam Test
       </h1>
       <p className="mt-2 max-w-[640px] text-[17px] leading-[1.6] text-muted">
-        বোর্ডের আসল MCQ প্রশ্নে পরীক্ষা দাও — বিষয় বেছে নাও, তারপর বোর্ড
-        নাকি স্কুল/কলেজের প্রশ্ন, সালসহ বেছে সরাসরি পরীক্ষা।
+        SSC/HSC MCQ প্রশ্নে পরীক্ষা দাও — বিষয় বেছে নাও, তারপর বোর্ডের সেট
+        অথবা বইয়ের কঠিন প্রশ্নের মডেল টেস্ট (SSC ২৫টি + HSC ২৫টি = ৫০টি)।
       </p>
 
       {exam && (
@@ -93,8 +157,8 @@ export default function SscHscMcqPage() {
         <div className="mt-8 grid gap-5 md:grid-cols-2">
           {(
             [
-              { k: "ssc" as const, name: "SSC MCQ", desc: "মাধ্যমিকের সব বিষয়ের বোর্ড MCQ প্রশ্ন" },
-              { k: "hsc" as const, name: "HSC MCQ", desc: "উচ্চমাধ্যমিকের সব বিষয়ের বোর্ড MCQ প্রশ্ন" },
+              { k: "ssc" as const, name: "SSC MCQ", desc: "মাধ্যমিকের সব বিষয়ের MCQ প্রশ্ন" },
+              { k: "hsc" as const, name: "HSC MCQ", desc: "উচ্চমাধ্যমিকের সব বিষয়ের MCQ প্রশ্ন" },
             ]
           ).map((e) => (
             <button
@@ -137,7 +201,7 @@ export default function SscHscMcqPage() {
                       {s}
                     </span>
                     <span className="mt-1 block text-[14px] text-muted">
-                      {bn(count)}টি বোর্ড প্রশ্ন
+                      {bn(count)}টি প্রশ্ন
                     </span>
                   </button>
                 );
@@ -150,7 +214,7 @@ export default function SscHscMcqPage() {
       {exam && subject && !source && (
         <>
           <h2 className="mt-6 text-2xl font-bold text-navy">
-            {subject} — বোর্ড নাকি স্কুল/কলেজের প্রশ্ন?
+            {subject} — বোর্ডের সেট নাকি মডেল টেস্ট?
           </h2>
           <div className="mt-5 grid gap-5 md:grid-cols-2">
             <button
@@ -168,29 +232,53 @@ export default function SscHscMcqPage() {
             </button>
             <button
               type="button"
-              onClick={() => setSource("school")}
+              onClick={() => setSource("model")}
               className="glass rounded-[20px] p-6 text-left sm:p-8"
             >
-              <h3 className="text-[24px] font-bold">
-                {exam === "ssc" ? "স্কুলের প্রশ্ন" : "কলেজের প্রশ্ন"}
-              </h3>
+              <h3 className="text-[24px] font-bold">🔥 মডেল টেস্ট (কঠিন)</h3>
               <p className="mt-2 text-[15px] text-muted">
-                শীর্ষস্থানীয় {exam === "ssc" ? "স্কুল" : "কলেজ"}-এর টেস্ট
-                পরীক্ষার প্রশ্ন।
+                স্কুলের প্রশ্ন নয় — বইয়ের কঠিন প্রশ্ন (উদ্দীপক আর
+                হিসাবভিত্তিক) বেছে সাজানো মডেল টেস্ট।
               </p>
               <p className="mt-4 text-[16px] font-bold text-accent">
-                {exam === "ssc" ? "স্কুল" : "কলেজ"} বেছে নাও →
+                মডেল টেস্ট বেছে নাও →
               </p>
             </button>
           </div>
         </>
       )}
 
-      {exam && subject && source === "school" && !chosen && (
-        <div className="glass mt-6 rounded-[20px] p-6 text-[16px] leading-relaxed text-muted">
-          {exam === "ssc" ? "স্কুল" : "কলেজ"}-এর প্রশ্ন এখনো যোগ করা হয়নি —
-          শীঘ্রই আসছে। আপাতত বোর্ডের প্রশ্নে পরীক্ষা দাও।
-        </div>
+      {exam && subject && source === "model" && !chosen && (
+        <>
+          <h2 className="mt-6 text-2xl font-bold text-navy">
+            {subject} — 🔥 মডেল টেস্ট (কঠিন)
+          </h2>
+          <p className="mt-1 text-[15px] text-muted">
+            বইয়ের কঠিন প্রশ্ন থেকে সাজানো — প্রতিটা মডেল টেস্টে আলাদা
+            প্রশ্ন, ৩০ মিনিট সময়।
+          </p>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            {modelSets.map((s, i) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setChosen(s)}
+                className="glass rounded-[20px] p-5 text-left"
+              >
+                <span className="block text-[19px] font-bold text-navy">
+                  🔥 {s.title}
+                </span>
+                <span className="mt-1 block text-[14px] text-muted">
+                  {exam === "ssc" ? "SSC" : "HSC"} {s.subject} ·{" "}
+                  {bn(s.questions.length)}টি কঠিন প্রশ্ন · ৩০ মিনিট
+                </span>
+                <span className="mt-3 block text-[15px] font-bold text-accent">
+                  পরীক্ষা শুরু করো →
+                </span>
+              </button>
+            ))}
+          </div>
+        </>
       )}
 
       {exam && subject && source === "board" && !board && !chosen && (
@@ -294,7 +382,7 @@ function McqRunner({ set, exam }: { set: McqSet; exam: ExamKind }) {
     if (!tracked.current) {
       tracked.current = true;
       void track("exam_score", {
-        title: `${exam.toUpperCase()} ${set.subject} — ${set.board} ${set.year}`,
+        title: `${exam.toUpperCase()} ${set.subject} — ${set.title || `${set.board} ${set.year}`}`,
         score,
         total,
         percent: total ? Math.round((score / total) * 100) : 0,
@@ -306,11 +394,11 @@ function McqRunner({ set, exam }: { set: McqSet; exam: ExamKind }) {
   return (
     <div className="mt-6">
       <h2 className="text-2xl font-bold text-navy">
-        {exam === "ssc" ? "SSC" : "HSC"} {set.subject} — {set.board}{" "}
-        {bn(set.year)}
+        {exam === "ssc" ? "SSC" : "HSC"} {set.subject} —{" "}
+        {set.title || `${set.board} ${bn(set.year)}`}
       </h2>
       <p className="mt-1 text-[15px] text-muted">
-        বোর্ড প্রশ্নের মতোই পরীক্ষা — {bn(total)}টি প্রশ্ন, সময় ৩০
+        আসল পরীক্ষার মতোই — {bn(total)}টি প্রশ্ন, সময় ৩০
         মিনিট। সময় শেষ হলে নিজে নিজেই জমা হয়ে যাবে।
       </p>
       {!submitted && (
