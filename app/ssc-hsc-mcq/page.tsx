@@ -33,19 +33,8 @@ type SourceKind = "board" | "model";
 
 
 // মডেল টেস্ট: স্কুলের প্রশ্ন নয় — বইয়ের কঠিন প্রশ্ন (উদ্দীপক, হিসাবভিত্তিক,
-// লম্বা প্রশ্ন) বেছে সাজানো। SSC ২৫টি + HSC ২৫টি = মোট ৫০টি মডেল টেস্ট।
-const MODEL_COUNT: Record<ExamKind, Record<string, number>> = {
-  ssc: {
-    "পদার্থবিজ্ঞান": 3, "রসায়ন": 3, "জীববিজ্ঞান": 3, "গণিত": 3,
-    "উচ্চতর গণিত": 2, "ICT": 3, "বাংলা": 2, "ইংরেজি": 1,
-    "বাংলাদেশ ও বিশ্বপরিচয়": 3, "ইসলাম ও নৈতিক শিক্ষা": 2,
-  },
-  hsc: {
-    "পদার্থবিজ্ঞান": 3, "রসায়ন": 3, "জীববিজ্ঞান": 2, "উচ্চতর গণিত": 3,
-    "ICT": 4, "বাংলা": 2, "ইংরেজি": 1, "হিসাববিজ্ঞান": 3,
-    "অর্থনীতি": 2, "পৌরনীতি ও সুশাসন": 2,
-  },
-};
+// লম্বা প্রশ্ন) বেছে সাজানো। প্রতি বিষয়ে ৪০টি করে মডেল টেস্ট।
+const MODEL_PER_SUBJECT = 40;
 function baseSubject(subject: string): string {
   return subject.replace(/ [১২]য় পত্র$/, "").replace(/ [১২]ম পত্র$/, "");
 }
@@ -59,7 +48,7 @@ function hardScore(q: McqQuestion): number {
 }
 function makeModelTests(exam: ExamKind, subject: string, sets: McqSet[]): McqSet[] {
   const base = baseSubject(subject);
-  const count = MODEL_COUNT[exam][base] || 2;
+  const count = MODEL_PER_SUBJECT;
   const seen = new Set<string>();
   const pool: McqQuestion[] = [];
   for (const set of sets) {
@@ -72,14 +61,20 @@ function makeModelTests(exam: ExamKind, subject: string, sets: McqSet[]): McqSet
   }
   pool.sort((a, b) => hardScore(b) - hardScore(a));
   const target = Math.min(25, pool.length);
+  // কঠিন প্রশ্নের উপরের অংশ থেকে প্রতি মডেল টেস্টে আলাদা মিশ্রণ
+  const hardPool = pool.slice(0, Math.max(target, Math.ceil(pool.length * 0.7)));
   return Array.from({ length: count }, (_, mi) => {
-    const picked: McqQuestion[] = [];
-    const used = new Set<number>();
-    let idx = pool.length ? (mi * 7) % pool.length : 0;
-    while (picked.length < target && used.size < pool.length) {
-      if (!used.has(idx)) { used.add(idx); picked.push(pool[idx]); }
-      idx = (idx + 3) % pool.length;
+    let seed = 1234567 + mi * 98765 + base.length * 7919 + (exam === "hsc" ? 555 : 0);
+    const rand = () => {
+      seed = (seed * 1103515245 + 12345) % 2147483648;
+      return seed / 2147483648;
+    };
+    const shuffled = [...hardPool];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
     }
+    const picked = shuffled.slice(0, target);
     return {
       title: `মডেল টেস্ট ${bn(mi + 1)} (কঠিন)`,
       subject: base,
@@ -140,7 +135,7 @@ export default function SscHscMcqPage() {
       </h1>
       <p className="mt-2 max-w-[640px] text-[17px] leading-[1.6] text-muted">
         SSC/HSC MCQ প্রশ্নে পরীক্ষা দাও — বিষয় বেছে নাও, তারপর বোর্ডের সেট
-        অথবা বইয়ের কঠিন প্রশ্নের মডেল টেস্ট (SSC ২৫টি + HSC ২৫টি = ৫০টি)।
+        অথবা বইয়ের কঠিন প্রশ্নের মডেল টেস্ট — প্রতি বিষয়ে ৪০টি করে।
       </p>
 
       {exam && (
