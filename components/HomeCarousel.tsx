@@ -63,6 +63,15 @@ export default function HomeCarousel() {
       image: "",
     },
     {
+      href: "https://discord.gg/jXFDVWX97W",
+      badge: "💬 Discord কমিউনিটি",
+      title: "আমাদের Discord সার্ভারে যোগ দাও!",
+      sub: "#updates, #general, #live-exam — সব আপডেট সবার আগে",
+      cta: "Discord-এ যোগ দাও",
+      bg: "linear-gradient(120deg,#312e81,#5865F2 60%,#32D9E8)",
+      image: "",
+    },
+    {
       href: "/account",
       badge: "🏆 লিডারবোর্ড",
       title: "মাসের টপ হলেই সার্টিফিকেট + বই ফ্রি!",
