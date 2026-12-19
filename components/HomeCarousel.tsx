@@ -104,11 +104,11 @@ export default function HomeCarousel() {
                   referrerPolicy="no-referrer"
                 />
               )}
-              <div className="relative flex min-h-[190px] flex-col items-center justify-center px-6 py-8 text-center sm:min-h-[230px]">
+              <div className="relative flex min-h-[130px] flex-col items-center justify-center px-5 py-5 text-center sm:min-h-[150px]">
                 <span className="rounded-full bg-white/20 px-4 py-1 text-[13px] font-bold text-white">
                   {s.badge}
                 </span>
-                <h2 className="mt-3 max-w-[640px] text-[24px] font-black leading-snug text-white drop-shadow sm:text-[32px]">
+                <h2 className="mt-3 max-w-[640px] text-[20px] font-black leading-snug text-white drop-shadow sm:text-[26px]">
                   {s.title}
                 </h2>
                 <p className="mt-2 text-[15px] font-medium text-white/90">{s.sub}</p>
