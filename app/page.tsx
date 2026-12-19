@@ -244,6 +244,8 @@ export default function Home() {
         <DeadlineBoard />
       </div>
 
+      <HomeCarousel />
+
       <div className="grid grid-cols-2 gap-3 pt-4 sm:grid-cols-4">
         {STATS.map((s) => (
           <div key={s.label} data-reveal className="rounded-[18px] border border-white/85 bg-white/65 px-3 py-4 text-center">
@@ -253,7 +255,6 @@ export default function Home() {
         ))}
       </div>
       <HomePopup />
-      <HomeCarousel />
       <TopChampion />
       <LiveMeta />
       <AdSlot place="middle" />
