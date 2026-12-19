@@ -1,7 +1,27 @@
 {
-  "fetchedAt": "2026-12-18T23:54:17.376Z",
+  "fetchedAt": "2026-12-19T00:44:55.143Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন",
+      "summary": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন AwaazBD",
+      "source": "AwaazBD",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T23:58:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYWJIOU81dE5uNldoc0k3RXpqSHlTb1NUQTNtSUlORVlYMDBiRnpRU2pLei1DWDY3NzctZ0toNENqMDNXRDI5SGFlRW5xdWdHaThmbE14cktObWJZNFR2Z0d0dFJCQVZGTWY2T0ZTZEU0STlwLUU5dHRQTHRxTFU?oc=5",
+      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
+    },
+    {
+      "category": "student",
+      "title": "Medical admission test results within two days: health minister",
+      "summary": "Medical admission test results within two days: health minister bdglobaltimes.com",
+      "source": "bdglobaltimes.com",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T23:55:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVVWcUlLcEFKSTVhRHJZVTVEbTdhVk1wRnBqRVk1TjgwaVkwY1FQWHgwYW0zRUZ0SEcydXhpZjJhZmhxZDc4dy1GY093RFNTdEtqU21jWUhpbTBQcDZBUEJYN0d6TnFjNXRjM0t2WGNRZ0lSNFlfQ19MMmgwazF6LVRFSjdvWnNoYmR6Yk92VW1SUlNPQmRR?oc=5",
+      "image": "https://bdglobaltimes.com/cms/wp-content/uploads/2026/12/image_1794226998-XiBfW50R9sbng04M1lB1rPhYP7265O5ycYSsvtjz-1200x675.webp"
+    },
     {
       "category": "ai",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -41,16 +61,6 @@
       "datetime": "2026-12-18T22:37:33.000Z",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
-    },
-    {
-      "category": "student",
-      "title": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন",
-      "summary": "ডেঙ্গুতে আরও ১ জনের মৃত্যু, নতুন ভর্তি ২১৮ জন AwaazBD",
-      "source": "AwaazBD",
-      "date": "2026-12-19",
-      "datetime": "2026-12-18T22:28:38.000Z",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OYWJIOU81dE5uNldoc0k3RXpqSHlTb1NUQTNtSUlORVlYMDBiRnpRU2pLei1DWDY3NzctZ0toNENqMDNXRDI5SGFlRW5xdWdHaThmbE14cktObWJZNFR2Z0d0dFJCQVZGTWY2T0ZTZEU0STlwLUU5dHRQTHRxTFU?oc=5",
-      "image": "https://www.awaazbd.us/public/images/ETC/Dengue-6b17dffb428c1_edit_123739798942171.webp"
     },
     {
       "category": "ai",
@@ -211,6 +221,16 @@
       "datetime": "2026-12-18T17:43:37.000Z",
       "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png"
+    },
+    {
+      "category": "student",
+      "title": "ডেঙ্গুতে ২৪ ঘণ্টায় মৃত্যু ১, নতুন রোগী ভর্তি ২১৮",
+      "summary": "ডেঙ্গুতে ২৪ ঘণ্টায় মৃত্যু ১, নতুন রোগী ভর্তি ২১৮ Ntvbd",
+      "source": "Ntvbd",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T17:42:01.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XZXJ3UTZNMGFFZnJIZVZMTE4xUGRZQk90X1l0Ynhwa0VHbFc4anhEamFLQ2llRFFycklpVlVHNFY1bDhVOXJzRUpEc3lidkIxOFJBWjlKdnpaVUxj?oc=5",
+      "image": "https://ncdn.ntvbd.com/sites/default/files/styles/social_gpi_ntv_game_fb_share_17nov2024/public/images/2026/12/18/ddenggu_phaail.jpg"
     },
     {
       "category": "student",
@@ -781,26 +801,6 @@
       "datetime": "2026-12-17T15:21:16.000Z",
       "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
-      "category": "ai",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte",
-      "source": "The Verge · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:00:00.000Z",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:30:22.000Z",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
     }
   ]
 }
