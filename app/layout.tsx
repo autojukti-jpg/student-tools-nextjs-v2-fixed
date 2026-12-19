@@ -101,7 +101,7 @@ export default function RootLayout({
                   name: "Student Tools",
                   inLanguage: "bn-BD",
                   description:
-                    "চাকরির বিজ্ঞপ্তি, স্কলারশিপ, SSC/HSC বোর্ড MCQ, CGPA ক্যালকুলেটর, CV Maker আর রেজাল্ট চেকার — বাংলাদেশি শিক্ষার্থীদের জন্য সব এক জায়গায়, সম্পূর্ণ ফ্রি।",
+                    "চাকরির বিজ্ঞপ্তি, স্কলারশিপ, SSC/HSC MCQ, CGPA ক্যালকুলেটর, CV Maker আর রেজাল্ট চেকার — বাংলাদেশি শিক্ষার্থীদের জন্য সব এক জায়গায়, সম্পূর্ণ ফ্রি।",
                 },
                 {
                   "@type": "Organization",
