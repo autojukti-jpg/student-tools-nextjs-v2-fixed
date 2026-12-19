@@ -13,7 +13,28 @@ export default function HomeCarousel() {
   const subject = weekSubject(examThursday());
   const live = isLiveNow();
 
+
+  // সময় অনুযায়ী ট্রেন্ডিং ব্যানার — যে সময় যা চলছে সেটাই আগে দেখাবে
+  const month = new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Dhaka" })).getMonth() + 1;
+  const trending =
+    month === 12 || month === 1
+      ? { href: "/admission", badge: "🔥 এখন ট্রেন্ডিং", title: "বিশ্ববিদ্যালয় ভর্তি চলছে!", sub: "কোন বিশ্ববিদ্যালয়ে আবেদন করতে পারবে — GPA দিয়ে যাচাই করো", cta: "ভর্তি তথ্য দেখো", bg: "linear-gradient(120deg,#831843,#db2777 60%,#f59e0b)", image: "" }
+      : month === 2 || month === 3
+        ? { href: "/ssc-hsc-mcq", badge: "🔥 এখন ট্রেন্ডিং", title: "SSC পরীক্ষার প্রস্তুতি নাও!", sub: "মডেল টেস্ট আর MCQ প্র্যাকটিস — প্রতি বিষয়ে ৪০টি সেট", cta: "প্র্যাকটিস শুরু করো", bg: "linear-gradient(120deg,#831843,#db2777 60%,#f59e0b)", image: "" }
+        : month === 4 || month === 5
+          ? { href: "/result/ssc-hsc", badge: "🔥 এখন ট্রেন্ডিং", title: "SSC রেজাল্ট দেখো এখানে!", sub: "রোল আর রেজিস্ট্রেশন নম্বর দিলেই বোর্ডের গ্রেড শিট", cta: "রেজাল্ট দেখো", bg: "linear-gradient(120deg,#831843,#db2777 60%,#f59e0b)", image: "" }
+          : month === 6 || month === 7
+            ? { href: "/ssc-hsc-mcq", badge: "🔥 এখন ট্রেন্ডিং", title: "HSC পরীক্ষার প্রস্তুতি নাও!", sub: "মডেল টেস্ট আর MCQ প্র্যাকটিস — প্রতি বিষয়ে ৪০টি সেট", cta: "প্র্যাকটিস শুরু করো", bg: "linear-gradient(120deg,#831843,#db2777 60%,#f59e0b)", image: "" }
+            : month === 8 || month === 9
+              ? { href: "/result/ssc-hsc", badge: "🔥 এখন ট্রেন্ডিং", title: "HSC রেজাল্ট দেখো এখানে!", sub: "রোল আর রেজিস্ট্রেশন নম্বর দিলেই বোর্ডের গ্রেড শিট", cta: "রেজাল্ট দেখো", bg: "linear-gradient(120deg,#831843,#db2777 60%,#f59e0b)", image: "" }
+              : { href: "/scholarships", badge: "🔥 এখন ট্রেন্ডিং", title: "বিদেশে স্কলারশিপের আবেদন চলছে!", sub: "Chevening, MEXT, DAAD সহ ৮টি বড় স্কলারশিপ", cta: "স্কলারশিপ দেখো", bg: "linear-gradient(120deg,#831843,#db2777 60%,#f59e0b)", image: "" };
+  const cgpaSlide = { href: "/cgpa-calculator", badge: "🧮 CGPA ক্যালকুলেটর", title: "তোমার CGPA হিসাব করো", sub: "ডিপ্লোমা, SSC/HSC GPA আর BSc — সব এক জায়গায়", cta: "হিসাব করো", bg: "linear-gradient(120deg,#1e3a8a,#2563eb 60%,#32D9E8)", image: "" };
+  const jobsSlide = { href: "/jobs", badge: "💼 চাকরির খবর", title: "সরকারি চাকরির নতুন বিজ্ঞপ্তি", sub: "ডেডলাইনসহ সব চলমান সার্কুলার এক জায়গায়", cta: "চাকরি দেখো", bg: "linear-gradient(120deg,#3b0764,#7c3aed 60%,#db2777)", image: "" };
+
   const slides = [
+    trending,
+    cgpaSlide,
+    jobsSlide,
     {
       href: "/weekly-exam",
       badge: live ? "🔴 এখনই লাইভ" : "প্রতি বৃহস্পতিবার রাত ৯টা",
