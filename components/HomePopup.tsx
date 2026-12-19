@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { examThursday, isLiveNow, weekSubjects } from "@/lib/weekly-exam";
+import { examThursday, isLiveNow, weekSubject } from "@/lib/weekly-exam";
 import { feedItems } from "@/lib/feed-data";
 
 const bn = (n: number) => n.toLocaleString("bn-BD");
@@ -12,7 +12,7 @@ const bn = (n: number) => n.toLocaleString("bn-BD");
 export default function HomePopup() {
   const [open, setOpen] = useState(false);
   const thursday = examThursday();
-  const subjects = weekSubjects(thursday);
+  const subject = weekSubject(thursday);
   const live = isLiveNow();
   const todayDhaka = new Date().toLocaleDateString("en-CA", { timeZone: "Asia/Dhaka" });
   const todays = feedItems.filter((n) => n.image && n.date === todayDhaka);
@@ -54,10 +54,9 @@ export default function HomePopup() {
           পাশ করলেই ⭐{bn(100)} পয়েন্ট!
         </h2>
         <p className="mt-3 text-center text-[15px] leading-relaxed text-gray-600">
-          এই সপ্তাহে — সাধারণ: <b>{subjects.common}</b> · বিজ্ঞান: <b>{subjects.science}</b> ·
-          মানবিক: <b>{subjects.arts}</b> · ব্যবসায়: <b>{subjects.commerce}</b>
+          এই সপ্তাহের বিষয়: <b>{subject}</b>
           <br />
-          SSC ও HSC — যার যে বই, সে সেই পরীক্ষাই দেবে।
+          SSC ও HSC — সবার জন্য একই বিষয়।
         </p>
 
         <div className="mt-6 flex justify-center gap-3">
