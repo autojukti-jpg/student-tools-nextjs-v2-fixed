@@ -7,7 +7,7 @@ import { track } from "@/lib/track";
 import {
   examThursday,
   isLiveNow,
-  weekSubjects,
+  weekSubject,
   PASS_PERCENT,
   PASS_POINTS,
 } from "@/lib/weekly-exam";
@@ -26,12 +26,6 @@ interface McqSet {
 }
 
 type ExamKind = "ssc" | "hsc";
-const GROUPS = [
-  { key: "common", label: "📚 সাধারণ বিষয় (সবার)" },
-  { key: "science", label: "🔬 বিজ্ঞান বিভাগ" },
-  { key: "arts", label: "🎨 মানবিক বিভাগ" },
-  { key: "commerce", label: "💼 ব্যবসায় শিক্ষা" },
-] as const;
 
 function baseSubject(subject: string): string {
   return subject.replace(/ [১২]য় পত্র$/, "").replace(/ [১২]ম পত্র$/, "");
@@ -39,7 +33,7 @@ function baseSubject(subject: string): string {
 
 export default function WeeklyExamPage() {
   const thursday = useMemo(() => examThursday(), []);
-  const subjects = useMemo(() => weekSubjects(thursday), [thursday]);
+  const subjectThisWeek = useMemo(() => weekSubject(thursday), [thursday]);
   const [live, setLive] = useState(isLiveNow());
   const [now, setNow] = useState(Date.now());
   const [exam, setExam] = useState<ExamKind | null>(null);
@@ -149,12 +143,10 @@ export default function WeeklyExamPage() {
           {live ? "🔴 পরীক্ষা এখন লাইভ চলছে!" : `⏰ পরের পরীক্ষা: বৃহস্পতিবার রাত ৯টা (বাকি ${countdown})`}
         </p>
         <p className="mt-2 text-[15px] text-muted">
-          এই সপ্তাহের বিষয় — সাধারণ: <b>{subjects.common}</b> · বিজ্ঞান:{" "}
-          <b>{subjects.science}</b> · মানবিক: <b>{subjects.arts}</b> · ব্যবসায়:{" "}
-          <b>{subjects.commerce}</b>
+          এই সপ্তাহের বিষয়: <b>{subjectThisWeek}</b> (একটাই বিষয়, সবার জন্য)
         </p>
         <p className="mt-1 text-[14px] text-muted">
-          যার যে বই আছে সে সেই বিষয়েই পরীক্ষা দেবে — সব বিভাগের জন্য একই সময়ে।
+          প্রতি সপ্তাহে একটা করে সাধারণ বিষয় ঘুরবে — বাংলা, ইংরেজি, গণিত, ICT।
         </p>
       </div>
 
@@ -184,7 +176,7 @@ export default function WeeklyExamPage() {
       {!alreadyDone && exam && !subject && (
         <>
           <h2 className="mt-6 text-2xl font-bold text-navy">
-            {exam.toUpperCase()} — তোমার বিভাগের বিষয় বেছে নাও
+            {exam.toUpperCase()} — এই সপ্তাহের বিষয়
           </h2>
           {!live && (
             <p className="mt-2 text-[15px] font-bold text-red-600">
@@ -192,21 +184,18 @@ export default function WeeklyExamPage() {
             </p>
           )}
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
-            {GROUPS.map((g) => (
-              <button
-                key={g.key}
-                type="button"
-                disabled={!live}
-                onClick={() => setSubject(subjects[g.key])}
-                className="glass rounded-[20px] p-5 text-left disabled:opacity-60"
-              >
-                <span className="block text-[15px] font-bold text-accent">{g.label}</span>
-                <span className="mt-1 block text-[20px] font-bold text-navy">{subjects[g.key]}</span>
-                <span className="mt-1 block text-[14px] text-muted">
-                  {live ? "পরীক্ষা শুরু করো →" : "বৃহস্পতিবার রাত ৯টায় খুলবে"}
-                </span>
-              </button>
-            ))}
+            <button
+              type="button"
+              disabled={!live}
+              onClick={() => setSubject(subjectThisWeek)}
+              className="glass rounded-[20px] p-5 text-left disabled:opacity-60"
+            >
+              <span className="block text-[15px] font-bold text-accent">এই সপ্তাহের বিষয়</span>
+              <span className="mt-1 block text-[20px] font-bold text-navy">{subjectThisWeek}</span>
+              <span className="mt-1 block text-[14px] text-muted">
+                {live ? "পরীক্ষা শুরু করো →" : "বৃহস্পতিবার রাত ৯টায় খুলবে"}
+              </span>
+            </button>
           </div>
         </>
       )}
