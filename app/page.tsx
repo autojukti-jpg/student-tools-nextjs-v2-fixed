@@ -7,6 +7,7 @@ import LiveMeta from "@/components/LiveMeta";
 import DeadlineBoard from "@/components/DeadlineBoard";
 import TopChampion from "@/components/TopChampion";
 import HomePopup from "@/components/HomePopup";
+import HomeCarousel from "@/components/HomeCarousel";
 import AdSlot from "@/components/AdSlot";
 import FaqSection from "@/components/FaqSection";
 import { courses, foreignScholarships, jobs } from "@/lib/site-data";
@@ -252,6 +253,7 @@ export default function Home() {
         ))}
       </div>
       <HomePopup />
+      <HomeCarousel />
       <TopChampion />
       <LiveMeta />
       <AdSlot place="middle" />
