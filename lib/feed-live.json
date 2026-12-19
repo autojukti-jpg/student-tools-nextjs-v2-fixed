@@ -1,7 +1,67 @@
 {
-  "fetchedAt": "2026-12-19T10:50:35.573Z",
+  "fetchedAt": "2026-12-19T11:20:15.769Z",
   "count": 80,
   "items": [
+    {
+      "category": "student",
+      "title": "জেলা পর্যায়ে চালু হচ্ছে এআই প্রশিক্ষণ জানিয়েছেন ক্রীড়া প্রতিমন্ত্রী",
+      "summary": "শিক্ষা সংবাদ, ঢাকা: আগামী পাঁচ বছরে দেশে এক কোটি মানুষের কর্মসংস্থানের লক্ষ্য পূরণে যুবকদের দক্ষতা উন্নয়নে বিশেষ উদ্যোগ নিচ্ছে সরকার। এ লক্ষ্যে জেলা পর্যায়ে কৃত্রিম বুদ্ধিমত্তা (এআই), ফ্রিল্যান্সিং ও ভাষা শিক্ষার প্রশিক্ষণ চালু করা হবে। পাশাপাশি সহজ শর্তে ঋণ হিসেবে তরুণদের ল্যাপট",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T11:10:58.000Z",
+      "url": "https://shikshasangbad.com/others/29625/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/sports-minister.webp"
+    },
+    {
+      "category": "ai",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's m",
+      "source": "The Decoder",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T11:09:35.000Z",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/interpreting_ai_models.png"
+    },
+    {
+      "category": "student",
+      "title": "ইলেকট্রিক্যাল প্রশিক্ষণে ২০ শিক্ষক মনোনীত",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: কারিগরি শিক্ষা অধিদপ্তরের অধীন বিভিন্ন শিক্ষাপ্রতিষ্ঠানে কর্মরত ২০ জন শিক্ষককে ‘ইলেকট্রিক্যাল অ্যান্ড ইলেকট্রনিক অ্যাপ্লায়েন্স’ বিষয়ে ১৫ দিনব্যাপী প্রশিক্ষণের জন্য মনোনয়ন দেওয়া হয়েছে। টিভেট টিচার্স ফর দ্য ফিউচার (টিটিএফ) প্রোগ্রামের আওতায় এ প্রশিক্ষণের আয়ো",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T11:06:50.000Z",
+      "url": "https://shikshasangbad.com/technical/29632/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/KARIGORI-ODHIDOPTOR-2.webp"
+    },
+    {
+      "category": "student",
+      "title": "নূরানী বোর্ডের তৃতীয় শ্রেণির সমাপনীতে পাসের হার ৮৯.৮২ শতাংশ",
+      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: নূরানী তা’লীমুল কুরআন বোর্ড বাংলাদেশের ২০তম তৃতীয় শ্রেণির সমাপনী পরীক্ষায় পাসের হার ৮৯ দশমিক ৮২ শতাংশ। এবারের পরীক্ষায় ৫৮ হাজার ৯৮৬ জন শিক্ষার্থী উত্তীর্ণ হয়েছে। অকৃতকার্য হয়েছে ৪ হাজার ৪২০ জন। শনিবার (১৯ ডিসেম্বর) দুপুরে রাজধানীর জাতীয় প্রেসক্লাবে আয়োজিত ",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T11:05:59.000Z",
+      "url": "https://shikshasangbad.com/madrasa/29637/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/nurani.webp"
+    },
+    {
+      "category": "ai",
+      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "source": "WIRED · AI",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T11:00:00.000Z",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg"
+    },
+    {
+      "category": "student",
+      "title": "রাজশাহী কলেজে গণিত চর্চার ঐতিহ্য ধরে রাখার আহ্বান ভূমিমন্ত্রীর",
+      "summary": "রাজশাহী: রাজশাহী কলেজের গণিত চর্চা ও গবেষণার ঐতিহ্য ধরে রেখে আন্তর্জাতিক পর্যায়ে সাফল্য অর্জনের জন্য শিক্ষার্থীদের প্রতি আহ্বান জানিয়েছেন ভূমিমন্ত্রী মিজানুর রহমান মিনু। একই সঙ্গে গণিত বিভাগের উন্নয়ন ও শিক্ষার্থীদের মেধা বিকাশে সরকারের পক্ষ থেকে সহযোগিতার আশ্বাসও দিয়েছেন তিনি। শন",
+      "source": "শিক্ষা সংবাদ",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T10:54:21.000Z",
+      "url": "https://shikshasangbad.com/college/29633/",
+      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Rajsahi-college-Shikshasangbad.webp"
+    },
     {
       "category": "student",
       "title": "১ কোটি শিক্ষার্থীর উপবৃত্তি উদ্বোধন করবেন প্রধানমন্ত্রী",
@@ -44,26 +104,6 @@
     },
     {
       "category": "student",
-      "title": "‎কিশোরগঞ্জে ৪ শতাধিক শিক্ষার্থীর অংশগ্রহণে মেধা বৃত্তি পরীক্ষা-২০২৬ অনুষ্ঠিত। ‎",
-      "summary": "‎কিশোরগঞ্জে ৪ শতাধিক শিক্ষার্থীর অংশগ্রহণে মেধা বৃত্তি পরীক্ষা-২০২৬ অনুষ্ঠিত। ‎ বাংলার আলো নিউজ",
-      "source": "বাংলার আলো নিউজ",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T10:00:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jY2tVNThycXg3YThOeDVpN0JzX0JtNXl5RE5ubVZ4dWhUQ1FTbWgteEEwUDZZa0ZyNm1KdXpzR19uMnZkdC10cDQ3Q2lOeWpweW5lQQ?oc=5",
-      "image": "https://res.cloudinary.com/pbtmxc9w/image/upload/v1797676047/files/file_t8tawi.jpg"
-    },
-    {
-      "category": "ai",
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety NPR",
-      "source": "NPR",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T10:00:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png"
-    },
-    {
-      "category": "student",
       "title": "অটোক্যাড প্রশিক্ষণে ২০ শিক্ষক মনোনীত",
       "summary": "নিজস্ব প্রতিবেদক, ঢাকা: কারিগরি শিক্ষা অধিদপ্তরের অধীন বিভিন্ন শিক্ষাপ্রতিষ্ঠানে কর্মরত ২০ জন শিক্ষককে ‘অটোক্যাড (সিভিল)’ বিষয়ে ১৫ দিনব্যাপী প্রশিক্ষণের জন্য মনোনয়ন দেওয়া হয়েছে। টিভেট টিচার্স ফর দ্য ফিউচার (টিটিএফ) প্রোগ্রামের আওতায় এ প্রশিক্ষণের আয়োজন করা হয়েছে। বৃহস্পতিবার (১৭ ",
       "source": "শিক্ষা সংবাদ",
@@ -81,16 +121,6 @@
       "datetime": "2026-12-19T09:54:31.000Z",
       "url": "https://shikshasangbad.com/secondary/29616/",
       "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Admission-Shikshasangbad.webp"
-    },
-    {
-      "category": "ai",
-      "title": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence",
-      "summary": "Adam Silver unveils ‘holy grail’ plans for the NBA using artificial intelligence Yahoo Sports",
-      "source": "Yahoo Sports",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:53:21.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcEdyRF9CcHUzbWYyT1NjVTdIRy1mbTJSRjJydExYdXNRS2dpSHhTMFEwMUg4M0J3cUFtcF8wbVg4bDZwM0I0Q0dISTdUNUNzRzl0b2NzcXdabmc0c2pHNTBZclN2cWh1NEVBa2U5NC1YRE5Ga2Y4UTk4aXBEZEVUUjBSUnVPdXduTGY4?oc=5",
-      "image": "https://s.yimg.com/lo/mysterio/api/df0b2bf163774cf4a5c803b731a89bf9a934b4bee8aaf4bbb8218ebd1373a74e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhitc_articles_832%2Fff559da7fad7d97037c319d0b9395d05.jpg"
     },
     {
       "category": "student",
@@ -114,86 +144,6 @@
     },
     {
       "category": "student",
-      "title": "শতাধিক একর জমি অধিগ্রহণের কার্যক্রম চলছে, আগামী শিক্ষাবর্ষ থেকে ভর্তি শুরুর লক্ষ্য",
-      "summary": "শতাধিক একর জমি অধিগ্রহণের কার্যক্রম চলছে, আগামী শিক্ষাবর্ষ থেকে ভর্তি শুরুর লক্ষ্য Jaijaidin",
-      "source": "Jaijaidin",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:40:46.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90dUFBSmFoTm9wNFpJckVmM1FJRFBoUnpReTNVX2d5Szc5d29JbXRCYUt4UlkyMVFOR0Rob0h4VkZLZ2lNQ1hMSzNIUlJLUFE?oc=5",
-      "image": "https://www.jaijaidin.news/2026/12/18/jjd_128.1797673246.jpg"
-    },
-    {
-      "category": "student",
-      "title": "মেশিন শপ প্রশিক্ষণে মনোনয়ন পেলেন পলিটেকনিকের ২০ শিক্ষক",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: কারিগরি শিক্ষা অধিদপ্তরের টিটিএফ প্রোগ্রামের আওতায় ময়মনসিংহ সরকারি পলিটেকনিক ইনস্টিটিউটে শুরু হচ্ছে ১৫ দিনব্যাপী ‘মেশিন শপ প্র্যাকটিসেস’ বিষয়ভিত্তিক প্রশিক্ষণ। এতে অংশগ্রহণের জন্য দেশের বিভিন্ন সরকারি পলিটেকনিক ইনস্টিটিউটের ২০ জন শিক্ষককে মনোনয়ন দেওয়া হয়েছ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:32:32.000Z",
-      "url": "https://shikshasangbad.com/technical/29613/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/KARIGORI-ODHIDOPTOR.webp"
-    },
-    {
-      "category": "student",
-      "title": "২০২৭ সালে বিশ্ববিদ্যালয়ে ভর্তির নিয়মকানুন আরও কঠোর হবে: আইইএলটিএস ও স্যাট-এর স্থান কোথায় হবে?",
-      "summary": "২০২৭ সালে বিশ্ববিদ্যালয়ে ভর্তির নিয়মকানুন আরও কঠোর হবে: আইইএলটিএস ও স্যাট-এর স্থান কোথায় হবে? Vietnam.vn",
-      "source": "Vietnam.vn",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:31:39.000Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc0xWLXlqbldoU29LUjVGQkc0VWVacVJpa1M2NHRSanVVOTV3dmV4a0dUbFpSRHVwV3FYMTg3b0lnel9LWXJSQ0x6TElQb3FqVjI4WEUxX3d3UkdibTZuM0dkRlQweDFaOFROVDZJRS1XTDRFeW42ZVU5T3E1VTFxX0lXcFJnRWtDT2RxZg?oc=5",
-      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/09/20/1789899547920_cong-diem-ielts-tuyen-sinh-dai-hoc-cropped-1789866934836.jpeg"
-    },
-    {
-      "category": "student",
-      "title": "ঢাবির ভর্তি পরীক্ষা: কারও মুখে হাসি, কারও কপালে চিন্তার ভাঁজ",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ঢাকা বিশ্ববিদ্যালয়ের (ঢাবি) ২০২৬-২৭ শিক্ষাবর্ষে কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা দিয়েছেন এক লাখের বেশি শিক্ষার্থী। পরীক্ষা শেষে প্রশ্নের ধরন নিয়ে পরীক্ষার্থীদের মধ্যে মিশ্র প্রতিক্রিয়া দেখা গেছে। বিশেষ করে সাধারণ জ্ঞান অংশে সাম্প্রতিক বিষয় ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:30:55.000Z",
-      "url": "https://shikshasangbad.com/admission/29609/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-3.28.06-PM.jpeg"
-    },
-    {
-      "category": "student",
-      "title": "পরীক্ষার্থীদের ভোগান্তি কমাতে ঢাবি ক্যাম্পাসে ৩১টি সহায়তা কেন্দ্র",
-      "summary": "পরীক্ষার্থীদের ভোগান্তি কমাতে ঢাবি ক্যাম্পাসে ৩১টি সহায়তা কেন্দ্র শিক্ষা সংবাদ",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:28:40.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sam9nQ3hPS0NrYmNTQkJKNFVYVmxmTWM1RVFRbi0zQndsUER5LU50Yko3QnNHT0w4U19iYzF6cFp6aXltVTRtSWIyT3FwX1huZHJwR3RUTk5KamxRVExkMHFTYW9qQQ?oc=5",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Dhabi-Admission-Shikshasangbad.webp"
-    },
-    {
-      "category": "student",
-      "title": "পরীক্ষার্থীদের ভোগান্তি কমাতে ঢাবি ক্যাম্পাসে ৩১টি সহায়তা কেন্দ্র",
-      "summary": "নিজস্ব প্রতিবেদক, ঢাকা: ঢাকা বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের (খ ইউনিট) ভর্তি পরীক্ষায় অংশ নিতে আসা শিক্ষার্থী ও অভিভাবকদের সহযোগিতায় ক্যাম্পাসে ৩১টি সহায়তা কেন্দ্র স্থাপন করেছে চারটি ছাত্র সংগঠন। শনিবার (১৯ ডিসেম্বর) ভর্তি পরীক্ষাকে কেন",
-      "source": "শিক্ষা সংবাদ",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:26:45.000Z",
-      "url": "https://shikshasangbad.com/university/autonomous/29608/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/Dhabi-Admission-Shikshasangbad.webp"
-    },
-    {
-      "category": "student",
-      "title": "ঈমান দৃঢ় রাখার শিক্ষা দেয় ইসলাম, কীভাবে মুমিন থাকবেন অবিচল?",
-      "summary": "ঈমান দৃঢ় রাখার শিক্ষা দেয় ইসলাম, কীভাবে মুমিন থাকবেন অবিচল? Channel i Online",
-      "source": "Channel i Online",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:22:05.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SWmFBV25UMWd4OElidy1HeEY5MXk4Nl8xTUFldElFbnZTM0N5WEpHNmtKam9rLTl1eXNmbXFTbHlDc3lKN3dhb2thWHRTZTl2cFJsc3ktcmJsalMyNkl0LTMyNnJuX0RMNmc?oc=5",
-      "image": "https://media.channelionline.com/2026/12/WhatsApp-Image-2026-12-19-at-09.39.23.jpg?w=1200"
-    },
-    {
-      "category": "student",
-      "title": "ঢাবিতে কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত",
-      "summary": "ঢাবিতে কলা, আইন ও সামাজিক বিজ্ঞান ইউনিটের ভর্তি পরীক্ষা অনুষ্ঠিত Sarabangla",
-      "source": "Sarabangla",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T09:22:00.000Z",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40aWJObGlyTFdVWk1ZbXI5ZzZaYXRRWnZKeFc4S0dzZkVZVFVqVGVKdUpLX243Nm5QWDUzVVB2TEZPTlNyN2pSZ01rNkI2WF93ei0xeUs4emRyUQ?oc=5",
-      "image": "https://sarabangla.net/wp-content/uploads/2026/12/du.jpg"
-    },
-    {
-      "category": "student",
       "title": "স্বাস্থ্য অধিদপ্তরের নবম গ্রেডের চাকরির পরীক্ষা ১২ জানুয়ারি",
       "summary": "স্বাস্থ্য অধিদপ্তরের অধীনে এমআইএসের ‘সিনিয়র কম্পিউটার অপারেটর’ (নবম গ্রেড) পদে নিয়োগের লিখিত পরীক্ষার সময়সূচি প্রকাশ করেছে পিএসসি।",
       "source": "প্রথম আলো",
@@ -214,13 +164,23 @@
     },
     {
       "category": "student",
-      "title": "কারাগারে বিশেষ উপকেন্দ্রে মেডিকেল ভর্তি পরীক্ষা দিলেন আহনাফ",
-      "summary": "রাজশাহীর: নাশকতার মামলায় কারাবন্দি থেকেও চিকিৎসক হওয়ার স্বপ্ন পূরণের লক্ষে মেডিকেল কলেজের ভর্তি পরীক্ষায় অংশ নিয়েছেন রাজশাহীর শিক্ষার্থী আহনাফ ফারহান। তার জন্য রাজশাহী জেলা কারাগারে বিশেষ উপকেন্দ্রের ব্যবস্থা করা হয়। শুক্রবার (১৮ ডিসেম্বর) সকালে অন্য পরীক্ষার্থীদের সঙ্গে একই সময়ে",
-      "source": "শিক্ষা সংবাদ",
+      "title": "Bangladesh, Asian Development Bank sign US$795mil in loans to improve education, agriculture, water, rail services",
+      "summary": "Bangladesh, Asian Development Bank sign US$795mil in loans to improve education, agriculture, water, rail services The Star",
+      "source": "The Star",
       "date": "2026-12-19",
-      "datetime": "2026-12-19T08:15:51.000Z",
-      "url": "https://shikshasangbad.com/admission/29606/",
-      "image": "https://shikshasangbad.com/wp-content/uploads/2026/12/rajshahi-karagar-shikshasangbad.webp"
+      "datetime": "2026-12-19T07:27:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQUi1LQTJTeDRfZlUzY2V5X29rakZsblI0elNCRlVtUEpsTTJNaU0yR0VYT1FtNTV2Q1dhNXlFVURlX2RBUGtRT2tpSU9FM3BlWk9kd3hOc1JSVll5ODhXWFJQMDNjajAxQUVseEwza0Zqa3JXVVB6QXNuWGpMcHhSY2g1WnZOZkpMQl95WmdxeDBkMXRtSmxYMm1YVUVTcThGSFdDYmNBQUVENWNLZmRZa0t4dXNYMGl2VXZHUl9QMFZFalNETzMzZk9JYUlIdEtaNHpOQ2hrSkJoLXVoZkE1NDMyc0pGTjJjN0s3UDFHeU4tb1JjcDdSMkJxVUVSZUpSMHc?oc=5",
+      "image": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4270186.jpg"
+    },
+    {
+      "category": "student",
+      "title": "Medical admission test results within two days: health minister",
+      "summary": "Medical admission test results within two days: health minister bdglobaltimes.com",
+      "source": "bdglobaltimes.com",
+      "date": "2026-12-19",
+      "datetime": "2026-12-18T23:55:38.000Z",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVVWcUlLcEFKSTVhRHJZVTVEbTdhVk1wRnBqRVk1TjgwaVkwY1FQWHgwYW0zRUZ0SEcydXhpZjJhZmhxZDc4dy1GY093RFNTdEtqU21jWUhpbTBQcDZBUEJYN0d6TnFjNXRjM0t2WGNRZ0lSNFlfQ19MMmgwazF6LVRFSjdvWnNoYmR6Yk92VW1SUlNPQmRR?oc=5",
+      "image": "https://bdglobaltimes.com/cms/wp-content/uploads/2026/12/image_1794226998-XiBfW50R9sbng04M1lB1rPhYP7265O5ycYSsvtjz-1200x675.webp"
     },
     {
       "category": "ai",
@@ -453,6 +413,16 @@
       "image": "https://the-decoder.com/wp-content/uploads/2026/12/mistral-5-01-hero.jpg"
     },
     {
+      "category": "student",
+      "title": "Bangladesh signs $795m in development loans and a $50m education grant",
+      "summary": "Bangladesh signs $795m in development loans and a $50m education grant London Daily News",
+      "source": "London Daily News",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T11:37:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOTQ3bDNYalI0RTFHclFfS2dHY0ZxQ0E2UHVxTlZ6VlB2aUZ4MzVSNXdrZllGdTIzeV9JSzRqYnRiYW5tWXhNa05FM1dzR1N1d3ZwOERBLU1xaUZDSGk2Vm1Od1I1WHZtU016cGxyZzJfRWlENnVjbTNIZkZKWmtmUHlwNDQ3bWNScFpneVBlaGRILVJpM3o2T2RaZzBLSzQ?oc=5",
+      "image": "https://d2fryjlmubyuuh.cloudfront.net/wp-content/uploads/2026/12/18075022/south-central-asia-003.jpg"
+    },
+    {
       "category": "ai",
       "title": "Anthropic puts up $100 million for scientists to test possible AI biology discoveries",
       "summary": "Molecular biologists and Claude agents unearthed tens of thousands of possible discoveries from publicly available genomics data, Anthropic said.",
@@ -484,16 +454,6 @@
     },
     {
       "category": "ai",
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
-      "source": "The Decoder",
-      "date": "2026-12-18",
-      "datetime": "2026-12-18T10:39:24.000Z",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg"
-    },
-    {
-      "category": "ai",
       "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
       "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
       "source": "WIRED · AI",
@@ -511,6 +471,36 @@
       "datetime": "2026-12-18T09:02:13.000Z",
       "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
       "image": "https://www.engadget.com/img/gallery/chatgpt-on-the-apple-watch-gives-you-access-to-its-dots-personal-agents/l-intro-1797584365.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ADB Provides $845 Million in Funding for Bangladesh Projects",
+      "summary": "ADB Provides $845 Million in Funding for Bangladesh Projects Chennaionline",
+      "source": "Chennaionline",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T05:31:59.000Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM3JUc3FQdnMzVWtYMzVHZkZCSzVkdVM4YWloWkYxOTNQWFlxUVpfejZDM1ZmaTh0QWE1UlhKSHh2YXZUODl5S1VnMWdTZ2FKZFQtTmN0cm5pSlhjVjdPQlVlNTBGcE1RdnM5a01vZERfV2I5SGJyX1pma19JSXA0aTZqR2NmOFJJUHpaRjVJcm9SMjV5U3RYU3ZEd9IBmwFBVV95cUxNM3JUc3FQdnMzVWtYMzVHZkZCSzVkdVM4YWloWkYxOTNQWFlxUVpfejZDM1ZmaTh0QWE1UlhKSHh2YXZUODl5S1VnMWdTZ2FKZFQtTmN0cm5pSlhjVjdPQlVlNTBGcE1RdnM5a01vZERfV2I5SGJyX1pma19JSXA0aTZqR2NmOFJJUHpaRjVJcm9SMjV5U3RYU3ZEdw?oc=5",
+      "image": "https://chennaionline.com/wp-content/uploads/2020/10/Redisolve_New_Ad.gif"
+    },
+    {
+      "category": "student",
+      "title": "Govt wants to build Bangladesh into regional hub for higher education: Milon",
+      "summary": "Govt wants to build Bangladesh into regional hub for higher education: Milon The Business Standard",
+      "source": "The Business Standard",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T03:03:28.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUEJzeTlXZUVHSTIwRHZTZGRQbU82UlgyY0RWS1ZUalF5d09YeFE3YlZQYU8yM21NYllHV0pnVnBFS0szSndVaGxiYUh0RlJMTFRTR3h5bEVwUk5SOWhuRVU2TTFJQ0J4SEYtVUpvdGNlUGhIWkFiTGQ5NGhVckV6dE9kbThwNUJueGRzUFRidGhpLUQyTkhtUEJTOTZUWEtyUHZOcmF0cWhSNXJvYlNPdjR6X2ttVjQ?oc=5",
+      "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/10/milon.png"
+    },
+    {
+      "category": "student",
+      "title": "ADB Signs $795.19 Million Loan Agreements with Bangladesh for Four Development Projects",
+      "summary": "ADB Signs $795.19 Million Loan Agreements with Bangladesh for Four Development Projects The Daily Inqilab",
+      "source": "The Daily Inqilab",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T02:49:33.000Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalBLeUNONl9qNkZyUU9pWVZRdS1GTDBnNkQ5MXJ0UXdNMDJ5a2V4UjI3WktKLTlBdHBsWjlrTlFKbFVadnVBdnpESzlIMldGQVprTzhkNlQ2NVJ5aUJycnl1akZQdUY1M3JIWllyVUUyVDlINDd4YWtCclVfLWNfU0Y5Yk5mQmhEOC1PSmx4WmZIVXFnT3htaVJhc0cxUW9aS3EzQ0tmSFpJNHFZS0NUVllVa1NBUQ?oc=5",
+      "image": "https://en.dailyinqilab.com/wp-content/uploads/2026/12/ADB.jpeg"
     },
     {
       "category": "ai",
@@ -541,6 +531,16 @@
       "datetime": "2026-12-18T01:02:00.000Z",
       "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "image": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg?resize=1200,675"
+    },
+    {
+      "category": "student",
+      "title": "ADB, Bangladesh sign 795 mln USD in loans to improve education, agriculture, water, rail services",
+      "summary": "ADB, Bangladesh sign 795 mln USD in loans to improve education, agriculture, water, rail services www.nampa.org",
+      "source": "www.nampa.org",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T00:35:49.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wc2l2NkxxMDlFZXZMZHY1U2RrUy1pdXp4WWtMUUg5SmJjd0xCUTByTVVzYUVudHd5N2lKU3hIYUdvaC1oT1o2TVVOcw?oc=5",
+      "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp"
     },
     {
       "category": "ai",
@@ -593,6 +593,16 @@
       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-7.42.53-AM.png?resize=1200,679"
     },
     {
+      "category": "student",
+      "title": "Classrooms reward grades, neglect values",
+      "summary": "Classrooms reward grades, neglect values Daily Times Of Bangladesh",
+      "source": "Daily Times Of Bangladesh",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T20:00:42.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFB6OXFobnpVWXhnSmc0NzBDb3NsRGEwR2tYS2RUd3JwUDhfS3dBalprcVRlS3RtLXd5aEJrczFjYw?oc=5",
+      "image": "https://tob.news/wp-content/uploads/2026/12/musthead-2.jpeg"
+    },
+    {
       "category": "ai",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
@@ -631,6 +641,16 @@
       "datetime": "2026-12-17T18:42:51.000Z",
       "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
       "image": "https://media.wired.com/photos/6b24106faacc37101073759e/master/pass/Business_Mistral%20Says%20There%E2%80%99s%20No%20Reason%20to%20Use%20Chinese%20Open-Weight%20AI%20Models%20Anymore_v1.jpg"
+    },
+    {
+      "category": "student",
+      "title": "ADB signs $795 million loan deals, $50 million grant for Bangladesh",
+      "summary": "ADB signs $795 million loan deals, $50 million grant for Bangladesh First Despatch",
+      "source": "First Despatch",
+      "date": "2026-12-18",
+      "datetime": "2026-12-17T18:30:00.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOGVXb0dWYnBlaHVZLXV6NVA0cl9GTnpuZG5KcndNM0V4eGgtbnpCUEJGYmNTdVBFT1diZ2VSanhHdHV4UG1URHU3cXpTbnVNcnZjNnpLdFNldUl6LUVFeVdYOVh0bldDTTlGdVJwSW5CVXl0Nml0WkY5UDlxRUlzS3o1T3hOTUFWTTVDbHFwcHQ3ZFh6aG9taTUtc2IyRlkxVThTdHVxZ3Y?oc=5",
+      "image": "https://firstdespatch.com/Media/NewsImages/31197.jpg"
     },
     {
       "category": "ai",
@@ -713,6 +733,16 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-1237940023_9561fc.jpg"
     },
     {
+      "category": "student",
+      "title": "Leveraging families as assets in promoting secondary school success in Bangladesh",
+      "summary": "Leveraging families as assets in promoting secondary school success in Bangladesh Brookings",
+      "source": "Brookings",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T17:47:41.000Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRjY1LUREU0NqVkVLd2hJZmNjYmlQOEFvRHNnM1VBdHRWUWF5WXRZRFk2RlFhUHc4WHhqeXRiYmRPZmZaR01LQjlKMmZOcVFXOHJVZ21yc1dUdHFNRXA0Y0xpU1BLZ2hMSlpLN2RQay1xRU9vWHV4S1B5WkhTckhNdFhmTU5BTXhJcHhQcFNmdUYwN205bmZiS0RpM1ZETWRDblROd0h2UnNSME9odE9yaFg1ajFvMFEz?oc=5",
+      "image": "https://www.brookings.edu/wp-content/uploads/2026/12/change-sprints-family-engagement-vid-bangladesh.jpg"
+    },
+    {
       "category": "ai",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
@@ -763,44 +793,14 @@
       "image": "https://www.zdnet.com/wp-content/uploads/sites/3/DSC00949.jpeg"
     },
     {
-      "category": "ai",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "source": "TechCrunch · AI",
+      "category": "student",
+      "title": "ADB, Bangladesh sign $795.19m loan deals for education, agriculture",
+      "summary": "ADB, Bangladesh sign $795.19m loan deals for education, agriculture Bangladesh Post",
+      "source": "Bangladesh Post",
       "date": "2026-12-17",
-      "datetime": "2026-12-17T15:21:16.000Z",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/07/GettyImages-1609818039.jpg?resize=1200,814"
-    },
-    {
-      "category": "ai",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte",
-      "source": "The Verge · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T15:00:00.000Z",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200"
-    },
-    {
-      "category": "ai",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "source": "TechCrunch · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T14:30:22.000Z",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick.png?resize=1200,790"
-    },
-    {
-      "category": "ai",
-      "title": "Your Android phone and old earbuds could get a big Bluetooth audio upgrade in 2027",
-      "summary": "Android 18 could unlock higher-fidelity sound from your older and budget-friendly wireless earbuds and speakers – no new hardware required.",
-      "source": "ZDNet · AI",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T13:57:54.000Z",
-      "url": "https://www.zdnet.com/tech/android-18-bluetooth-audio-upgrade-sbc-dual-channel/",
-      "image": "https://www.zdnet.com/wp-content/uploads/sites/3/76061c0c-c1f9-4e22-812e-6338ee090bf6.jpg"
+      "datetime": "2026-12-17T13:28:16.000Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3hCQVdTRjB2cXNpYlgyN2FOMlY0LWRIaFZlRWQ3M09qOWZtbW9jYUx1M2RQOElzTUREUFoxOFlYWEdrNXY1bkRaME91NE1sZjJKYVhZQlJIZ0RtNGl5RUdndFh6Y1U2NkFLYjVnTFA5RWxzLUg5SzJRUzRyUGx2WEg2UF9rd1dJTmVhbW5FbVpPWnkyYVRFcU8xbkJyckdTSi1xZXF0SQ?oc=5",
+      "image": "https://bangladeshpost.net/webroot/uploads/featureimage/2026-12/6b23b1af184b6.jpg"
     }
   ]
 }
