@@ -10,6 +10,7 @@ export interface RatingRule {
 
 export const RATING_RULES: RatingRule[] = [
   { action: "exam_score", label: "পরীক্ষা জমা (স্কোর অনুযায়ী)", points: "১০–২০" },
+  { action: "weekly_exam_pass", label: "সাপ্তাহিক লাইভ পরীক্ষায় পাশ", points: "১০০" },
   { action: "cv_created", label: "CV বানানো / জমা", points: "২০" },
   { action: "course_progress", label: "কোর্স শেষ করা", points: "১৫" },
   { action: "result_check", label: "রেজাল্ট চেক", points: "৫" },
@@ -36,6 +37,10 @@ export function pointsForActivity(
       if (pct == null || Number.isNaN(pct)) return 10;
       return 10 + Math.min(10, Math.max(0, Math.round(pct / 10)));
     }
+    case "weekly_exam_pass":
+      return 100;
+    case "weekly_exam_fail":
+      return 0;
     case "cv_created":
     case "cv_submit":
       return 20;
